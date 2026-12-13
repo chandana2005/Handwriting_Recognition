@@ -1,0 +1,13 @@
+{
+  "_comment": "PURPOSE: locks the DEV/TEST split. manifest_sha256 is a fingerprint of manifest.csv: if manifest.csv changes at all, eval.py refuses to run. test_groups lists the list families sealed for the one-shot final TEST run. Do not edit by hand. (JSON has no comment syntax, so this note is a key that the code ignores.)",
+  "manifest_sha256": "185c4983b996c57bcfb3813d6e7cfeec61d217ad0feca81bcbde9f523f83888e",
+  "test_groups": [
+    "basic_staples_variants",
+    "masala_names",
+    "numbered_milk_quantities",
+    "pantry_pdf_pair"
+  ],
+  "assignment": "8 of 12 list families DEV; 4 TEST. Fixed before baseline inference. Known previously inspected failure families remain DEV.",
+  "grouping_note": "Conservative content-family grouping, not a claim of writer independence. Related pantry PDFs and basic staple variants kept together.",
+  "test_runs": 0
+}

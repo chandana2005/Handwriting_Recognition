@@ -1,0 +1,324 @@
+{
+  "source": "list3(1).png",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "a00e9b11386e1521ad70da230c614820d21a401d95c7c435c0cc06edba842a31",
+  "group": "basic_staples_variants",
+  "writer": "unknown",
+  "layout": "numbered",
+  "capture": "photo",
+  "split": "test",
+  "preview": "results/review/20.png",
+  "image_size": [
+    1086,
+    1448
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "Conservatively grouped with related staple-list variants; heading excluded from item transcript.",
+  "items": [
+    {
+      "raw": "Rice - 5 kg",
+      "name": "rice",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        85,
+        122,
+        755,
+        178
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Wheat flour - 2 kg",
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        85,
+        182,
+        755,
+        238
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Toor dal - 1 kg",
+      "name": "toor dal",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        85,
+        242,
+        755,
+        298
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Moong dal - 500 g",
+      "name": "moong dal",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        85,
+        302,
+        755,
+        358
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Chana dal - 500 g",
+      "name": "chana dal",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        85,
+        362,
+        755,
+        418
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Masoor dal - 250 g",
+      "name": "masoor dal",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        85,
+        422,
+        755,
+        478
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Sugar - 2 kg",
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        85,
+        482,
+        755,
+        538
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Salt - 1 kg",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        85,
+        542,
+        755,
+        598
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Cooking oil - 1 Ltr",
+      "name": "cooking oil",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        85,
+        602,
+        755,
+        658
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Onion - 2 kg",
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        85,
+        662,
+        755,
+        718
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Potato - 3 kg",
+      "name": "potato",
+      "quantity": 3.0,
+      "unit": "kg",
+      "box": [
+        85,
+        722,
+        755,
+        778
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Tomato - 1 kg",
+      "name": "tomato",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        85,
+        782,
+        755,
+        838
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Green chilli - 250 g",
+      "name": "green chilli",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        85,
+        842,
+        755,
+        898
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Ginger - 250 g",
+      "name": "ginger",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        85,
+        902,
+        755,
+        958
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Garlic - 250 g",
+      "name": "garlic",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        85,
+        962,
+        755,
+        1018
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Milk - 2 Ltr",
+      "name": "milk",
+      "quantity": 2.0,
+      "unit": "l",
+      "box": [
+        85,
+        1022,
+        755,
+        1078
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "Curd - 1 pack",
+      "name": "curd",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        85,
+        1082,
+        755,
+        1138
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    },
+    {
+      "raw": "Eggs - 12 pcs",
+      "name": "eggs",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "box": [
+        85,
+        1142,
+        755,
+        1198
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 18
+    },
+    {
+      "raw": "Bread - 1 pack",
+      "name": "bread",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        85,
+        1202,
+        755,
+        1258
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 19
+    },
+    {
+      "raw": "Biscuits - 2 packs",
+      "name": "biscuits",
+      "quantity": 2.0,
+      "unit": "pack",
+      "box": [
+        85,
+        1262,
+        755,
+        1318
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 20
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

@@ -1,0 +1,23 @@
+file,page,group,writer,layout,capture,split,ground_truth,rotated
+24381.pdf,1,fruit_variants,unknown,numbered,pdf,dev,ground_truth/24381__p001.json,false
+24381.pdf,2,fruit_variants,unknown,numbered,pdf,dev,ground_truth/24381__p002.json,false
+24381.pdf,3,fruit_variants,unknown,numbered,pdf,dev,ground_truth/24381__p003.json,false
+38a20829-b6da-45ce-ac1c-0ccde468e89b.jpeg,1,numbered_milk_quantities,unknown,two-col,photo,test,ground_truth/38a20829-b6da-45ce-ac1c-0ccde468e89b.json,false
+"DocScanner Dec 12, 2026 3-06 PM.pdf",1,rice_pantry,unknown,single,pdf,dev,"ground_truth/DocScanner Dec 12, 2026 3-06 PM__p001.json",false
+IMG20261212170000.heic,1,soy_milk_variants,unknown,single,heic,dev,ground_truth/IMG20261212170000.json,false
+IMG20261212170052.heic,1,soy_milk_variants,unknown,single,heic,dev,ground_truth/IMG20261212170052.json,true
+Scanned_20261212-1444-01.jpg,1,bulk_staples_variants,unknown,two-col,scan,dev,ground_truth/Scanned_20261212-1444-01.json,false
+Scanned_20261212-1444-02.jpg,1,pantry_extras_variants,unknown,two-col,scan,dev,ground_truth/Scanned_20261212-1444-02.json,false
+Scanned_20261212-1502.jpg,1,rice_vegetables,unknown,two-col,scan,dev,ground_truth/Scanned_20261212-1502.json,false
+Scanned_20261212-1504.jpg,1,produce_names,unknown,two-col,scan,dev,ground_truth/Scanned_20261212-1504.json,false
+Scanned_20261212-1516.jpg,1,milk_names_variants,unknown,single,scan,dev,ground_truth/Scanned_20261212-1516.json,false
+Scanned_20261212-1517(1).jpg,1,masala_names,unknown,single,scan,test,ground_truth/Scanned_20261212-1517(1).json,false
+Scanned_20261212-1517.jpg,1,milk_names_variants,unknown,single,scan,dev,ground_truth/Scanned_20261212-1517.json,false
+WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg,1,bulk_staples_variants,unknown,two-col,photo,dev,ground_truth/WhatsApp Image 2026-12-12 at 3.19.03 PM.json,false
+WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg,1,pantry_extras_variants,unknown,two-col,photo,dev,ground_truth/WhatsApp Image 2026-12-12 at 3.19.41 PM.json,false
+grocery list1.pdf,1,pantry_pdf_pair,unknown,two-col,pdf,test,ground_truth/grocery list1__p001.json,false
+grocery list2.pdf,1,pantry_pdf_pair,unknown,two-col,pdf,test,ground_truth/grocery list2__p001.json,false
+list.png,1,bulk_staples_variants,unknown,two-col,photo,dev,ground_truth/list.json,false
+list1.png,1,basic_staples_variants,unknown,two-col,photo,test,ground_truth/list1.json,false
+list3(1).png,1,basic_staples_variants,unknown,numbered,photo,test,ground_truth/list3(1).json,false
+list3.png,1,basic_staples_variants,unknown,two-col,photo,test,ground_truth/list3.json,false

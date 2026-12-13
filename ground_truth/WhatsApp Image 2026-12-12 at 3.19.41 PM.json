@@ -1,0 +1,325 @@
+{
+  "source": "WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "3f115f5855393ff3ff31a2a23b9f8c33d628101246ea0b7510ea027656b55e54",
+  "group": "pantry_extras_variants",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "photo",
+  "split": "dev",
+  "preview": "results/review/15.png",
+  "image_size": [
+    1200,
+    1579
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "Reading order: upper-left, upper-right, then lower full-width block. Repeated entries are retained.",
+  "items": [
+    {
+      "raw": "CLOVES - 25 g",
+      "name": "cloves",
+      "quantity": 25.0,
+      "unit": "g",
+      "box": [
+        115,
+        138,
+        700,
+        222
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "GINGER - 100 g",
+      "name": "ginger",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        115,
+        238,
+        700,
+        322
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "GUAVA - 500 g",
+      "name": "guava",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        115,
+        342,
+        700,
+        428
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "PAPAYA - 1 pc",
+      "name": "papaya",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "box": [
+        115,
+        438,
+        700,
+        522
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "RUSK - 1 pack",
+      "name": "rusk",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        115,
+        522,
+        700,
+        608
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "WHITE EGG - 10",
+      "name": "white egg",
+      "quantity": 10.0,
+      "unit": null,
+      "box": [
+        115,
+        598,
+        700,
+        682
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "ALMONDS - 100 g",
+      "name": "almonds",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        800,
+        102,
+        1200,
+        188
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "MIXTURE - 250 ?",
+      "name": "mixture",
+      "quantity": 250.0,
+      "unit": null,
+      "box": [
+        800,
+        202,
+        1200,
+        288
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 8
+    },
+    {
+      "raw": "RAISINS - 100 g",
+      "name": "raisins",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        800,
+        298,
+        1200,
+        382
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "SEMIYA - 400 g",
+      "name": "semiya",
+      "quantity": 400.0,
+      "unit": "g",
+      "box": [
+        800,
+        392,
+        1200,
+        478
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "OATS - 500 g",
+      "name": "oats",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        800,
+        492,
+        1200,
+        578
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "ginger - 100 g",
+      "name": "ginger",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        155,
+        808,
+        1090,
+        892
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Papaya - 1",
+      "name": "papaya",
+      "quantity": 1.0,
+      "unit": null,
+      "box": [
+        155,
+        898,
+        1090,
+        982
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "dates - 250 g",
+      "name": "dates",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        155,
+        988,
+        1090,
+        1072
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "sunflower oil - 1 L",
+      "name": "sunflower oil",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        155,
+        1068,
+        1090,
+        1152
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Tamarind - 250 g",
+      "name": "tamarind",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        155,
+        1148,
+        1090,
+        1232
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "Jaggery powder - 500 g",
+      "name": "jaggery powder",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        155,
+        1228,
+        1090,
+        1312
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    },
+    {
+      "raw": "Cashew nuts - 100 g",
+      "name": "cashew nuts",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        155,
+        1308,
+        1090,
+        1392
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 18
+    },
+    {
+      "raw": "Tea Dust - 250 g",
+      "name": "tea dust",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        155,
+        1388,
+        1090,
+        1472
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 19
+    },
+    {
+      "raw": "white egg - 12 pc",
+      "name": "white egg",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "box": [
+        155,
+        1468,
+        1090,
+        1552
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 20
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

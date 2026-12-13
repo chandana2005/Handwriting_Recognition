@@ -1,0 +1,5846 @@
+{
+  "schema_version": 1,
+  "split": "dev",
+  "provisional": true,
+  "started_at": "2026-12-12T21:31:55.022047+00:00",
+  "manifest_sha256": "185c4983b996c57bcfb3813d6e7cfeec61d217ad0feca81bcbde9f523f83888e",
+  "source_hashes": {
+    "eval.py": "8960e64614c4e6fd2e4edee5ed5d5f99921d7913b84c7a62007d1a46fcbe1b9a",
+    "handwriting_ocr.py": "6b70bca892975e7eaa21a590680e7b184771565f65ed2208b6003d4e390e50b8",
+    "project_environment.py": "6c30238317b1c76076d7a45b104e3c0037ee9c8e2008164754e0eea0165ef3f8",
+    "ocr_config.json": "daf628090759b37e6438266952e83177e98282ae9c4d101b30292ac606e38c93",
+    "requirements.lock.txt": "f7f72ac9456f72d31cb023656fc3934312741efca95456ac10fbb5ae75f6c536"
+  },
+  "code_hash": "be2de5b166d62f11c945c3febf8678a7690e715b321a7d565d8c72cc613768d7",
+  "config": {
+    "model_name": "microsoft/trocr-base-handwritten",
+    "model_revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+    "seed": 0,
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "segmentation_iou": 0.5
+  },
+  "environment": {
+    "python": "3.13.6 (main, Aug  6 2025, 13:05:20) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "prefix": "/Users/mrudhulnr/Downloads/handwriting_ocr_project/.venv"
+  },
+  "metric_notes": [
+    "PROVISIONAL: visually drafted labels and approximate boxes require human verification.",
+    "Mean of page rates within each group, then equal mean across groups; capture breakdown uses the same rule.",
+    "CER/WER use all active raw item text, case-folded with whitespace collapsed and leading enumeration removed. ? is a literal provisional reference character; unreadable fields can distort these draft text scores.",
+    "Structured accuracy counts geometrically matched exact normalised name/quantity/unit triples. Uncertain labels excluded from that denominator.",
+    "Reference baseline has no structured output: item accuracy is zero delivered triples, not parser or recogniser accuracy. Missing review flags give null metrics, not invented flags.",
+    "Absent written quantities/units stay null; no implicit piece count is invented.",
+    "Baseline PDF/HEIC load failures count as empty predictions, including every page.",
+    "Segmentation matches use maximum one-to-one IoU >= 0.5 in the original preview coordinate frame; crossed-out entries are not targets."
+  ],
+  "pages": [
+    {
+      "file": "24381.pdf",
+      "page": "1",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p001.json",
+      "rotated": "false",
+      "ground_truth_sha256": "c8ae8bf4499dd881e63134dfc0cb4268995a118e407ca662ee748374779bbfb0",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 148,
+        "word_errors": 40,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/24381.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "24381.pdf",
+      "page": "2",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p002.json",
+      "rotated": "false",
+      "ground_truth_sha256": "7fc3a9d729b4f30e3e6928904944c6de31f860d6546ebaf79d7a84b824940bfc",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 149,
+        "word_errors": 40,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 9,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 1,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/24381.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "24381.pdf",
+      "page": "3",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p003.json",
+      "rotated": "false",
+      "ground_truth_sha256": "f15e872e15cf69d1a75ca8f84ab4f1cc174b90864dae38d7a2d9d7f3af55155d",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 144,
+        "word_errors": 40,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/24381.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+      "page": "1",
+      "group": "rice_pantry",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/DocScanner Dec 12, 2026 3-06 PM__p001.json",
+      "rotated": "false",
+      "ground_truth_sha256": "de02088392ef655cfa5af9458dc41841c88e4a42e33db66c58f635da13e5165b",
+      "metrics": {
+        "reference_items": 17,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 255,
+        "word_errors": 69,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 17,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/DocScanner Dec 12, 2026 3-06 PM.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "IMG20261212170000.heic",
+      "page": "1",
+      "group": "soy_milk_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "heic",
+      "split": "dev",
+      "ground_truth": "ground_truth/IMG20261212170000.json",
+      "rotated": "false",
+      "ground_truth_sha256": "f8d987a1926914894816dfd286619286836b0bc5043437bf802396463ac3e9eb",
+      "metrics": {
+        "reference_items": 11,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 162,
+        "word_errors": 35,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 11,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/IMG20261212170000.heic",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "IMG20261212170052.heic",
+      "page": "1",
+      "group": "soy_milk_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "heic",
+      "split": "dev",
+      "ground_truth": "ground_truth/IMG20261212170052.json",
+      "rotated": "true",
+      "ground_truth_sha256": "64d866cb3402dc98875b3aadcc53e7be1e3431c04c408411e03c188c01ec0869",
+      "metrics": {
+        "reference_items": 8,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 111,
+        "word_errors": 26,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 8,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/IMG20261212170052.heic",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "Scanned_20261212-1444-01.jpg",
+      "page": "1",
+      "group": "bulk_staples_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1444-01.json",
+      "rotated": "false",
+      "ground_truth_sha256": "23a1c2b843cb53a16f5b3eafd9640e95ecb9a557e999ce217bc5df18344afe0e",
+      "metrics": {
+        "reference_items": 38,
+        "predicted_items": 22,
+        "segmentation_matches": 6,
+        "segmentation_recall": 0.15789473684210525,
+        "segmentation_precision": 0.2727272727272727,
+        "cer": 0.6961325966850829,
+        "wer": 0.875,
+        "character_errors": 378,
+        "word_errors": 126,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 23,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 15,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "Rice # 5.5353",
+            "confidence": 0.3171816942360917,
+            "box_deskewed_yxyx": [
+              0,
+              206,
+              0,
+              1143
+            ],
+            "box_normalised": [
+              0.0,
+              0.0,
+              0.7511646957950494,
+              0.08815365308337524
+            ]
+          },
+          {
+            "raw": "heat",
+            "confidence": 0.8418710748270789,
+            "box_deskewed_yxyx": [
+              123,
+              221,
+              81,
+              305
+            ],
+            "box_normalised": [
+              0.04740054696027126,
+              0.0526402065902864,
+              0.19630562725511563,
+              0.09407926646256026
+            ]
+          },
+          {
+            "raw": "\" Turkey . \"",
+            "confidence": 0.5374361084535072,
+            "box_deskewed_yxyx": [
+              160,
+              335,
+              314,
+              1099
+            ],
+            "box_normalised": [
+              0.20191313628966975,
+              0.06510692382397854,
+              0.722772244447014,
+              0.14049816217491284
+            ]
+          },
+          {
+            "raw": "Rage -",
+            "confidence": 0.6684290854982268,
+            "box_deskewed_yxyx": [
+              238,
+              424,
+              4,
+              319
+            ],
+            "box_normalised": [
+              0.0,
+              0.10026601490512987,
+              0.20674996740681648,
+              0.1785171659714332
+            ]
+          },
+          {
+            "raw": "\" 2/ KG. 3.",
+            "confidence": 0.3293618757106752,
+            "box_deskewed_yxyx": [
+              297,
+              464,
+              307,
+              1250
+            ],
+            "box_normalised": [
+              0.19806929648955585,
+              0.12135778476906021,
+              0.8235139487264711,
+              0.19400403855292556
+            ]
+          },
+          {
+            "raw": "Semolina ( royal- \" ng. Banana",
+            "confidence": 0.543084711654834,
+            "box_deskewed_yxyx": [
+              408,
+              609,
+              4,
+              1155
+            ],
+            "box_normalised": [
+              0.0,
+              0.1677196397991052,
+              0.7614404155848605,
+              0.2552140796392905
+            ]
+          },
+          {
+            "raw": "Florida \" 10 kg \" \" Bring all",
+            "confidence": 0.3751287734328306,
+            "box_deskewed_yxyx": [
+              520,
+              757,
+              5,
+              1153
+            ],
+            "box_normalised": [
+              0.0,
+              0.21415960184478677,
+              0.7609712787687222,
+              0.31656799260695173
+            ]
+          },
+          {
+            "raw": "Togndal , - asking Apple - a reg",
+            "confidence": 0.4392587703592957,
+            "box_deskewed_yxyx": [
+              666,
+              868,
+              0,
+              1430
+            ],
+            "box_normalised": [
+              0.0,
+              0.27368580020064065,
+              0.9450494894502419,
+              0.3626042306407888
+            ]
+          },
+          {
+            "raw": "Moongdale -2/4 kg ( Orange , \" Ang",
+            "confidence": 0.6467862384895364,
+            "box_deskewed_yxyx": [
+              786,
+              1053,
+              0,
+              1439
+            ],
+            "box_normalised": [
+              0.0,
+              0.3234025879071975,
+              0.9520786724798954,
+              0.43930114430864603
+            ]
+          },
+          {
+            "raw": "checker \" - 4. K.",
+            "confidence": 0.6572770691273212,
+            "box_deskewed_yxyx": [
+              939,
+              1053,
+              12,
+              622
+            ],
+            "box_normalised": [
+              0.006422719327983383,
+              0.38978888713231763,
+              0.4110396717226583,
+              0.43925772870915164
+            ]
+          },
+          {
+            "raw": "million-25 ? \" Giagnes ...",
+            "confidence": 0.3825239458801157,
+            "box_deskewed_yxyx": [
+              970,
+              1169,
+              23,
+              1465
+            ],
+            "box_normalised": [
+              0.013886364198285024,
+              0.3995908565310987,
+              0.9699669427563721,
+              0.48730896883558683
+            ]
+          },
+          {
+            "raw": "19. Watemelon - 1pc",
+            "confidence": 0.661948950114916,
+            "box_deskewed_yxyx": [
+              1092,
+              1245,
+              567,
+              1492
+            ],
+            "box_normalised": [
+              0.37484260491200083,
+              0.45007167666185033,
+              0.9882862729686961,
+              0.51684871628242
+            ]
+          },
+          {
+            "raw": "Owensso , org. \" Milk - visitor",
+            "confidence": 0.4630129391538722,
+            "box_deskewed_yxyx": [
+              1167,
+              1347,
+              4,
+              1450
+            ],
+            "box_normalised": [
+              0.0024425568836892674,
+              0.4813169746389418,
+              0.9610622371091853,
+              0.5611725784872833
+            ]
+          },
+          {
+            "raw": "momato , sixg. \" Could",
+            "confidence": 0.4969156532507415,
+            "box_deskewed_yxyx": [
+              1298,
+              1465,
+              1,
+              1036
+            ],
+            "box_normalised": [
+              0.0012129478645465338,
+              0.5371245192565758,
+              0.6875824325000734,
+              0.6101036259698982
+            ]
+          },
+          {
+            "raw": "Coconut-topes ! Cheese",
+            "confidence": 0.7648916593744519,
+            "box_deskewed_yxyx": [
+              1421,
+              1579,
+              0,
+              1089
+            ],
+            "box_normalised": [
+              0.0012615584229808531,
+              0.5879258501668077,
+              0.7233392583075011,
+              0.6573691258723915
+            ]
+          },
+          {
+            "raw": "Pickles - 2 bottle. Egg",
+            "confidence": 0.7679177890847342,
+            "box_deskewed_yxyx": [
+              1548,
+              1735,
+              9,
+              1000
+            ],
+            "box_normalised": [
+              0.007955550022895441,
+              0.6408992439845959,
+              0.6653026545889813,
+              0.7220107184008018
+            ]
+          },
+          {
+            "raw": "Carrots - exg. Fish .",
+            "confidence": 0.7738476264744094,
+            "box_deskewed_yxyx": [
+              1696,
+              1848,
+              11,
+              1006
+            ],
+            "box_normalised": [
+              0.010135318963218414,
+              0.7022350671191344,
+              0.6699290585954061,
+              0.7688507864917034
+            ]
+          },
+          {
+            "raw": "Cabbage-spee Cinnamon",
+            "confidence": 0.6486658810247039,
+            "box_deskewed_yxyx": [
+              1810,
+              1995,
+              17,
+              1219
+            ],
+            "box_normalised": [
+              0.014767502132224811,
+              0.7487263221639777,
+              0.8118328270264851,
+              0.8297720317145237
+            ]
+          },
+          {
+            "raw": "spinach - ... Cardamon .",
+            "confidence": 0.5376667364122412,
+            "box_deskewed_yxyx": [
+              1923,
+              2114,
+              21,
+              1209
+            ],
+            "box_normalised": [
+              0.01806945326041881,
+              0.7956098058543737,
+              0.8058982829825545,
+              0.879092331342485
+            ]
+          },
+          {
+            "raw": "Lemons - 10 pcs. Blackpepper .",
+            "confidence": 0.7300485230656425,
+            "box_deskewed_yxyx": [
+              2048,
+              2212,
+              6,
+              1263
+            ],
+            "box_normalised": [
+              0.008858451996401706,
+              0.8472366746214173,
+              0.8422248686277902,
+              0.9197752361902315
+            ]
+          },
+          {
+            "raw": "Parveer - spacket Cumin seeds",
+            "confidence": 0.7275026005337206,
+            "box_deskewed_yxyx": [
+              2191,
+              2332,
+              15,
+              1312
+            ],
+            "box_normalised": [
+              0.01564491019762357,
+              0.9063440356325102,
+              0.8753674636542467,
+              0.9694920238967885
+            ]
+          },
+          {
+            "raw": "Butter - 4pkg Jams .",
+            "confidence": 0.7443078127373216,
+            "box_deskewed_yxyx": [
+              2310,
+              2412,
+              9,
+              993
+            ],
+            "box_normalised": [
+              0.012359271910154344,
+              0.9568329384801957,
+              0.6645795625829879,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": -0.5,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1444-02.jpg",
+      "page": "1",
+      "group": "pantry_extras_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1444-02.json",
+      "rotated": "false",
+      "ground_truth_sha256": "025d402483036f3135a29b83d1978ae0cfd32a0b446b7504eb17b54cdbdb0cdf",
+      "metrics": {
+        "reference_items": 25,
+        "predicted_items": 15,
+        "segmentation_matches": 5,
+        "segmentation_recall": 0.2,
+        "segmentation_precision": 0.3333333333333333,
+        "cer": 0.6761904761904762,
+        "wer": 0.8703703703703703,
+        "character_errors": 284,
+        "word_errors": 94,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 25,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "I grumphonies oil size .",
+            "confidence": 0.6483100424859306,
+            "box_deskewed_yxyx": [
+              11,
+              165,
+              12,
+              603
+            ],
+            "box_normalised": [
+              0.0,
+              0.007586371450194856,
+              0.42847658406190353,
+              0.10112161004067462
+            ]
+          },
+          {
+            "raw": "( Jaggery powder-soog almonds - 1009",
+            "confidence": 0.7152327735790471,
+            "box_deskewed_yxyx": [
+              113,
+              315,
+              6,
+              1311
+            ],
+            "box_normalised": [
+              0.0,
+              0.04121650019687203,
+              0.9736194108337654,
+              0.17755310760589263
+            ]
+          },
+          {
+            "raw": "1 Tamarind \" 5509",
+            "confidence": 0.31791403006801494,
+            "box_deskewed_yxyx": [
+              235,
+              454,
+              0,
+              1311
+            ],
+            "box_normalised": [
+              0.0,
+              0.10325507533764124,
+              0.9789835745795039,
+              0.24839096315022166
+            ]
+          },
+          {
+            "raw": "IRASAM PONDER \" \" TOGET RAISINS _ itoo ,",
+            "confidence": 0.5056728931786875,
+            "box_deskewed_yxyx": [
+              394,
+              576,
+              0,
+              1254
+            ],
+            "box_normalised": [
+              0.0,
+              0.18557695689398457,
+              0.9402691087746682,
+              0.31042953829099085
+            ]
+          },
+          {
+            "raw": "I croves - 25g. - - - - - sunnya-choog",
+            "confidence": 0.39955791906019206,
+            "box_deskewed_yxyx": [
+              536,
+              690,
+              0,
+              1250
+            ],
+            "box_normalised": [
+              0.0,
+              0.2578888308657062,
+              0.9416212962193734,
+              0.3684000101438408
+            ]
+          },
+          {
+            "raw": "freedchillies-toog \" Oaks-5008",
+            "confidence": 0.628609419178811,
+            "box_deskewed_yxyx": [
+              650,
+              826,
+              0,
+              1222
+            ],
+            "box_normalised": [
+              0.0,
+              0.31658058699663555,
+              0.9255392961044046,
+              0.43755776603846874
+            ]
+          },
+          {
+            "raw": "poinger-toog - 2 cashew nuts-000",
+            "confidence": 0.5438463373811256,
+            "box_deskewed_yxyx": [
+              786,
+              960,
+              0,
+              1292
+            ],
+            "box_normalised": [
+              0.0,
+              0.38393513219606495,
+              0.9840364806758557,
+              0.505698496111117
+            ]
+          },
+          {
+            "raw": "beans - 250( \" Tea Dust - 250 ) .",
+            "confidence": 0.6144713434397509,
+            "box_deskewed_yxyx": [
+              920,
+              1071,
+              0,
+              1242
+            ],
+            "box_normalised": [
+              0.0,
+              0.45336386990814065,
+              0.9502301103397045,
+              0.5621434292309971
+            ]
+          },
+          {
+            "raw": "onava - 500g. , whiteeous-leips .",
+            "confidence": 0.6229179244545602,
+            "box_deskewed_yxyx": [
+              1031,
+              1198,
+              0,
+              1262
+            ],
+            "box_normalised": [
+              0.0025312856060449498,
+              0.5092935999722498,
+              0.9703671740570396,
+              0.6267245689267158
+            ]
+          },
+          {
+            "raw": "Papaya - 1pc. \" fresh cream-school .",
+            "confidence": 0.7849688677087994,
+            "box_deskewed_yxyx": [
+              1157,
+              1287,
+              7,
+              1268
+            ],
+            "box_normalised": [
+              0.012726362608299088,
+              0.5732116658402473,
+              0.9783725804719388,
+              0.6718018969352981
+            ]
+          },
+          {
+            "raw": "RUSK - \" A pack .",
+            "confidence": 0.737490765411687,
+            "box_deskewed_yxyx": [
+              1305,
+              1422,
+              16,
+              572
+            ],
+            "box_normalised": [
+              0.025294043268872125,
+              0.6664006430075855,
+              0.453369814880911,
+              0.7402192985438392
+            ]
+          },
+          {
+            "raw": "dates in #",
+            "confidence": 0.3532652647530957,
+            "box_deskewed_yxyx": [
+              1442,
+              1556,
+              5,
+              530
+            ],
+            "box_normalised": [
+              0.022201228517906197,
+              0.7371488382303225,
+              0.42654543728254624,
+              0.8086433902971614
+            ]
+          },
+          {
+            "raw": "peanuts - 500 ) ,",
+            "confidence": 0.6259113075500626,
+            "box_deskewed_yxyx": [
+              1548,
+              1648,
+              0,
+              580
+            ],
+            "box_normalised": [
+              0.022482887451705343,
+              0.7897631991558255,
+              0.4681858021538406,
+              0.855555378872176
+            ]
+          },
+          {
+            "raw": "Honey ,",
+            "confidence": 0.6691840094765718,
+            "box_deskewed_yxyx": [
+              1663,
+              1793,
+              0,
+              534
+            ],
+            "box_normalised": [
+              0.026920864651417038,
+              0.8494271509479387,
+              0.4387387280734828,
+              0.9292897509657132
+            ]
+          },
+          {
+            "raw": "SHAMPOO - 34OMIL",
+            "confidence": 0.5242990435034414,
+            "box_deskewed_yxyx": [
+              1785,
+              1903,
+              0,
+              595
+            ],
+            "box_normalised": [
+              0.03162897959371989,
+              0.9098943567686064,
+              0.4894535291388329,
+              0.9852261711746035
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": -2.9,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1502.jpg",
+      "page": "1",
+      "group": "rice_vegetables",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1502.json",
+      "rotated": "false",
+      "ground_truth_sha256": "fedbdf6f09f1753576e71f55ef3a6745d469f13612e4efbde9ae60835be1ba0e",
+      "metrics": {
+        "reference_items": 11,
+        "predicted_items": 7,
+        "segmentation_matches": 5,
+        "segmentation_recall": 0.45454545454545453,
+        "segmentation_precision": 0.7142857142857143,
+        "cer": 0.7908496732026143,
+        "wer": 0.8888888888888888,
+        "character_errors": 121,
+        "word_errors": 32,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 11,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "Price - 5 kg ( \" # barmathi once - 2/",
+            "confidence": 0.5584932556798293,
+            "box_deskewed_yxyx": [
+              113,
+              559,
+              398,
+              4016
+            ],
+            "box_normalised": [
+              0.09910358565737051,
+              0.04301484583174724,
+              1.0,
+              0.21279025504377616
+            ]
+          },
+          {
+            "raw": "banana steam ... . \"",
+            "confidence": 0.805613633773495,
+            "box_deskewed_yxyx": [
+              461,
+              701,
+              2283,
+              3708
+            ],
+            "box_normalised": [
+              0.5684760956175299,
+              0.175485344499429,
+              0.9233067729083665,
+              0.26684430909783025
+            ]
+          },
+          {
+            "raw": "conion : SKG. \" Abangna leaf",
+            "confidence": 0.5062491450495683,
+            "box_deskewed_yxyx": [
+              601,
+              951,
+              383,
+              3363
+            ],
+            "box_normalised": [
+              0.09536852589641434,
+              0.22877807384849638,
+              0.8374003984063745,
+              0.36200989722116483
+            ]
+          },
+          {
+            "raw": "Tomato-pkg . Porto",
+            "confidence": 0.6093556133684097,
+            "box_deskewed_yxyx": [
+              914,
+              1228,
+              434,
+              2979
+            ],
+            "box_normalised": [
+              0.10806772908366534,
+              0.34792539017891133,
+              0.7417828685258964,
+              0.46745336886181954
+            ]
+          },
+          {
+            "raw": "Mushroom - Pocket - Healthmix",
+            "confidence": 0.6350519422830616,
+            "box_deskewed_yxyx": [
+              1192,
+              1477,
+              394,
+              3214
+            ],
+            "box_normalised": [
+              0.09810756972111553,
+              0.4537495241720594,
+              0.8002988047808764,
+              0.5622382946326608
+            ]
+          },
+          {
+            "raw": "Panner - iPalhet",
+            "confidence": 0.6738480793106938,
+            "box_deskewed_yxyx": [
+              1438,
+              1806,
+              431,
+              1961
+            ],
+            "box_normalised": [
+              0.1073207171314741,
+              0.5473924628854206,
+              0.488296812749004,
+              0.6874762086029692
+            ]
+          },
+          {
+            "raw": "Makhara - I kg",
+            "confidence": 0.7056610010247356,
+            "box_deskewed_yxyx": [
+              1823,
+              2112,
+              420,
+              1929
+            ],
+            "box_normalised": [
+              0.10458167330677291,
+              0.6939474685953559,
+              0.48032868525896416,
+              0.8039588884659307
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": 0.0,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1504.jpg",
+      "page": "1",
+      "group": "produce_names",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1504.json",
+      "rotated": "false",
+      "ground_truth_sha256": "d5ca2cfbd327e07a796ad618fc906ce8a2638bab086897abf4c7c27b5e0c6a91",
+      "metrics": {
+        "reference_items": 14,
+        "predicted_items": 195,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 324.46017699115043,
+        "wer": 221.11764705882354,
+        "character_errors": 36664,
+        "word_errors": 3759,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 14,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "Categories 18th century American lawyersAmerican lawyers of American lawyers of American lawyersAfrican American lawyers from New Zealand1852 births1952 deaths1952",
+            "confidence": 0.35811593532978686,
+            "box_deskewed_yxyx": [
+              0,
+              37,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.0,
+              1.0,
+              0.012091503267973857
+            ]
+          },
+          {
+            "raw": "Although the official authority occurred through the Commissioners' election which represents a national Republican government responsible for the Government Subcommittee",
+            "confidence": 0.1348483250249275,
+            "box_deskewed_yxyx": [
+              15,
+              45,
+              5,
+              4030
+            ],
+            "box_normalised": [
+              0.0012254901960784314,
+              0.004901960784313725,
+              0.9877450980392157,
+              0.014705882352941176
+            ]
+          },
+          {
+            "raw": "Categories 1959 birthsAmerican businesspeopleBusinesspeople from Louisiana Business Service Service Service Service officersAmerican businesspeople businesspeople from LouisianaBusinesspeople from Louisiana Virginia1952 deathsAmerican",
+            "confidence": 0.32722488269913635,
+            "box_deskewed_yxyx": [
+              23,
+              61,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.007516339869281046,
+              1.0,
+              0.019934640522875816
+            ]
+          },
+          {
+            "raw": "1944 filmMr. Rich ReynoldsDirected byMichael McLeanProduced byMichael McLean JrStarringEric McLeanCherry Taylor Jr TaylorEdited byMichael McLeanProductioncompany Warner PicturesDistributed byMr. Macmillan",
+            "confidence": 0.19375185081128934,
+            "box_deskewed_yxyx": [
+              41,
+              68,
+              64,
+              4080
+            ],
+            "box_normalised": [
+              0.01568627450980392,
+              0.013398692810457516,
+              1.0,
+              0.022222222222222223
+            ]
+          },
+          {
+            "raw": "1962 American film posterDirected byRichard HughesWritten byMichael LeachinProduced byMichael LeachinStarringFrank NewmanPaul MillerCinematographyFrederick BrownEdited byRobert Young",
+            "confidence": 0.20202856899991287,
+            "box_deskewed_yxyx": [
+              49,
+              87,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.016013071895424835,
+              1.0,
+              0.028431372549019607
+            ]
+          },
+          {
+            "raw": "Categories 1887 births1953 deathsAmerican lawyersBusinesspeople from Washington state University of Virginia alumniAmerican businesspeople from Louisiana19th century American businesspeople from Virginia",
+            "confidence": 0.3398412099049322,
+            "box_deskewed_yxyx": [
+              68,
+              109,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.022222222222222223,
+              1.0,
+              0.03562091503267974
+            ]
+          },
+          {
+            "raw": "1962 American film posterDirected byMichael HahnProduced byMichael HahnProduced byMichael HahnStarringLewis AllenStarringLewis HowardCinematographyMichael van SchusterEdited byRobert W.",
+            "confidence": 0.21280809680498222,
+            "box_deskewed_yxyx": [
+              88,
+              126,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.02875816993464052,
+              1.0,
+              0.041176470588235294
+            ]
+          },
+          {
+            "raw": "Categories American alternative film directorsAmerican television series endingsAmerican film producersLiving peopleAmerican male documentary film directorsAmerican independent film producers",
+            "confidence": 0.2734740003964945,
+            "box_deskewed_yxyx": [
+              106,
+              140,
+              2,
+              4080
+            ],
+            "box_normalised": [
+              0.0004901960784313725,
+              0.034640522875816995,
+              1.0,
+              0.0457516339869281
+            ]
+          },
+          {
+            "raw": "Categories Musical groups established in 1951American musical theatre actressesAmerican male television actors from California1952 birthsLiving peopleAmerican male television peopleAmerican",
+            "confidence": 0.3954001528186965,
+            "box_deskewed_yxyx": [
+              124,
+              150,
+              35,
+              4068
+            ],
+            "box_normalised": [
+              0.00857843137254902,
+              0.040522875816993466,
+              0.9970588235294118,
+              0.049019607843137254
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England England church of the Church of the Church church church church church church church churchhousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehousehouse",
+            "confidence": 0.40899220524019375,
+            "box_deskewed_yxyx": [
+              131,
+              165,
+              45,
+              4080
+            ],
+            "box_normalised": [
+              0.011029411764705883,
+              0.04281045751633987,
+              1.0,
+              0.05392156862745098
+            ]
+          },
+          {
+            "raw": "a b c d e f g h. Haufffried Wilhelm Wilhelm von Reich von Neuenheim Berlin Berlin Berlin Berlin Berlin Berlin",
+            "confidence": 0.16624275837866154,
+            "box_deskewed_yxyx": [
+              148,
+              184,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.048366013071895426,
+              1.0,
+              0.06013071895424837
+            ]
+          },
+          {
+            "raw": "Human settlement in England EnglandLuthertonshire Pennsylvania United States Geological Survey of Australia Australia Australia Australia Australia Australia Australia Australia Australia Geographic informationNational",
+            "confidence": 0.2925041865337892,
+            "box_deskewed_yxyx": [
+              160,
+              196,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.05228758169934641,
+              1.0,
+              0.06405228758169934
+            ]
+          },
+          {
+            "raw": "1962 birthsAustralian rules draft picksAustralian Parliamentists who have been acquired at the Wolverhampton AustraliaAustralian Parliament personnel of Representatives from",
+            "confidence": 0.27113376049928806,
+            "box_deskewed_yxyx": [
+              178,
+              213,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.05816993464052288,
+              1.0,
+              0.0696078431372549
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England Englandshire Englandshire Englandshire church church church church church church church church church church church church church",
+            "confidence": 0.1966369899333836,
+            "box_deskewed_yxyx": [
+              195,
+              220,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.06372549019607843,
+              1.0,
+              0.0718954248366013
+            ]
+          },
+          {
+            "raw": "1962 birthsLiving peopleAmerican male boxers of American descentAmerican male boxers of American descentAmerican male boxerswomenHeavyweight boxerswomen from ManchesterAmerican male boxerswomen",
+            "confidence": 0.3578181631695397,
+            "box_deskewed_yxyx": [
+              203,
+              239,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.06633986928104575,
+              1.0,
+              0.07810457516339869
+            ]
+          },
+          {
+            "raw": "Categories 1951 births2011 deathsWriters of English descent20th century male novelists20th century male novelists from PhiladelphiaPeople from Philadelphia KentuckyUniversity of North Carolina alumniAmerican",
+            "confidence": 0.37754062298658986,
+            "box_deskewed_yxyx": [
+              217,
+              244,
+              94,
+              4080
+            ],
+            "box_normalised": [
+              0.02303921568627451,
+              0.07091503267973856,
+              1.0,
+              0.07973856209150326
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England England England England church church church church church church church church church church church church",
+            "confidence": 0.23224877970134258,
+            "box_deskewed_yxyx": [
+              224,
+              262,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.07320261437908497,
+              1.0,
+              0.08562091503267974
+            ]
+          },
+          {
+            "raw": "1944 American film posterDirected byMichael de SouveauStarringLewis McNeill Jr et al MarchikschapelMusic byMichael de SouveauStarringFranklin MillerWilliam MillerTheme music composer",
+            "confidence": 0.18043174777687027,
+            "box_deskewed_yxyx": [
+              243,
+              277,
+              8,
+              4080
+            ],
+            "box_normalised": [
+              0.00196078431372549,
+              0.07941176470588235,
+              1.0,
+              0.09052287581699346
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England West Virginia United States Geological Survey of AustraliaCoordinates42 44 55 N 122 09 W 42 748639",
+            "confidence": 0.2249087706231953,
+            "box_deskewed_yxyx": [
+              259,
+              296,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.084640522875817,
+              1.0,
+              0.09673202614379085
+            ]
+          },
+          {
+            "raw": "Categories 1951 birthsAmerican psychologistsAmerican psychologistsAmerican psychologistsAmerican women psychologistsJewish American women writers from PennsylvaniaBusinesspeople from Virginia1952 births2021 deaths2021",
+            "confidence": 0.3674355493291287,
+            "box_deskewed_yxyx": [
+              272,
+              316,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.08888888888888889,
+              1.0,
+              0.10326797385620914
+            ]
+          },
+          {
+            "raw": "Although these proposals have been criticized by the Federal Commission which has experienced the possible difficulties particularly throughout",
+            "confidence": 0.13630786788474517,
+            "box_deskewed_yxyx": [
+              300,
+              326,
+              11,
+              4080
+            ],
+            "box_normalised": [
+              0.002696078431372549,
+              0.09803921568627451,
+              1.0,
+              0.1065359477124183
+            ]
+          },
+          {
+            "raw": "1962 1963 American film posterDirected byMichael BurdenWritten byMichael BurdenProduced byMichael BurdenStarringFrank BurdenProduced byMichael B.Michael BurdenProductioncompany the American Film Festival1959",
+            "confidence": 0.25707639367132346,
+            "box_deskewed_yxyx": [
+              305,
+              346,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.09967320261437909,
+              1.0,
+              0.1130718954248366
+            ]
+          },
+          {
+            "raw": "appropriate management and political authority against the United States Department of the Interior Commission concerning the American Government Administration concerning the",
+            "confidence": 0.15883459352247747,
+            "box_deskewed_yxyx": [
+              319,
+              351,
+              11,
+              4080
+            ],
+            "box_normalised": [
+              0.002696078431372549,
+              0.1042483660130719,
+              1.0,
+              0.11470588235294117
+            ]
+          },
+          {
+            "raw": "1944 birthsAmerican male film actorsAmerican film producers from the United States Department of Investigation from Pennsylvania Tennessee LettersAmerican film producers",
+            "confidence": 0.2595802031475687,
+            "box_deskewed_yxyx": [
+              331,
+              372,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.10816993464052288,
+              1.0,
+              0.12156862745098039
+            ]
+          },
+          {
+            "raw": "Categories American business executivesAmerican business business executives of the United States medical researchersAmerican health care-American business-American health insurance-American",
+            "confidence": 0.2408124916006639,
+            "box_deskewed_yxyx": [
+              352,
+              395,
+              0,
+              4079
+            ],
+            "box_normalised": [
+              0.0,
+              0.11503267973856209,
+              0.9997549019607843,
+              0.12908496732026145
+            ]
+          },
+          {
+            "raw": "Agency of Agriculture for the Government of Agriculture Commission of the American Revolution concerning the National Administration for the establishment",
+            "confidence": 0.21572076936764475,
+            "box_deskewed_yxyx": [
+              376,
+              407,
+              135,
+              4080
+            ],
+            "box_normalised": [
+              0.03308823529411765,
+              0.12287581699346405,
+              1.0,
+              0.13300653594771242
+            ]
+          },
+          {
+            "raw": "Categories Businesspeople from LeicesterAmerican businesspeopleAmerican businesspeople from Manchester AustraliaBusinesspeople from 19131913 births1977 deaths from Manchester MassachusettsBusinesspeople from Great Britain19th",
+            "confidence": 0.3444844756215134,
+            "box_deskewed_yxyx": [
+              387,
+              420,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.1264705882352941,
+              1.0,
+              0.13725490196078433
+            ]
+          },
+          {
+            "raw": "management committee for the National Assembly Commission of Agriculture Commission for the Federal Commission Commission Commission recommended the Government of",
+            "confidence": 0.1613469528504393,
+            "box_deskewed_yxyx": [
+              404,
+              429,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.13202614379084968,
+              1.0,
+              0.14019607843137255
+            ]
+          },
+          {
+            "raw": "vteMunicipalities and communities of Rochester County Tennessee United StatesCounty seat the National Register of Historic PlacesVirginia Registered Historic Assets",
+            "confidence": 0.3480246700731314,
+            "box_deskewed_yxyx": [
+              411,
+              444,
+              0,
+              4075
+            ],
+            "box_normalised": [
+              0.0,
+              0.13431372549019607,
+              0.9987745098039216,
+              0.1450980392156863
+            ]
+          },
+          {
+            "raw": "American health organisations must be treated by agricultural agriculture agriculture activities .0003000million supplies such as themselves in various public and",
+            "confidence": 0.17752388902279978,
+            "box_deskewed_yxyx": [
+              426,
+              451,
+              21,
+              4070
+            ],
+            "box_normalised": [
+              0.005147058823529412,
+              0.1392156862745098,
+              0.9975490196078431,
+              0.14738562091503268
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England England West Midlands England EnglandPopulation2 October 1891 1 OS grid referenceNS grid referenceNSG.00030Principal information",
+            "confidence": 0.18170190292603886,
+            "box_deskewed_yxyx": [
+              432,
+              476,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.1411764705882353,
+              1.0,
+              0.15555555555555556
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England England Englandshire upon the National Register of Historic Places Registration Building Building Buildinghousehousehousehouse",
+            "confidence": 0.2847075346058653,
+            "box_deskewed_yxyx": [
+              456,
+              486,
+              34,
+              4080
+            ],
+            "box_normalised": [
+              0.008333333333333333,
+              0.14901960784313725,
+              1.0,
+              0.1588235294117647
+            ]
+          },
+          {
+            "raw": "Categories American columnistsAmerican photographersAmerican women writersAmerican engineersLiving peopleAmerican male writers1962 births2021 deathsAmerican male businesspeople from IllinoisAmerican male painters from",
+            "confidence": 0.3607622454146596,
+            "box_deskewed_yxyx": [
+              463,
+              493,
+              117,
+              4080
+            ],
+            "box_normalised": [
+              0.028676470588235293,
+              0.15130718954248365,
+              1.0,
+              0.16111111111111112
+            ]
+          },
+          {
+            "raw": "Categories Rural localities in Rostovina Parish District geography stubsHidden categories Articles with short descriptionShort description matches WikidataArticles containing Russian language text",
+            "confidence": 0.5449757392671851,
+            "box_deskewed_yxyx": [
+              476,
+              511,
+              0,
+              4074
+            ],
+            "box_normalised": [
+              0.0,
+              0.15555555555555556,
+              0.9985294117647059,
+              0.16699346405228757
+            ]
+          },
+          {
+            "raw": "Categories American business executivesAmerican business executivesAmerican businesspeople in the United States1852 establishments in the United StatesTexas state Republicans and",
+            "confidence": 0.3489010807804063,
+            "box_deskewed_yxyx": [
+              488,
+              518,
+              67,
+              3985
+            ],
+            "box_normalised": [
+              0.01642156862745098,
+              0.15947712418300652,
+              0.9767156862745098,
+              0.169281045751634
+            ]
+          },
+          {
+            "raw": "Categories 1887 births1953 deathsPeople from La Scala California California RepublicansAmerican military personnel of American American descentAmerican military personnel of",
+            "confidence": 0.2863614882356607,
+            "box_deskewed_yxyx": [
+              496,
+              547,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.16209150326797386,
+              1.0,
+              0.17875816993464053
+            ]
+          },
+          {
+            "raw": "Human settlement in 195119521952195219521952195219521952195219521952195219521952195219561960196419681972197619801984198819921996200020042008201220162020Winter Olympics195219521952195219521952195619601964196819721976198019841988199219941998200220062010220062010201420182022ndrecededitors1922ndrecededitors",
+            "confidence": 0.5583017115352794,
+            "box_deskewed_yxyx": [
+              532,
+              559,
+              6,
+              4080
+            ],
+            "box_normalised": [
+              0.0014705882352941176,
+              0.1738562091503268,
+              1.0,
+              0.1826797385620915
+            ]
+          },
+          {
+            "raw": "ACCORDEDERationality of the United States Army Commission for the Legislative Assembly of America concerning the Government of America which recommended",
+            "confidence": 0.2637299242117966,
+            "box_deskewed_yxyx": [
+              537,
+              580,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.17549019607843136,
+              1.0,
+              0.1895424836601307
+            ]
+          },
+          {
+            "raw": "Categories Living people1952 births2021 deathsAmerican businesspeople of African American descentAmerican businesspeople of contemporary descentAmerican businesspeople from Knoxville MassachusettsPeople from",
+            "confidence": 0.43875210338126047,
+            "box_deskewed_yxyx": [
+              562,
+              590,
+              27,
+              4080
+            ],
+            "box_normalised": [
+              0.006617647058823529,
+              0.18366013071895426,
+              1.0,
+              0.19281045751633988
+            ]
+          },
+          {
+            "raw": "a b Brown M.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.Porter BroscoursePortermont P.Portermont P.PortermontPortermontPortermontPortermont of the PortermontPortermont P.Portermont P.Portermont P.Portermont",
+            "confidence": 0.22337466074850423,
+            "box_deskewed_yxyx": [
+              570,
+              613,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.18627450980392157,
+              1.0,
+              0.20032679738562092
+            ]
+          },
+          {
+            "raw": "mightyweightweight pursuit of the Winter Olympics at the Olympics for two consecutive different developments that require conventional activities throughout the",
+            "confidence": 0.19231417868327363,
+            "box_deskewed_yxyx": [
+              594,
+              623,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.19411764705882353,
+              1.0,
+              0.20359477124183006
+            ]
+          },
+          {
+            "raw": "Russell RussellBorn 1842 06 01 1 July 1842Chicago Wisconsin USDiedOctober 25 1951 1951 10 25 aged 89 Philadelphia Pennsylvania Pennsylvania Pennsylvania Pennsylvania Pennsylvania",
+            "confidence": 0.3076569038936026,
+            "box_deskewed_yxyx": [
+              603,
+              651,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.19705882352941176,
+              1.0,
+              0.21274509803921568
+            ]
+          },
+          {
+            "raw": "Categories Members of the Massachusetts House of Representatives RepublicansWisconsin Republicans state senatorsWisconsin Republicans Republicans RepublicansWisconsin Republicans Republicans lawyers appointed",
+            "confidence": 0.3586480862547349,
+            "box_deskewed_yxyx": [
+              633,
+              660,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.2068627450980392,
+              1.0,
+              0.21568627450980393
+            ]
+          },
+          {
+            "raw": "Human settlement in 1892American legislation legislation legislation legislation and the Government of America concerning the Government of America concerning environmental health",
+            "confidence": 0.19588683709848684,
+            "box_deskewed_yxyx": [
+              642,
+              686,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.20980392156862746,
+              1.0,
+              0.22418300653594772
+            ]
+          },
+          {
+            "raw": "Categories Newspapers published in Virginia Tennessee Tennessee Tennessee Tennessee Tennessee Tennessee Tennessee Illinois geography stubsHidden categories Articles with short descriptionShort description",
+            "confidence": 0.3453505303410045,
+            "box_deskewed_yxyx": [
+              666,
+              691,
+              122,
+              4003
+            ],
+            "box_normalised": [
+              0.029901960784313727,
+              0.21764705882352942,
+              0.9811274509803921,
+              0.2258169934640523
+            ]
+          },
+          {
+            "raw": "Categories American male singersLiving people1953 birthsPeople from Rochester Tennessee Tennessee Tennessee lawyersAmerican women engineersAmerican male singersAmerican women performersAmerican male",
+            "confidence": 0.25728106709430565,
+            "box_deskewed_yxyx": [
+              672,
+              710,
+              1,
+              4080
+            ],
+            "box_normalised": [
+              0.00024509803921568627,
+              0.2196078431372549,
+              1.0,
+              0.23202614379084968
+            ]
+          },
+          {
+            "raw": "Russell Hammond and his wife Margaret Hughes daughter Francis Robertson Murray Taylor Woodberwood Virginia former American women's association and",
+            "confidence": 0.15927222386711246,
+            "box_deskewed_yxyx": [
+              691,
+              728,
+              0,
+              4075
+            ],
+            "box_normalised": [
+              0.0,
+              0.2258169934640523,
+              0.9987745098039216,
+              0.23790849673202613
+            ]
+          },
+          {
+            "raw": "Human settlement in England EnglandPopulation of the National Register of Historic Places in EnglandPopulation summarized copying time000000000000 Pennsylvania Pennsylvania Pennsylvania PennsylvaniaCoordinates42",
+            "confidence": 0.2144557978864458,
+            "box_deskewed_yxyx": [
+              705,
+              741,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.23039215686274508,
+              1.0,
+              0.24215686274509804
+            ]
+          },
+          {
+            "raw": "Personal detailsBornRussell Marshall Sullivan Pennsylvania Pennsylvania USDied Massachusetts Pennsylvania USDiedJanuary 15 1951 1951 01 15 aged American Conservative Conservative administrator",
+            "confidence": 0.2434141301508795,
+            "box_deskewed_yxyx": [
+              721,
+              759,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.23562091503267973,
+              1.0,
+              0.24803921568627452
+            ]
+          },
+          {
+            "raw": "a b c d e f g h i j. Fitzwilliam James Sullivan Allen Allen et al eds 2003",
+            "confidence": 0.17460387484675663,
+            "box_deskewed_yxyx": [
+              739,
+              797,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.2415032679738562,
+              1.0,
+              0.2604575163398693
+            ]
+          },
+          {
+            "raw": "Categories OrganizationsBusinesspeopleBusinesspeople from Philadelphia Business CommissionBusinesspeople from Virginia California California1860s births1955 deathsAmerican businesspeople from VirginiaAmerican businesspeople from",
+            "confidence": 0.37429190094467013,
+            "box_deskewed_yxyx": [
+              776,
+              812,
+              7,
+              4080
+            ],
+            "box_normalised": [
+              0.001715686274509804,
+              0.25359477124183005,
+              1.0,
+              0.265359477124183
+            ]
+          },
+          {
+            "raw": "a b c d e f g h. Small Bridge of Ireland Baseball Reference required in the middle-thsburgh Pennsylvania Diamondbacks",
+            "confidence": 0.20602395790831474,
+            "box_deskewed_yxyx": [
+              793,
+              822,
+              95,
+              4078
+            ],
+            "box_normalised": [
+              0.023284313725490197,
+              0.25915032679738564,
+              0.9995098039215686,
+              0.26862745098039215
+            ]
+          },
+          {
+            "raw": "Categories University of Edinburgh1952 establishments in Massachusetts JeffersonshireWisconsin legislative sessions established in 19521952 establishments magazines published in MassachusettsBusiness magazines",
+            "confidence": 0.37080902293224516,
+            "box_deskewed_yxyx": [
+              802,
+              839,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.26209150326797387,
+              1.0,
+              0.27418300653594774
+            ]
+          },
+          {
+            "raw": "Categories Unincorporated communities in Virginia County VirginiaUnincorporated communities in VirginiaUnincorporated communities in Virginia County Virginia County Virginia geography stubsPennsylvania PennsylvaniaUnincorporated communities",
+            "confidence": 0.5899970981387371,
+            "box_deskewed_yxyx": [
+              814,
+              862,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.26601307189542484,
+              1.0,
+              0.28169934640522876
+            ]
+          },
+          {
+            "raw": "Human Rights Act 1981 1981 1981 Establishment of the Foreign Relations Commission of the Government of the Philippines Administration Commission concerning",
+            "confidence": 0.2272200836351397,
+            "box_deskewed_yxyx": [
+              841,
+              879,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.27483660130718957,
+              1.0,
+              0.2872549019607843
+            ]
+          },
+          {
+            "raw": "a bibliotheca Reference ID.00080050000 Indiana materUniversity of Virginia Pennsylvania Pennsylvania materUniversity of Virginia at the University of Virginia Pennsylvania Pennsylvania Pennsylvania",
+            "confidence": 0.22262311822350603,
+            "box_deskewed_yxyx": [
+              855,
+              890,
+              0,
+              4072
+            ],
+            "box_normalised": [
+              0.0,
+              0.27941176470588236,
+              0.9980392156862745,
+              0.2908496732026144
+            ]
+          },
+          {
+            "raw": "Personal detailsBorn 1951 12 24 24 September 1951 age 70 Moscow Yugoslavia Australia Australia AustraliaPolitical partyRepublican PartyRepublican PartyRepublican PartyRepublican PartyRepublican Party",
+            "confidence": 0.3043212484497809,
+            "box_deskewed_yxyx": [
+              863,
+              900,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.28202614379084967,
+              1.0,
+              0.29411764705882354
+            ]
+          },
+          {
+            "raw": "Personal detailsBorn 1956 03 25 25 October 1956 age 65 NationalityAmericanPolitical partyRepublican PartyRepublican PartyRepublican Party for Public PolicyRepublican PartyConservative Party",
+            "confidence": 0.3449411417194517,
+            "box_deskewed_yxyx": [
+              881,
+              909,
+              81,
+              4058
+            ],
+            "box_normalised": [
+              0.019852941176470587,
+              0.2879084967320261,
+              0.9946078431372549,
+              0.29705882352941176
+            ]
+          },
+          {
+            "raw": "Categories Living people1962 births2021 deathsAmerican male novelistsAmerican male novelistsAmerican male novelists from CaliforniaAmerican male novelistsAmerican male novelistsAmerican male novel",
+            "confidence": 0.5088603640059187,
+            "box_deskewed_yxyx": [
+              887,
+              927,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.28986928104575166,
+              1.0,
+              0.3029411764705882
+            ]
+          },
+          {
+            "raw": "a b c Hammondson 1887 p. Seattle upon the introduction to Buckinghamshire Louisiana Historical Association Authorization Registration Fellowship Washington Agricultural Research",
+            "confidence": 0.16616485351613608,
+            "box_deskewed_yxyx": [
+              904,
+              933,
+              96,
+              4072
+            ],
+            "box_normalised": [
+              0.023529411764705882,
+              0.2954248366013072,
+              0.9980392156862745,
+              0.30490196078431375
+            ]
+          },
+          {
+            "raw": "Brown Massachusetts189119. The Washington state partyRepublican Senatorfrom the United States Senatorfrom the United States Senatorfrom the American House of Representatives",
+            "confidence": 0.30494528717509845,
+            "box_deskewed_yxyx": [
+              913,
+              951,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.2983660130718954,
+              1.0,
+              0.3107843137254902
+            ]
+          },
+          {
+            "raw": "mackenshire England 18871975 births1944 deathsEnglish cricketersEnglish cricketersEnglish cricketers from London to the middle distancemenwomenSwiss swimming biography stubsHidden categories Use",
+            "confidence": 0.2685810325255681,
+            "box_deskewed_yxyx": [
+              928,
+              966,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3032679738562091,
+              1.0,
+              0.3156862745098039
+            ]
+          },
+          {
+            "raw": "Personal detailsBorn 1875 04 01 1 April 1875Philadelphia Australia Australia AustraliaDiedSeptember 5 1951 1951 09 05 aged 85 Philadelphia AustraliaNationalityAustralianEducationUniversity",
+            "confidence": 0.3156112204884323,
+            "box_deskewed_yxyx": [
+              944,
+              985,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3084967320261438,
+              1.0,
+              0.32189542483660133
+            ]
+          },
+          {
+            "raw": "Categories Rural localities in Arkhandevlinsky District geography stubsHidden categories CS1 Polish articles with short descriptionShort description matches WikidataCoordinates",
+            "confidence": 0.5379514891529368,
+            "box_deskewed_yxyx": [
+              960,
+              991,
+              6,
+              4020
+            ],
+            "box_normalised": [
+              0.0014705882352941176,
+              0.3137254901960784,
+              0.9852941176470589,
+              0.3238562091503268
+            ]
+          },
+          {
+            "raw": "Human settlement in England EnglandWashingtonshire EnglandPopulation of the United Kingdom of the United Kingdom of EnglandPopulation neededSeptember 18 1982Pages containing",
+            "confidence": 0.21508603320837102,
+            "box_deskewed_yxyx": [
+              971,
+              1006,
+              0,
+              4079
+            ],
+            "box_normalised": [
+              0.0,
+              0.3173202614379085,
+              0.9997549019607843,
+              0.3287581699346405
+            ]
+          },
+          {
+            "raw": "Categories Businesspeople from Rochester Pennsylvania1902 birthsBusinesspeople from PennsylvaniaBusinesspeople from Pennsylvania 1900s births1977 deaths from Pennsylvania20th century American lawyers",
+            "confidence": 0.4060113753624491,
+            "box_deskewed_yxyx": [
+              984,
+              1031,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3215686274509804,
+              1.0,
+              0.3369281045751634
+            ]
+          },
+          {
+            "raw": "a b Major General Election Commission Commission Commission Subcommittee Commission Commission Commission October 21 2007 SECRET-Federal Commission Commission Commission of",
+            "confidence": 0.16231824168841347,
+            "box_deskewed_yxyx": [
+              1004,
+              1048,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3281045751633987,
+              1.0,
+              0.34248366013071896
+            ]
+          },
+          {
+            "raw": "Catherine MurphyPersonal informationFull nameWilliam Hughes VirginiaBorn 1913 12 15 15 October 1913 1913 10 15 aged 85 SpringfieldshireNationalityAmerican",
+            "confidence": 0.28715456164403713,
+            "box_deskewed_yxyx": [
+              1024,
+              1054,
+              110,
+              4080
+            ],
+            "box_normalised": [
+              0.02696078431372549,
+              0.33464052287581697,
+              1.0,
+              0.34444444444444444
+            ]
+          },
+          {
+            "raw": "American film posterDirected byMichael BrownStarringFranklin Allen Jr Jr et al July February 1 2017 ATVOYTIDYTIDY INCLUDED OUT PRODICTION",
+            "confidence": 0.16583327533311898,
+            "box_deskewed_yxyx": [
+              1031,
+              1079,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3369281045751634,
+              1.0,
+              0.35261437908496734
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England EnglandPopulation2 years ago of the United Kingdom's 12th century borough boroughs.0002500025000",
+            "confidence": 0.15333670487704965,
+            "box_deskewed_yxyx": [
+              1056,
+              1095,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.34509803921568627,
+              1.0,
+              0.35784313725490197
+            ]
+          },
+          {
+            "raw": "a bibliography of Western Australia which has been established at the National Register of Historic Places Registration with the",
+            "confidence": 0.22260552373169865,
+            "box_deskewed_yxyx": [
+              1073,
+              1102,
+              26,
+              4079
+            ],
+            "box_normalised": [
+              0.006372549019607843,
+              0.3506535947712418,
+              0.9997549019607843,
+              0.36013071895424836
+            ]
+          },
+          {
+            "raw": "Human settlement in 1951Health carehouse at the University of Virginia House of Representativesfrom the American Government of AustraliaGovernment of the",
+            "confidence": 0.19617530058099905,
+            "box_deskewed_yxyx": [
+              1080,
+              1123,
+              4,
+              4080
+            ],
+            "box_normalised": [
+              0.000980392156862745,
+              0.35294117647058826,
+              1.0,
+              0.36699346405228755
+            ]
+          },
+          {
+            "raw": "Personal detailsBorn 1951 12 08 September 8 1951 age 70 Brooklyn Pennsylvania USDiedAugust 5 1951 aged 79 NationalityAmericanPolitical partyRepublicanEducationWisconsin PennsylvaniaPolitical partyRepublican",
+            "confidence": 0.3394014508441791,
+            "box_deskewed_yxyx": [
+              1097,
+              1135,
+              3,
+              4080
+            ],
+            "box_normalised": [
+              0.0007352941176470588,
+              0.3584967320261438,
+              1.0,
+              0.3709150326797386
+            ]
+          },
+          {
+            "raw": "Categories 1887 births1957 deaths19th century American lawyersAmerican lawyers of the American American American American lawyersAmerican lawyers of American American",
+            "confidence": 0.3113444403408095,
+            "box_deskewed_yxyx": [
+              1112,
+              1160,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3633986928104575,
+              1.0,
+              0.3790849673202614
+            ]
+          },
+          {
+            "raw": "Publication dateMay 15 1951 05 15 April 15 1951Monashville WisconsinDiedOctober 25 1951 aged 55 Hartford States Virginia PennsylvaniaEducationGeorge Washington VirginiaEducationSouthern",
+            "confidence": 0.20477815308998792,
+            "box_deskewed_yxyx": [
+              1136,
+              1175,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3712418300653595,
+              1.0,
+              0.3839869281045752
+            ]
+          },
+          {
+            "raw": "Categories 1921 births2011 deaths20th century American lawyersAmerican lawyers of American descentAmerican lawyers of American businesspeopleAmerican businesspeople from VirginiaAmerican businesspeople",
+            "confidence": 0.38714367168187963,
+            "box_deskewed_yxyx": [
+              1149,
+              1192,
+              91,
+              4080
+            ],
+            "box_normalised": [
+              0.02230392156862745,
+              0.37549019607843137,
+              1.0,
+              0.3895424836601307
+            ]
+          },
+          {
+            "raw": "a b Brown Bill May 24 2018 Wednesday Cable Ratings Cable Ratings CBS appearance Chris Hopkinsfrom the Philadelphia Philliesfrom the",
+            "confidence": 0.1830300416471157,
+            "box_deskewed_yxyx": [
+              1168,
+              1201,
+              34,
+              4080
+            ],
+            "box_normalised": [
+              0.008333333333333333,
+              0.38169934640522873,
+              1.0,
+              0.39248366013071895
+            ]
+          },
+          {
+            "raw": "Personal detailsBorn 1951 09 07 7 January 1951 age 70 Leicester England Australia Australia Canada California California California California California USDiedSeptember",
+            "confidence": 0.26515066421440225,
+            "box_deskewed_yxyx": [
+              1176,
+              1214,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.3843137254901961,
+              1.0,
+              0.39673202614379083
+            ]
+          },
+          {
+            "raw": "Categories 1887 birthsAmerican male sailors players of American descentAmerican male sailors players of American descentAmerican male sailors playersAmerican male equestrians",
+            "confidence": 0.39310639005891174,
+            "box_deskewed_yxyx": [
+              1193,
+              1226,
+              259,
+              4080
+            ],
+            "box_normalised": [
+              0.06348039215686274,
+              0.38986928104575164,
+              1.0,
+              0.40065359477124185
+            ]
+          },
+          {
+            "raw": "Categories 1887 births1953 deathsAmerican philanthropistsAmerican businesspeople of American descentAmerican male sailors of the American Union countryAfrican American philanthropists and",
+            "confidence": 0.35877803975674044,
+            "box_deskewed_yxyx": [
+              1199,
+              1232,
+              11,
+              4080
+            ],
+            "box_normalised": [
+              0.002696078431372549,
+              0.3918300653594771,
+              1.0,
+              0.40261437908496733
+            ]
+          },
+          {
+            "raw": "Categories 1891 birthsAmerican male sailors players of the United States Navy personnel of the 1960s birth stubsAmerican male sailorswomen",
+            "confidence": 0.31985871739434213,
+            "box_deskewed_yxyx": [
+              1209,
+              1255,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.39509803921568626,
+              1.0,
+              0.41013071895424835
+            ]
+          },
+          {
+            "raw": "Categories Organizations based in MissouriBusiness organizations established in 1951American political organizations established in 195119511952 establishments in MissouriWisconsin legislation disambiguation",
+            "confidence": 0.3614089496792312,
+            "box_deskewed_yxyx": [
+              1231,
+              1271,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4022875816993464,
+              1.0,
+              0.41535947712418303
+            ]
+          },
+          {
+            "raw": "a b c BlackpoolPersonal informationBorn 1956 10 May 1956 age 65 South Carolina USDiedOctober 15 1956 1956 10 15 aged",
+            "confidence": 0.25771984199076525,
+            "box_deskewed_yxyx": [
+              1247,
+              1285,
+              5,
+              4080
+            ],
+            "box_normalised": [
+              0.0012254901960784314,
+              0.40751633986928104,
+              1.0,
+              0.4199346405228758
+            ]
+          },
+          {
+            "raw": "a b c d e f g h. Delegates House of Commons House of Representativesfrom the 1960s.000,000High-Highlyweight handed arm off",
+            "confidence": 0.22041271278085744,
+            "box_deskewed_yxyx": [
+              1264,
+              1302,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4130718954248366,
+              1.0,
+              0.42549019607843136
+            ]
+          },
+          {
+            "raw": "a b Church Massachusetts Senatorfrom Massachusetts Massachusetts Massachusetts Department of Transportation 1951 1951 1955 1955 Massachusetts Washington Business Representative",
+            "confidence": 0.2519315799782159,
+            "box_deskewed_yxyx": [
+              1281,
+              1317,
+              3,
+              4074
+            ],
+            "box_normalised": [
+              0.0007352941176470588,
+              0.41862745098039217,
+              0.9985294117647059,
+              0.4303921568627451
+            ]
+          },
+          {
+            "raw": "a b c Blackman Massachusetts Department of Transportation Administration September October 15 1951 Washington Washington Washington Washington Department of",
+            "confidence": 0.20837521074688256,
+            "box_deskewed_yxyx": [
+              1298,
+              1326,
+              119,
+              4080
+            ],
+            "box_normalised": [
+              0.029166666666666667,
+              0.4241830065359477,
+              1.0,
+              0.43333333333333335
+            ]
+          },
+          {
+            "raw": "a b c Blacksmithshire Massachusetts House of Representativesfrom the National Register of Historic Places from the 1913 Reichingland Massachusetts Virginia Pennsylvania Pennsylvania",
+            "confidence": 0.2563357706393726,
+            "box_deskewed_yxyx": [
+              1304,
+              1345,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4261437908496732,
+              1.0,
+              0.4395424836601307
+            ]
+          },
+          {
+            "raw": "a b Brown Massachusetts Department of Agriculture Administration of Public Health Administration December 2007 Administration Commission Commission and Government responsible",
+            "confidence": 0.196803068878246,
+            "box_deskewed_yxyx": [
+              1321,
+              1367,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4316993464052288,
+              1.0,
+              0.4467320261437909
+            ]
+          },
+          {
+            "raw": "the world was originally formed around 1950s.00050005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005000050000500005200500005000050000500005000050000500005000050000500005000050000",
+            "confidence": 0.4305094200585301,
+            "box_deskewed_yxyx": [
+              1343,
+              1382,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4388888888888889,
+              1.0,
+              0.4516339869281046
+            ]
+          },
+          {
+            "raw": "Categories Living peopleAmerican male singersAmerican male singersAmerican people of American descentAmerican male singersAmerican male performers of American womenAmerican male performersAmerican",
+            "confidence": 0.4142460555789585,
+            "box_deskewed_yxyx": [
+              1358,
+              1391,
+              9,
+              3982
+            ],
+            "box_normalised": [
+              0.0022058823529411764,
+              0.4437908496732026,
+              0.9759803921568627,
+              0.4545751633986928
+            ]
+          },
+          {
+            "raw": "Personal detailsBorn1905 age 65 66 66 67 Nationality South CarolinaPolitical partyRepublican PartyRepublican PartyRepublican PartyRepublican Party of the",
+            "confidence": 0.28904203207604534,
+            "box_deskewed_yxyx": [
+              1368,
+              1407,
+              0,
+              3961
+            ],
+            "box_normalised": [
+              0.0,
+              0.4470588235294118,
+              0.9708333333333333,
+              0.4598039215686274
+            ]
+          },
+          {
+            "raw": "Mr. KennedyMember of the Senatefrom the Senate of the Senatefrom the Senate of the Senatefrom the Senate of Representativesfrom Massachusettsfrom Massachusetts",
+            "confidence": 0.34834186409901163,
+            "box_deskewed_yxyx": [
+              1386,
+              1421,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.45294117647058824,
+              1.0,
+              0.4643790849673203
+            ]
+          },
+          {
+            "raw": "a b Buckley RussellBorn 1958 10 25 October 25 1958 age 63 Washington DC unless noted Canadian businesspeopleAmerican businesspeopleBusinesspeopleBusinesspeopleBusinesspeople from",
+            "confidence": 0.30908074303579874,
+            "box_deskewed_yxyx": [
+              1397,
+              1451,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4565359477124183,
+              1.0,
+              0.4741830065359477
+            ]
+          },
+          {
+            "raw": "Categories 1921 births1999 deathsWriters from Victoria Australia Australia RepublicansAustralian rules biography stubsAustralian rules biography stubs birth stubsAustralian rules biography stubsHidden",
+            "confidence": 0.38800173983230235,
+            "box_deskewed_yxyx": [
+              1424,
+              1452,
+              0,
+              3910
+            ],
+            "box_normalised": [
+              0.0,
+              0.465359477124183,
+              0.9583333333333334,
+              0.4745098039215686
+            ]
+          },
+          {
+            "raw": "RhodesneauBorn 1951 08 01 August 1 1951 age 70 NationalityAmericanPolitical partyRepublican PartyRepublican PartyRepublican PartyRepublican PartyRepublicanSpouse s Maurice who wrote",
+            "confidence": 0.2958397165442646,
+            "box_deskewed_yxyx": [
+              1433,
+              1470,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.46830065359477124,
+              1.0,
+              0.4803921568627451
+            ]
+          },
+          {
+            "raw": "Categories Unincorporated communities in Missouri County MissouriUnincorporated communities in Missouri County Missouri geography stubs Missouri geography stubs Missouri geography stubsMississippi geography stubs",
+            "confidence": 0.5198186706472707,
+            "box_deskewed_yxyx": [
+              1452,
+              1487,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4745098039215686,
+              1.0,
+              0.48594771241830065
+            ]
+          },
+          {
+            "raw": "Categories 1887 establishments in Canada County AlabamaBusinesspeople from Washington state Republicans from Washington state Republicans",
+            "confidence": 0.23549470346235876,
+            "box_deskewed_yxyx": [
+              1467,
+              1493,
+              144,
+              3849
+            ],
+            "box_normalised": [
+              0.03529411764705882,
+              0.47941176470588237,
+              0.9433823529411764,
+              0.48790849673202613
+            ]
+          },
+          {
+            "raw": "Metropolitan Route 125000 highlighted in Canada Arkansas Route. Tennessee Pennsylvania Department of Public high schools Washington Public high schools and",
+            "confidence": 0.1601233295098278,
+            "box_deskewed_yxyx": [
+              1472,
+              1513,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.48104575163398694,
+              1.0,
+              0.49444444444444446
+            ]
+          },
+          {
+            "raw": "Human settlement in 1951Mauffrey Massachusetts United StatesMauffrey Massachusetts United States Senatorfrom the state of Massachusetts House of Representativesfrom Massachusetts Virginia Pennsylvania Pennsylvania",
+            "confidence": 0.27836122054078394,
+            "box_deskewed_yxyx": [
+              1489,
+              1526,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.4866013071895425,
+              1.0,
+              0.49869281045751634
+            ]
+          },
+          {
+            "raw": "Categories 1874 births1953 deathsAmerican male sailors playersAmerican male sailors playersAmerican male sailorspeople from Virginia19th century American engineersAmerican male sailors playersAmerican",
+            "confidence": 0.32455205226474976,
+            "box_deskewed_yxyx": [
+              1506,
+              1545,
+              2,
+              4080
+            ],
+            "box_normalised": [
+              0.0004901960784313725,
+              0.492156862745098,
+              1.0,
+              0.5049019607843137
+            ]
+          },
+          {
+            "raw": "PublicationPublisherMarvel ComicsPublisher s Federal Library of AmericaPublisher s Federal AffairsPublisher s Federal Affairs Publication dateMay 15 1957 1957-SubjectIndependent information",
+            "confidence": 0.12958661609670882,
+            "box_deskewed_yxyx": [
+              1520,
+              1559,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.49673202614379086,
+              1.0,
+              0.5094771241830065
+            ]
+          },
+          {
+            "raw": "American companyAmerican CollegeGeneral Representative of Health Resources Administration Washington Washington Pennsylvania Washington GA 1950 1951 Significant commercial retail and other",
+            "confidence": 0.16225362607971988,
+            "box_deskewed_yxyx": [
+              1536,
+              1566,
+              11,
+              3986
+            ],
+            "box_normalised": [
+              0.002696078431372549,
+              0.5019607843137255,
+              0.9769607843137255,
+              0.5117647058823529
+            ]
+          },
+          {
+            "raw": "a b Government Department of Agriculture for the Government of Australia's Office of the Government of Agriculture and the",
+            "confidence": 0.2870420989921452,
+            "box_deskewed_yxyx": [
+              1548,
+              1598,
+              108,
+              4080
+            ],
+            "box_normalised": [
+              0.026470588235294117,
+              0.5058823529411764,
+              1.0,
+              0.5222222222222223
+            ]
+          },
+          {
+            "raw": "Human settlement in EnglandWashington Massachusetts United StatesWORLDHAMLYSOUTHLYTON W.000800063500063500063500060006000600060006000600060006000600060006000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000600006000060000",
+            "confidence": 0.30019013579704007,
+            "box_deskewed_yxyx": [
+              1577,
+              1608,
+              105,
+              4080
+            ],
+            "box_normalised": [
+              0.025735294117647058,
+              0.515359477124183,
+              1.0,
+              0.5254901960784314
+            ]
+          },
+          {
+            "raw": "Most ReverendWilliam LeipzigWilliam LeipzigWilliam Leipzig daughter of William Leipzig daughter of Leipzig from 1900 to 1900Terming uponthebeshire Cambridge Massachusetts Massachusetts",
+            "confidence": 0.27477508015631347,
+            "box_deskewed_yxyx": [
+              1585,
+              1630,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5179738562091504,
+              1.0,
+              0.5326797385620915
+            ]
+          },
+          {
+            "raw": "Missouri RepublicansMissouri Democrats from 1951Minnesota Democrats represented the American Union Department of Statistics 1951American business-American non profit university and",
+            "confidence": 0.23111410023442172,
+            "box_deskewed_yxyx": [
+              1605,
+              1654,
+              1,
+              4080
+            ],
+            "box_normalised": [
+              0.00024509803921568627,
+              0.5245098039215687,
+              1.0,
+              0.5405228758169934
+            ]
+          },
+          {
+            "raw": "American Broadcasting AssociationFoundedAugust 5 1891 for Pennsylvania Senator of Representativesfrom the American American Revolutionary Service Administration Service Personnel Commission which",
+            "confidence": 0.15399552614737502,
+            "box_deskewed_yxyx": [
+              1632,
+              1679,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5333333333333333,
+              1.0,
+              0.5486928104575164
+            ]
+          },
+          {
+            "raw": "a similar copy that the U.S. although the local place has been designed with the parallel killer's successful",
+            "confidence": 0.17637317815565892,
+            "box_deskewed_yxyx": [
+              1656,
+              1688,
+              0,
+              3974
+            ],
+            "box_normalised": [
+              0.0,
+              0.5411764705882353,
+              0.9740196078431372,
+              0.5516339869281046
+            ]
+          },
+          {
+            "raw": "a b c Buckley R. Pennsylvania U. Pennsylvania Pennsylvania Department of Transportation Washington Pennsylvania Pennsylvania Department of Transportation Department of",
+            "confidence": 0.2552040695709525,
+            "box_deskewed_yxyx": [
+              1665,
+              1693,
+              123,
+              4080
+            ],
+            "box_normalised": [
+              0.030147058823529412,
+              0.5441176470588235,
+              1.0,
+              0.5532679738562092
+            ]
+          },
+          {
+            "raw": "Categories Rivers of England185218521852195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219",
+            "confidence": 0.6535138095685826,
+            "box_deskewed_yxyx": [
+              1676,
+              1718,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5477124183006536,
+              1.0,
+              0.561437908496732
+            ]
+          },
+          {
+            "raw": "Census designated placeU.F.S.F.S.F.S.F.S.F.S.S.O.F.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.",
+            "confidence": 0.38205270536791663,
+            "box_deskewed_yxyx": [
+              1692,
+              1727,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5529411764705883,
+              1.0,
+              0.5643790849673203
+            ]
+          },
+          {
+            "raw": "Categories 1887 births1953 deathsAmerican male rowers of American descentAmerican male rowers of American descentPeople from Milwaukee TennesseeAmerican businesspeople from",
+            "confidence": 0.40583736508410856,
+            "box_deskewed_yxyx": [
+              1706,
+              1735,
+              123,
+              4080
+            ],
+            "box_normalised": [
+              0.030147058823529412,
+              0.5575163398692811,
+              1.0,
+              0.5669934640522876
+            ]
+          },
+          {
+            "raw": "Publication dateMay 25 1956 1957 05 25 aged 55 NationalityAmerican AmericanEducationBusinesspeople from Tennessee CaliforniaAmerican businesspeoplepeople from Wisconsin Massachusetts Tennessee Massachusetts",
+            "confidence": 0.23611554412575173,
+            "box_deskewed_yxyx": [
+              1715,
+              1750,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5604575163398693,
+              1.0,
+              0.5718954248366013
+            ]
+          },
+          {
+            "raw": "a b Beyer Richard L et al 2003 01 01 Early American American American Revolutionaries Association of America Pennsylvania Pennsylvania Pennsylvania Pennsylvania",
+            "confidence": 0.18942030668290094,
+            "box_deskewed_yxyx": [
+              1730,
+              1775,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.565359477124183,
+              1.0,
+              0.5800653594771242
+            ]
+          },
+          {
+            "raw": "Reed WilliamsBorn 1956 12 25 25 October 1956 age 66 Manchester Australia Australia Australia Australia Australia Australia Australia Pennsylvania Australia Australia Australia AustraliaNationalityAmerican",
+            "confidence": 0.22239516104887336,
+            "box_deskewed_yxyx": [
+              1750,
+              1791,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5718954248366013,
+              1.0,
+              0.5852941176470589
+            ]
+          },
+          {
+            "raw": "Categories 1891 births1979 deathsPeople from New ZealandEnglish people of Welsh descentEnglish businesspeople from Glasgow MassachusettsPeople from Wycombe MassachusettsPeople from Leidenheim",
+            "confidence": 0.28185922706055466,
+            "box_deskewed_yxyx": [
+              1765,
+              1812,
+              88,
+              4080
+            ],
+            "box_normalised": [
+              0.021568627450980392,
+              0.576797385620915,
+              1.0,
+              0.592156862745098
+            ]
+          },
+          {
+            "raw": "Categories American male modelsAmerican male boxersAmerican male boxersLiving peopleAmerican male boxerswomenHeavy metal and white boxerswomen1980s heavy metalwomenAmerican male boxersHeavy",
+            "confidence": 0.3156091135632603,
+            "box_deskewed_yxyx": [
+              1783,
+              1822,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5826797385620915,
+              1.0,
+              0.5954248366013072
+            ]
+          },
+          {
+            "raw": "commonwealth Universities Commission to the House of Representatives Legislature of Representatives Administration Commission Commission Office of the Government Commission recommended",
+            "confidence": 0.18494420276508444,
+            "box_deskewed_yxyx": [
+              1802,
+              1846,
+              81,
+              4080
+            ],
+            "box_normalised": [
+              0.019852941176470587,
+              0.5888888888888889,
+              1.0,
+              0.6032679738562091
+            ]
+          },
+          {
+            "raw": "Human settlement in England EnglandHahnemannshireHahnemannshire Englandshire Englandshire Englandshire Englandshire Englandshire Englandshire EnglandPopulation2.2 OS grid referenceNS0025652525252525252525252525252525252525252525252525252525252525262526252627252526272527252725262725272527252725272527252725272527252725272527252725272527252725272527252725272527252725",
+            "confidence": 0.1586008103286001,
+            "box_deskewed_yxyx": [
+              1827,
+              1864,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.5970588235294118,
+              1.0,
+              0.6091503267973856
+            ]
+          },
+          {
+            "raw": "Human settlement in England EnglandHahnemannshire EnglandHahnemannshire England church church church church church church church church church churchhousehousehousehouse mouthhousehouse mouth of the churchhousehousehouseLocation within",
+            "confidence": 0.2076933953641325,
+            "box_deskewed_yxyx": [
+              1841,
+              1887,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6016339869281045,
+              1.0,
+              0.6166666666666667
+            ]
+          },
+          {
+            "raw": "five frequently studied lithographers from Detroit Pennsylvania Pennsylvania Pennsylvania Department of Education 1951 July 1982 1972 Pennsylvania business correspondence with",
+            "confidence": 0.26862746170158214,
+            "box_deskewed_yxyx": [
+              1864,
+              1893,
+              33,
+              4080
+            ],
+            "box_normalised": [
+              0.008088235294117648,
+              0.6091503267973856,
+              1.0,
+              0.6186274509803922
+            ]
+          },
+          {
+            "raw": "Human Rights InstituteAddressWashington Pennsylvania Pennsylvania Pennsylvania Pennsylvania Pennsylvania PennsylvaniaCoordinates42 45 S. 1 W. 7. S. W. 7.000S.S.S.COSM.M.M.MPCOSOME Pennsylvania",
+            "confidence": 0.21852711527239602,
+            "box_deskewed_yxyx": [
+              1872,
+              1909,
+              5,
+              4080
+            ],
+            "box_normalised": [
+              0.0012254901960784314,
+              0.611764705882353,
+              1.0,
+              0.6238562091503268
+            ]
+          },
+          {
+            "raw": "a b c d e f g h. Broadbentage Farmhouse Farmhousehousehousehousehousehousehousehousehousehousehousehousehousehouse mouth of the River's mouthyardhousehousehouse and greenhouse",
+            "confidence": 0.14667058070339264,
+            "box_deskewed_yxyx": [
+              1887,
+              1935,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6166666666666667,
+              1.0,
+              0.6323529411764706
+            ]
+          },
+          {
+            "raw": "1962 NFL Draft seasonMissouri 500nd overallOverallOverallOverallOverallOverallashington Conference placeSeptember 1962 to 1967Last appearance1959s overall robinball length",
+            "confidence": 0.1605286065643639,
+            "box_deskewed_yxyx": [
+              1911,
+              1953,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6245098039215686,
+              1.0,
+              0.638235294117647
+            ]
+          },
+          {
+            "raw": "Human settlement in EnglandPopulation of the United StatesBranch Parliament of EnglandPopulation summarized to the United StatesBranch Parliamentforning House within the",
+            "confidence": 0.2812302278818004,
+            "box_deskewed_yxyx": [
+              1927,
+              1976,
+              83,
+              4080
+            ],
+            "box_normalised": [
+              0.02034313725490196,
+              0.6297385620915033,
+              1.0,
+              0.6457516339869281
+            ]
+          },
+          {
+            "raw": "a b c d e f g h. Feck-OccupationActressman actress actress and television producer and musician manager producer producer photographer and philanthropist",
+            "confidence": 0.19951080994342163,
+            "box_deskewed_yxyx": [
+              1953,
+              1992,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.638235294117647,
+              1.0,
+              0.6509803921568628
+            ]
+          },
+          {
+            "raw": "One conference advertisement's most controversial non partisan organizations has recognized national development for the multilateral championship Additionally the Government",
+            "confidence": 0.1654073691967255,
+            "box_deskewed_yxyx": [
+              1969,
+              1997,
+              0,
+              4076
+            ],
+            "box_normalised": [
+              0.0,
+              0.6434640522875817,
+              0.9990196078431373,
+              0.6526143790849673
+            ]
+          },
+          {
+            "raw": "a b c d Schaffinger 2000 Type of American historyAustraliaOther history of Australia Australia Australia AustraliaType of AustraliaType of serviceResearch typePublication-Service information",
+            "confidence": 0.1668658614980751,
+            "box_deskewed_yxyx": [
+              1975,
+              2014,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6454248366013072,
+              1.0,
+              0.6581699346405229
+            ]
+          },
+          {
+            "raw": "Categories Unincorporated communities in PennsylvaniaUnincorporated communities in Virginia County VirginiaUnincorporated communities in Pennsylvania Pennsylvania geography stubsVirginia statistical areaLouisiana metropolitan communities",
+            "confidence": 0.4342089497545847,
+            "box_deskewed_yxyx": [
+              1992,
+              2034,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6509803921568628,
+              1.0,
+              0.6647058823529411
+            ]
+          },
+          {
+            "raw": "a b c d e f g. B. B. B. Amphitheatre Database of the Netherlands Database of the Netherlands Retrieved September",
+            "confidence": 0.30788279821216696,
+            "box_deskewed_yxyx": [
+              2005,
+              2057,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6552287581699346,
+              1.0,
+              0.6722222222222223
+            ]
+          },
+          {
+            "raw": "a b c BlackpoolBorn 1956 10 25 25 January 1956 age 65 NationalityAmericanEducationBusinessman teacher of Canada Pennsylvania Pennsylvania PennsylvaniaKnown forbusinessman Pennsylvania Pennsylvania",
+            "confidence": 0.23768036929697126,
+            "box_deskewed_yxyx": [
+              2028,
+              2069,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6627450980392157,
+              1.0,
+              0.6761437908496732
+            ]
+          },
+          {
+            "raw": "a b c.m.m.r.g.c.c.c. i.m.e.evelopmentstandquarters Manchester England England Pennsylvania Landmarks Commission Commission of Australia Pennsylvania Bureau of Agriculture Commission",
+            "confidence": 0.25486900119582284,
+            "box_deskewed_yxyx": [
+              2047,
+              2086,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.668954248366013,
+              1.0,
+              0.6816993464052288
+            ]
+          },
+          {
+            "raw": "a b c.United States Bureau of Health-Washington States Department of Health-000000 Virginia Department of Health Administrationfrom the",
+            "confidence": 0.198251018117114,
+            "box_deskewed_yxyx": [
+              2065,
+              2112,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6748366013071896,
+              1.0,
+              0.6901960784313725
+            ]
+          },
+          {
+            "raw": "Categories Organizations established in 1951American legislation established in 1951American legislation in FloridaAmerican legislation established in 19511951 establishments in Florida",
+            "confidence": 0.28606001295413236,
+            "box_deskewed_yxyx": [
+              2088,
+              2122,
+              3,
+              4080
+            ],
+            "box_normalised": [
+              0.0007352941176470588,
+              0.6823529411764706,
+              1.0,
+              0.6934640522875817
+            ]
+          },
+          {
+            "raw": "Human Rights Organization 1981 82000StatusState RepublicansState Senatorfrom Massachusettsfrom the 1950s.Octrerey 1st century Massachusetts Congress Administration Commission Commission 1981 198219831983198319831983198319831983198319831983198319851985198519851985198519851985",
+            "confidence": 0.1848789990376247,
+            "box_deskewed_yxyx": [
+              2096,
+              2143,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6849673202614379,
+              1.0,
+              0.7003267973856209
+            ]
+          },
+          {
+            "raw": "a b c. Schoettling53rd century English Columbia Southern Hemisphere England Railway Reserve Railway Administration Commissionfor Canada Washington County Virginia Pennsylvania Department",
+            "confidence": 0.1264364967834104,
+            "box_deskewed_yxyx": [
+              2117,
+              2151,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6918300653594771,
+              1.0,
+              0.7029411764705882
+            ]
+          },
+          {
+            "raw": "a b c d Pharmacokinetics American Mathematical Society of America Volume 1 1991 Clinical resources Commission Commission of America Virginia Mississippi Environmental",
+            "confidence": 0.1790350652032968,
+            "box_deskewed_yxyx": [
+              2127,
+              2168,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.6950980392156862,
+              1.0,
+              0.7084967320261438
+            ]
+          },
+          {
+            "raw": "a b c d e f g h i jeuwigshire England Factfinder for the Government of Australia Archived from the original",
+            "confidence": 0.2883132671440007,
+            "box_deskewed_yxyx": [
+              2143,
+              2190,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7003267973856209,
+              1.0,
+              0.7156862745098039
+            ]
+          },
+          {
+            "raw": "Categories American physiciansBusinesspeople from London Virginia1854 births1955 deathsAmerican women lawyers from Virginia19th century American lawyersAmerican women engineersAmerican lawyersBusinesspeople from VirginiaBusinesspeople",
+            "confidence": 0.3486260980584909,
+            "box_deskewed_yxyx": [
+              2169,
+              2207,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7088235294117647,
+              1.0,
+              0.7212418300653595
+            ]
+          },
+          {
+            "raw": "Categories Unincorporated communities in Washington D C. PennsylvaniaUnincorporated communities in Virginia County Virginia County VirginiaSouthern American communities in Virginia",
+            "confidence": 0.42077367009543243,
+            "box_deskewed_yxyx": [
+              2182,
+              2223,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7130718954248366,
+              1.0,
+              0.7264705882352941
+            ]
+          },
+          {
+            "raw": "a b c dSOADECHEBIOGRAPHY Database CUS Number of birth- Missing or empty description requiredECmethyleneoxygenetic pathway for the corresponding body-Interchange",
+            "confidence": 0.21007612166676287,
+            "box_deskewed_yxyx": [
+              2198,
+              2242,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7183006535947712,
+              1.0,
+              0.7326797385620915
+            ]
+          },
+          {
+            "raw": "a b c BlackheadAlso known asNYSE Washington Daley's first issue of several occasions occurred in October 1955Background informationBirth nameJackie Reynolds",
+            "confidence": 0.16674225887048044,
+            "box_deskewed_yxyx": [
+              2211,
+              2257,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7225490196078431,
+              1.0,
+              0.7375816993464053
+            ]
+          },
+          {
+            "raw": "Human settlement in England EnglandPopulation summarized as of 2010 1 OS grid referenceNSG000006065 National Park Service ID.00020022000 National Register of Historic Places Registration",
+            "confidence": 0.21778671574212882,
+            "box_deskewed_yxyx": [
+              2233,
+              2281,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7297385620915032,
+              1.0,
+              0.7454248366013072
+            ]
+          },
+          {
+            "raw": "Human settlement in Massachusetts Massachusetts United Statesfrom the United States Geological Survey of the United States Geological Survey document Skinner PennsylvaniaPhiladelphia",
+            "confidence": 0.2748965652959308,
+            "box_deskewed_yxyx": [
+              2254,
+              2294,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7366013071895425,
+              1.0,
+              0.7496732026143791
+            ]
+          },
+          {
+            "raw": "a b c d e f g h. Pennsylvania Phillies0000 Pennsylvania Australia U.000 Virginia U. Pennsylvania Factfinder Geographic Names",
+            "confidence": 0.23634139234406573,
+            "box_deskewed_yxyx": [
+              2274,
+              2318,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7431372549019608,
+              1.0,
+              0.757516339869281
+            ]
+          },
+          {
+            "raw": "a b c d Pharmacology Research Administration Commission Commission Commission of Transportation Administration Commission Commission Commission Commission of Agriculture Administration Administration Department",
+            "confidence": 0.16947638228705883,
+            "box_deskewed_yxyx": [
+              2295,
+              2345,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.75,
+              1.0,
+              0.7663398692810458
+            ]
+          },
+          {
+            "raw": "Press active18 September 1951195219521952195219521952195219521952195219521952195219521952195219521952195219521952195219521956196omphismpique opera19561960196419681972197619801984198819921996200020042008201220162020Winter Olympics19521956196019641968197219761980198419881992199419982002200620102014201820222022202220222022202220222022202220222022",
+            "confidence": 0.5637006809489706,
+            "box_deskewed_yxyx": [
+              2322,
+              2361,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7588235294117647,
+              1.0,
+              0.7715686274509804
+            ]
+          },
+          {
+            "raw": "Missouri Motors Commission 1981 to 1986 to establish the Philippines Department of Transportation Administration Administration Commission which provides undergraduate and philanthropistship-Independent",
+            "confidence": 0.17617604986194432,
+            "box_deskewed_yxyx": [
+              2333,
+              2366,
+              0,
+              4066
+            ],
+            "box_normalised": [
+              0.0,
+              0.7624183006535947,
+              0.9965686274509804,
+              0.773202614379085
+            ]
+          },
+          {
+            "raw": "Missouri Republicans1902190219021902 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913 1913",
+            "confidence": 0.3161863720490522,
+            "box_deskewed_yxyx": [
+              2344,
+              2394,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7660130718954249,
+              1.0,
+              0.7823529411764706
+            ]
+          },
+          {
+            "raw": "a b c d Greenberg W.W.W.W.W.W.W.W. W.W. Long Beach Washington Avenue Pennsylvania Pennsylvania Pennsylvania Pennsylvania Pennsylvania Department of Agriculture Administration Department",
+            "confidence": 0.24658265406814595,
+            "box_deskewed_yxyx": [
+              2366,
+              2415,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.773202614379085,
+              1.0,
+              0.7892156862745098
+            ]
+          },
+          {
+            "raw": "a b c HammondsonBorn 1956 10 25 25 October 1956 age 65 Washington Ontario Ontario Canada Canada California California materCalifornia materCalifornia materVirginia mater",
+            "confidence": 0.24389414148842697,
+            "box_deskewed_yxyx": [
+              2389,
+              2432,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.780718954248366,
+              1.0,
+              0.7947712418300653
+            ]
+          },
+          {
+            "raw": "1953 single certifications1959sledge songwriter sledge songwriter sledgeLength1 The Beatles Orchestra chronology illustrated acts millions millions millions of American nonfiction performance soundtracksHatherweight",
+            "confidence": 0.193967835860108,
+            "box_deskewed_yxyx": [
+              2405,
+              2440,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7859477124183006,
+              1.0,
+              0.7973856209150327
+            ]
+          },
+          {
+            "raw": "a b c d e f g. What # Performance information with the scientific system of agriculture facilities information technology facilities",
+            "confidence": 0.15349901826616535,
+            "box_deskewed_yxyx": [
+              2416,
+              2447,
+              0,
+              4079
+            ],
+            "box_normalised": [
+              0.0,
+              0.7895424836601307,
+              0.9997549019607843,
+              0.7996732026143791
+            ]
+          },
+          {
+            "raw": "Although the establishment of the situation would be the rejection of possible evidence of the geographical resources and",
+            "confidence": 0.17075629331595837,
+            "box_deskewed_yxyx": [
+              2424,
+              2454,
+              91,
+              4066
+            ],
+            "box_normalised": [
+              0.02230392156862745,
+              0.792156862745098,
+              0.9965686274509804,
+              0.8019607843137255
+            ]
+          },
+          {
+            "raw": "Missouri Democrats' Progressive PartyConferenceIndependent Party of AmericaPresented byGeorge BrownSucceeded bySir. Robertson College Louisiana Washington Pennsylvania Pennsylvania Pennsylvania Institution Washington Pennsylvania United",
+            "confidence": 0.22503422846406607,
+            "box_deskewed_yxyx": [
+              2432,
+              2472,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.7947712418300653,
+              1.0,
+              0.807843137254902
+            ]
+          },
+          {
+            "raw": "MRG. Burge GreenBorn 1951 09 22 22 September 1951 age 69 Montreal Ontario Ontario CanadaEducationSouthern Ontario CanadaEducationCalifornia California University facultyAmerican businesspeopleBusinesspeopleBusinesspeopleBusinesspeople",
+            "confidence": 0.23172734240809503,
+            "box_deskewed_yxyx": [
+              2448,
+              2494,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8,
+              1.0,
+              0.8150326797385621
+            ]
+          },
+          {
+            "raw": "with Christopher July 22 2021Presidential Senatorfrom the Northern Ireland Partyforning to the Southern Parliament of Edinburghfrom the American Commission concerning the",
+            "confidence": 0.18272361225165773,
+            "box_deskewed_yxyx": [
+              2470,
+              2512,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8071895424836601,
+              1.0,
+              0.8209150326797385
+            ]
+          },
+          {
+            "raw": "Missouri DemocratsMay 24 1891Minnesota RepublicansAmerican Democrats lawyersAmerican Democrats lawyers Madison Democrats lawyers lawyers lawyers lawyers lawyers lawyers lawyers lawyers lawyers lawyers lawyersAmerican",
+            "confidence": 0.15150414410085872,
+            "box_deskewed_yxyx": [
+              2487,
+              2535,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8127450980392157,
+              1.0,
+              0.8284313725490197
+            ]
+          },
+          {
+            "raw": "MRBOLocationLength42 44Brightonemouth Pennsylvania terminus between Louisiana Louisiana Louisiana California Pennsylvania Louisiana California Louisiana area Pennsylvania Pennsylvania Highway Administration Office Washington",
+            "confidence": 0.21164831663164022,
+            "box_deskewed_yxyx": [
+              2512,
+              2552,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8209150326797385,
+              1.0,
+              0.8339869281045752
+            ]
+          },
+          {
+            "raw": "1961 1962 video game poster poster featuring the Beatles featuring American artists featuring the white roofproof film about contemporary instrumentsBloomsmith",
+            "confidence": 0.1408535124766188,
+            "box_deskewed_yxyx": [
+              2527,
+              2558,
+              0,
+              3962
+            ],
+            "box_normalised": [
+              0.0,
+              0.8258169934640522,
+              0.971078431372549,
+              0.8359477124183007
+            ]
+          },
+          {
+            "raw": "Miss Universe seasons1944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419441944194419",
+            "confidence": 0.517792892141657,
+            "box_deskewed_yxyx": [
+              2534,
+              2577,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8281045751633986,
+              1.0,
+              0.842156862745098
+            ]
+          },
+          {
+            "raw": "1961 American filmAmerican film posterDirected byGeorge FordonWritten byGeorge FordProduced byFrancis MooreStarringGeorge Woodfield RussellEdited byGeorge FordProductioncompany American Film Picture",
+            "confidence": 0.27039205734740535,
+            "box_deskewed_yxyx": [
+              2548,
+              2594,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8326797385620915,
+              1.0,
+              0.8477124183006536
+            ]
+          },
+          {
+            "raw": "1961 birthsBritish film directorsLiving peopleWriters from Edinburgh Australia Australia Australia University of Edinburgh facultyAmerican classical businesspeopleEnglish businesspeopleAmerican women affectionists and",
+            "confidence": 0.2927746525346019,
+            "box_deskewed_yxyx": [
+              2567,
+              2607,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8388888888888889,
+              1.0,
+              0.8519607843137255
+            ]
+          },
+          {
+            "raw": "Most ReverendPhilipothy GiuseppeChurch of the Royal Society of the British Empire Cambridge Church of the British Empire Cambridge Church Cambridge Cambridge MassachusettsAllegiance",
+            "confidence": 0.24093202885866383,
+            "box_deskewed_yxyx": [
+              2585,
+              2625,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8447712418300654,
+              1.0,
+              0.8578431372549019
+            ]
+          },
+          {
+            "raw": "Missouri Borough CouncilCommissionerWilliam Robertson Virginia Maryland Senator of Virginiafrom the National Register of Historic Places RegistrationKentucky Washington Public high-technical",
+            "confidence": 0.2098634388151903,
+            "box_deskewed_yxyx": [
+              2599,
+              2640,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8493464052287582,
+              1.0,
+              0.8627450980392157
+            ]
+          },
+          {
+            "raw": "1944 American film posterDirected byFrancis PaulsonWritten byFrancis BrownProduced byFrancis Paulson SullivanStarringFrank GuillermoArthur ButlerEdited byPaul YoungStarring Russell ButlerEdited byFrancis PaulProductioncompany",
+            "confidence": 0.22711187077935308,
+            "box_deskewed_yxyx": [
+              2612,
+              2657,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.85359477124183,
+              1.0,
+              0.8683006535947713
+            ]
+          },
+          {
+            "raw": "more informationwideBusinessmenwomenAmerican businesspeopleBusinesspeople and business businesspeople and other resourcespeople and other health care-individual health care and health care and",
+            "confidence": 0.1554690172656371,
+            "box_deskewed_yxyx": [
+              2632,
+              2671,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8601307189542484,
+              1.0,
+              0.8728758169934641
+            ]
+          },
+          {
+            "raw": "1961 birthsAmerican film scoreatersAmerican film producers from Virginia California California California Phillies players from California California California Tennessee University alumniAmerican",
+            "confidence": 0.21551434364551741,
+            "box_deskewed_yxyx": [
+              2646,
+              2694,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8647058823529412,
+              1.0,
+              0.8803921568627451
+            ]
+          },
+          {
+            "raw": "1944 birthsUniversity Republicans of Virginia state judge of Virginia Democrats of the Virginia Senate Party of the Pennsylvania RepublicansPresidentsville Edwardsville Republicans",
+            "confidence": 0.2773703117291377,
+            "box_deskewed_yxyx": [
+              2670,
+              2704,
+              0,
+              4055
+            ],
+            "box_normalised": [
+              0.0,
+              0.8725490196078431,
+              0.9938725490196079,
+              0.8836601307189542
+            ]
+          },
+          {
+            "raw": "Categories American musical fashion designersAmerican women musical duosophystersPhiladelphia rock duoskeys of the Appalachian GamesAmerican musical theatre groups of rhythmwomen with",
+            "confidence": 0.20517448999112126,
+            "box_deskewed_yxyx": [
+              2679,
+              2713,
+              115,
+              4080
+            ],
+            "box_normalised": [
+              0.028186274509803922,
+              0.8754901960784314,
+              1.0,
+              0.8866013071895424
+            ]
+          },
+          {
+            "raw": "1961 American film posterDirected byGeorge BrownWritten byArthur BrownStarringLewis AllenLynnauld et al 1997StarringLewis StoneStarringLewis HowardMurray Duncan WrightPaul MillerMusic byMary Brown uncredited",
+            "confidence": 0.18817487307282726,
+            "box_deskewed_yxyx": [
+              2686,
+              2729,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8777777777777778,
+              1.0,
+              0.8918300653594772
+            ]
+          },
+          {
+            "raw": "1944 African American Academy Awards1944 1950saskatchewan Basketball Appropriations Committee for the Constitutional Administration Administration Subcommittee to Environmental Nationality Organization",
+            "confidence": 0.22669042472218698,
+            "box_deskewed_yxyx": [
+              2701,
+              2736,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8826797385620915,
+              1.0,
+              0.8941176470588236
+            ]
+          },
+          {
+            "raw": "a member of London's first generation brought through a lesser door of the earliest major background performance accordingly throughout",
+            "confidence": 0.16724007030239646,
+            "box_deskewed_yxyx": [
+              2712,
+              2743,
+              98,
+              4073
+            ],
+            "box_normalised": [
+              0.024019607843137256,
+              0.8862745098039215,
+              0.9982843137254902,
+              0.89640522875817
+            ]
+          },
+          {
+            "raw": "the NetherlandsAmerican business business organization and business Administration of Australia Australia Australia Washington Agricultural Research Agency Department which must employ some",
+            "confidence": 0.18074465414277047,
+            "box_deskewed_yxyx": [
+              2717,
+              2758,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8879084967320261,
+              1.0,
+              0.9013071895424837
+            ]
+          },
+          {
+            "raw": "1961 1962 19631965 1966197219761980199419881992199620002004200820122016200020042008201220162020Winter Olympics1998200220062010Winter Olympics2000saskatchewan Games motorcycle racingmenwomenwomenwomen3000synchronized water-millionwomenwomenwomen3000",
+            "confidence": 0.2625276766972198,
+            "box_deskewed_yxyx": [
+              2735,
+              2779,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8937908496732027,
+              1.0,
+              0.9081699346405229
+            ]
+          },
+          {
+            "raw": "Most recent membersAmerican American Revolutionary Party for the Southern Territory Party of America concerning the Victorian Aboriginal Revolutionary Service Administration concerning",
+            "confidence": 0.19754942989202878,
+            "box_deskewed_yxyx": [
+              2751,
+              2802,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.8990196078431373,
+              1.0,
+              0.9156862745098039
+            ]
+          },
+          {
+            "raw": "www gay newspaper announcement entertainment and entertainment company designers executivesAmerican military education development achievement which provides information management over attempting",
+            "confidence": 0.17059828381922817,
+            "box_deskewed_yxyx": [
+              2773,
+              2815,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9062091503267974,
+              1.0,
+              0.9199346405228758
+            ]
+          },
+          {
+            "raw": "MRGAAttleground companyAddress400th. Massachusetts US.England Railways.Springfield Massachusetts Pennsylvania PA.England VA.England RailwaysEngland Papering Company CompanyOwner s. Special Facility Company",
+            "confidence": 0.13692572476694134,
+            "box_deskewed_yxyx": [
+              2788,
+              2823,
+              0,
+              4073
+            ],
+            "box_normalised": [
+              0.0,
+              0.9111111111111111,
+              0.9982843137254902,
+              0.9225490196078432
+            ]
+          },
+          {
+            "raw": "1961 American film posterDirected byMichael BurdenScreenplay byMichael BurdenProduced byMichael BurdenStarringFrank LeipzigProduced byMichael BurdenStarringFrank NewmanCinematographyRobert BrownEdited byRobert BrownProductioncompany Robert BrownDistributed",
+            "confidence": 0.2839351982429309,
+            "box_deskewed_yxyx": [
+              2800,
+              2847,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9150326797385621,
+              1.0,
+              0.9303921568627451
+            ]
+          },
+          {
+            "raw": "One Day announcement announcement against the university department of the American International Association of the National Advancement Commission offered that",
+            "confidence": 0.19438847824679195,
+            "box_deskewed_yxyx": [
+              2824,
+              2856,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9228758169934641,
+              1.0,
+              0.9333333333333333
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England upon the mouth of the Church of the Church of the Southwark church church",
+            "confidence": 0.20878527929376128,
+            "box_deskewed_yxyx": [
+              2832,
+              2862,
+              97,
+              4080
+            ],
+            "box_normalised": [
+              0.023774509803921567,
+              0.9254901960784314,
+              1.0,
+              0.9352941176470588
+            ]
+          },
+          {
+            "raw": "the Government process Administration concerning the Government of Australia Administration Commission of the Government of Australia concerning the Constitutional Constitutional Commission",
+            "confidence": 0.21890702641354878,
+            "box_deskewed_yxyx": [
+              2842,
+              2887,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9287581699346406,
+              1.0,
+              0.9434640522875817
+            ]
+          },
+          {
+            "raw": "1944 birthsAmerican accountessesAmerican writers from Virginia Jefferson Louisiana lawyersUniversity of Virginia alumni alumni alumniLiving people Madison Pennsylvania Pennsylvania facultyAmerican women",
+            "confidence": 0.23818155358572782,
+            "box_deskewed_yxyx": [
+              2864,
+              2896,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9359477124183007,
+              1.0,
+              0.9464052287581699
+            ]
+          },
+          {
+            "raw": "Miss Universe Pennsylvania Transportation CommissionCommission____Washington state-East minute information -within Pennsylvania States Department of Agriculture at the Mississippi State OfficeMissouri's official-American",
+            "confidence": 0.1721769553154996,
+            "box_deskewed_yxyx": [
+              2873,
+              2904,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9388888888888889,
+              1.0,
+              0.9490196078431372
+            ]
+          },
+          {
+            "raw": "2006 Congressional season2008 2009 present Washington Senators employee employee employee who developed themselves with the eligibility of the Commonwealth Commission",
+            "confidence": 0.11951665723764622,
+            "box_deskewed_yxyx": [
+              2879,
+              2918,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9408496732026144,
+              1.0,
+              0.9535947712418301
+            ]
+          },
+          {
+            "raw": "American businesspeopleAmerican business administrator directors and administratorsAmerican business administrators and other children and administrators workshops management and commercial entertainment",
+            "confidence": 0.14537293841615312,
+            "box_deskewed_yxyx": [
+              2894,
+              2939,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9457516339869281,
+              1.0,
+              0.9604575163398693
+            ]
+          },
+          {
+            "raw": "mackeagadventureswomenActresses1959 American businesspeopleAmerican businesspeople and television series including a little country novel performer performance producer science observatorywriter American women contemporary",
+            "confidence": 0.2018992569448595,
+            "box_deskewed_yxyx": [
+              2909,
+              2954,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9506535947712418,
+              1.0,
+              0.965359477124183
+            ]
+          },
+          {
+            "raw": "American ShakespeareanBorn 1951 08 01 August 1 1951 age 69 NationalityAmericanPolitical partyRepublican Party of the Victorian RevolutionSpouse s Russell publisherKnown forbusiness and",
+            "confidence": 0.28134457224274845,
+            "box_deskewed_yxyx": [
+              2926,
+              2975,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9562091503267974,
+              1.0,
+              0.9722222222222222
+            ]
+          },
+          {
+            "raw": "country equipment and communications and personal development of physical analysis that includes an electrification controller which defines scientific infrastructure statistical environmental immunomaterial",
+            "confidence": 0.11927733976558309,
+            "box_deskewed_yxyx": [
+              2949,
+              2991,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9637254901960784,
+              1.0,
+              0.9774509803921568
+            ]
+          },
+          {
+            "raw": "common and engineeringwomen that produces agriculture patterns that itself displays some microscopic hydrolytic malifripons currently palatinateful aluminum with mammalian chemical",
+            "confidence": 0.1817200120521698,
+            "box_deskewed_yxyx": [
+              2968,
+              2999,
+              1,
+              4080
+            ],
+            "box_normalised": [
+              0.00024509803921568627,
+              0.9699346405228758,
+              1.0,
+              0.9800653594771241
+            ]
+          },
+          {
+            "raw": "environmental order announcement between unfair assistance to science in Palestine intelligence for the districts illegally reasonably discouraged inflammation thermodynamics to",
+            "confidence": 0.22219000316707443,
+            "box_deskewed_yxyx": [
+              2974,
+              3009,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9718954248366013,
+              1.0,
+              0.9833333333333333
+            ]
+          },
+          {
+            "raw": "Romele SummersworthPersonal informationBorn 1956Michigan Pennsylvania Australia Australia Pennsylvania Pennsylvania Australia Australia Australia Australia Australia Australia Pennsylvania Australia Pennsylvania Pennsylvania Pennsylvania Pennsylvania Pennsylvania Pennsylvania Pennsylvania",
+            "confidence": 0.3178244510961804,
+            "box_deskewed_yxyx": [
+              2985,
+              3026,
+              1,
+              4079
+            ],
+            "box_normalised": [
+              0.00024509803921568627,
+              0.9754901960784313,
+              0.9997549019607843,
+              0.9888888888888889
+            ]
+          },
+          {
+            "raw": "Categories Business Commission1950s American businesspeopleBusinesspeople of the Philippines House of the AmericasMedical health-American agriculture photographersAmerican businesspeople and international women",
+            "confidence": 0.24964473980291282,
+            "box_deskewed_yxyx": [
+              2997,
+              3049,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.9794117647058823,
+              1.0,
+              0.99640522875817
+            ]
+          },
+          {
+            "raw": "commonwealthwide Government of Australia Department of Agriculture Administration of Transportation Washington Statewide Commission Commission Commission for the establishment proportional committees Subcommittee",
+            "confidence": 0.14993824827459148,
+            "box_deskewed_yxyx": [
+              3023,
+              3051,
+              10,
+              3989
+            ],
+            "box_normalised": [
+              0.0024509803921568627,
+              0.9879084967320262,
+              0.9776960784313725,
+              0.9970588235294118
+            ]
+          },
+          {
+            "raw": "Human settlement in England England England England England England church of the church church church church church church church church church",
+            "confidence": 0.2558989250834962,
+            "box_deskewed_yxyx": [
+              3025,
+              3060,
+              0,
+              4080
+            ],
+            "box_normalised": [
+              0.0,
+              0.988562091503268,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": 0.0,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1516.jpg",
+      "page": "1",
+      "group": "milk_names_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1516.json",
+      "rotated": "false",
+      "ground_truth_sha256": "709e57d6dd49cf3f1d18b3f680329e4356ce139b7fd6b9d161f413bb26b4b82b",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 10,
+        "segmentation_matches": 5,
+        "segmentation_recall": 0.5,
+        "segmentation_precision": 0.5,
+        "cer": 0.32051282051282054,
+        "wer": 1.4166666666666667,
+        "character_errors": 25,
+        "word_errors": 17,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "\" Milk",
+            "confidence": 0.5916332717195246,
+            "box_deskewed_yxyx": [
+              88,
+              171,
+              216,
+              459
+            ],
+            "box_normalised": [
+              0.2559241706161137,
+              0.088,
+              0.5438388625592417,
+              0.171
+            ]
+          },
+          {
+            "raw": "HORLICK 3",
+            "confidence": 0.8761047340307677,
+            "box_deskewed_yxyx": [
+              176,
+              238,
+              286,
+              538
+            ],
+            "box_normalised": [
+              0.33886255924170616,
+              0.176,
+              0.6374407582938388,
+              0.238
+            ]
+          },
+          {
+            "raw": "Boo set",
+            "confidence": 0.3308573328505859,
+            "box_deskewed_yxyx": [
+              238,
+              314,
+              289,
+              509
+            ],
+            "box_normalised": [
+              0.3424170616113744,
+              0.238,
+              0.6030805687203792,
+              0.314
+            ]
+          },
+          {
+            "raw": "on 10 in",
+            "confidence": 0.3635193189770695,
+            "box_deskewed_yxyx": [
+              299,
+              374,
+              329,
+              521
+            ],
+            "box_normalised": [
+              0.38981042654028436,
+              0.299,
+              0.6172985781990521,
+              0.374
+            ]
+          },
+          {
+            "raw": "to Mato",
+            "confidence": 0.6685533825448,
+            "box_deskewed_yxyx": [
+              381,
+              446,
+              297,
+              541
+            ],
+            "box_normalised": [
+              0.3518957345971564,
+              0.381,
+              0.6409952606635071,
+              0.446
+            ]
+          },
+          {
+            "raw": "Groundnut I",
+            "confidence": 0.7121690554430365,
+            "box_deskewed_yxyx": [
+              425,
+              526,
+              277,
+              672
+            ],
+            "box_normalised": [
+              0.3281990521327014,
+              0.425,
+              0.7962085308056872,
+              0.526
+            ]
+          },
+          {
+            "raw": "mustard oil !",
+            "confidence": 0.796164488786484,
+            "box_deskewed_yxyx": [
+              502,
+              623,
+              274,
+              677
+            ],
+            "box_normalised": [
+              0.3246445497630332,
+              0.502,
+              0.8021327014218009,
+              0.623
+            ]
+          },
+          {
+            "raw": "carrot .",
+            "confidence": 0.870938259030568,
+            "box_deskewed_yxyx": [
+              609,
+              675,
+              294,
+              520
+            ],
+            "box_normalised": [
+              0.34834123222748814,
+              0.609,
+              0.6161137440758294,
+              0.675
+            ]
+          },
+          {
+            "raw": "2ce cream . )",
+            "confidence": 0.6193793354171011,
+            "box_deskewed_yxyx": [
+              660,
+              775,
+              258,
+              683
+            ],
+            "box_normalised": [
+              0.3056872037914692,
+              0.66,
+              0.8092417061611374,
+              0.775
+            ]
+          },
+          {
+            "raw": "1p",
+            "confidence": 0.3473841496523232,
+            "box_deskewed_yxyx": [
+              751,
+              1000,
+              643,
+              693
+            ],
+            "box_normalised": [
+              0.7618483412322274,
+              0.751,
+              0.8210900473933649,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": 0.0,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1517.jpg",
+      "page": "1",
+      "group": "milk_names_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1517.json",
+      "rotated": "false",
+      "ground_truth_sha256": "1cd9c1eb2667ba5630490d18925c287bed459966701d40588ddf5da19d9ed5cd",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 10,
+        "segmentation_matches": 10,
+        "segmentation_recall": 1.0,
+        "segmentation_precision": 1.0,
+        "cer": 0.2857142857142857,
+        "wer": 1.0833333333333333,
+        "character_errors": 22,
+        "word_errors": 13,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "milk .",
+            "confidence": 0.6391589210263163,
+            "box_deskewed_yxyx": [
+              114,
+              184,
+              129,
+              239
+            ],
+            "box_normalised": [
+              0.22203098106712565,
+              0.11887382690302398,
+              0.4113597246127367,
+              0.19186652763295098
+            ]
+          },
+          {
+            "raw": "Honucks .",
+            "confidence": 0.478174439479445,
+            "box_deskewed_yxyx": [
+              170,
+              246,
+              127,
+              312
+            ],
+            "box_normalised": [
+              0.21858864027538727,
+              0.1772679874869656,
+              0.5370051635111877,
+              0.25651720542231493
+            ]
+          },
+          {
+            "raw": "Boost",
+            "confidence": 0.8543325726047702,
+            "box_deskewed_yxyx": [
+              239,
+              309,
+              114,
+              290
+            ],
+            "box_normalised": [
+              0.1962134251290878,
+              0.2492179353493222,
+              0.4991394148020654,
+              0.3222106360792492
+            ]
+          },
+          {
+            "raw": "onion .",
+            "confidence": 0.8786919178121035,
+            "box_deskewed_yxyx": [
+              304,
+              369,
+              134,
+              296
+            ],
+            "box_normalised": [
+              0.2306368330464716,
+              0.3169968717413973,
+              0.5094664371772806,
+              0.38477580813347234
+            ]
+          },
+          {
+            "raw": "Potato",
+            "confidence": 0.9907842710150797,
+            "box_deskewed_yxyx": [
+              363,
+              451,
+              128,
+              291
+            ],
+            "box_normalised": [
+              0.22030981067125646,
+              0.37851929092805003,
+              0.5008605851979346,
+              0.470281543274244
+            ]
+          },
+          {
+            "raw": "beans .",
+            "confidence": 0.8142190141699248,
+            "box_deskewed_yxyx": [
+              446,
+              514,
+              127,
+              297
+            ],
+            "box_normalised": [
+              0.21858864027538727,
+              0.46506777893639206,
+              0.5111876075731497,
+              0.5359749739311783
+            ]
+          },
+          {
+            "raw": "ground nut",
+            "confidence": 0.6772772825396244,
+            "box_deskewed_yxyx": [
+              483,
+              609,
+              117,
+              416
+            ],
+            "box_normalised": [
+              0.20137693631669534,
+              0.5036496350364964,
+              0.7160068846815835,
+              0.635036496350365
+            ]
+          },
+          {
+            "raw": "must and oil .",
+            "confidence": 0.8216277122402895,
+            "box_deskewed_yxyx": [
+              567,
+              664,
+              134,
+              436
+            ],
+            "box_normalised": [
+              0.2306368330464716,
+              0.5912408759124088,
+              0.7504302925989673,
+              0.6923879040667362
+            ]
+          },
+          {
+            "raw": "cannot",
+            "confidence": 0.9170182540985277,
+            "box_deskewed_yxyx": [
+              665,
+              743,
+              131,
+              319
+            ],
+            "box_normalised": [
+              0.22547332185886404,
+              0.6934306569343066,
+              0.5490533562822719,
+              0.7747653806047967
+            ]
+          },
+          {
+            "raw": "PCC cream .",
+            "confidence": 0.7218752070515093,
+            "box_deskewed_yxyx": [
+              752,
+              828,
+              145,
+              409
+            ],
+            "box_normalised": [
+              0.2495697074010327,
+              0.7841501564129302,
+              0.7039586919104991,
+              0.8633993743482794
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": 0.0,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg",
+      "page": "1",
+      "group": "bulk_staples_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "photo",
+      "split": "dev",
+      "ground_truth": "ground_truth/WhatsApp Image 2026-12-12 at 3.19.03 PM.json",
+      "rotated": "false",
+      "ground_truth_sha256": "e4bcb58fd16649370893a4ba8a21498ea1ee0d612056146167b1356dd422e067",
+      "metrics": {
+        "reference_items": 15,
+        "predicted_items": 15,
+        "segmentation_matches": 8,
+        "segmentation_recall": 0.5333333333333333,
+        "segmentation_precision": 0.5333333333333333,
+        "cer": 0.7454545454545455,
+        "wer": 0.8852459016393442,
+        "character_errors": 164,
+        "word_errors": 54,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 15,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "# the situation",
+            "confidence": 0.10392866967106898,
+            "box_deskewed_yxyx": [
+              0,
+              31,
+              906,
+              1104
+            ],
+            "box_normalised": [
+              0.8206521739130435,
+              0.0,
+              1.0,
+              0.019375
+            ]
+          },
+          {
+            "raw": "Rice--51kg. Cabboage . \" Pe",
+            "confidence": 0.58369180151703,
+            "box_deskewed_yxyx": [
+              121,
+              246,
+              70,
+              1099
+            ],
+            "box_normalised": [
+              0.06340579710144928,
+              0.075625,
+              0.9954710144927537,
+              0.15375
+            ]
+          },
+          {
+            "raw": "Wheat-toleg . Lemons - hopes",
+            "confidence": 0.6007449298434828,
+            "box_deskewed_yxyx": [
+              223,
+              344,
+              61,
+              1104
+            ],
+            "box_normalised": [
+              0.0552536231884058,
+              0.139375,
+              1.0,
+              0.215
+            ]
+          },
+          {
+            "raw": "Rongi - sleeping .",
+            "confidence": 0.7979913131393567,
+            "box_deskewed_yxyx": [
+              328,
+              453,
+              71,
+              533
+            ],
+            "box_normalised": [
+              0.06431159420289854,
+              0.205,
+              0.48278985507246375,
+              0.283125
+            ]
+          },
+          {
+            "raw": "Semolina . \" Yealey",
+            "confidence": 0.3881157712455619,
+            "box_deskewed_yxyx": [
+              414,
+              548,
+              69,
+              643
+            ],
+            "box_normalised": [
+              0.0625,
+              0.25875,
+              0.582427536231884,
+              0.3425
+            ]
+          },
+          {
+            "raw": "Maida - 1049 .",
+            "confidence": 0.6725750853598488,
+            "box_deskewed_yxyx": [
+              532,
+              660,
+              84,
+              559
+            ],
+            "box_normalised": [
+              0.07608695652173914,
+              0.3325,
+              0.5063405797101449,
+              0.4125
+            ]
+          },
+          {
+            "raw": "- Too .dal - \" leg",
+            "confidence": 0.4199912233013237,
+            "box_deskewed_yxyx": [
+              640,
+              760,
+              59,
+              605
+            ],
+            "box_normalised": [
+              0.05344202898550725,
+              0.4,
+              0.5480072463768116,
+              0.475
+            ]
+          },
+          {
+            "raw": "chicken - \" Leg",
+            "confidence": 0.43514607063650784,
+            "box_deskewed_yxyx": [
+              741,
+              874,
+              105,
+              643
+            ],
+            "box_normalised": [
+              0.09510869565217392,
+              0.463125,
+              0.582427536231884,
+              0.54625
+            ]
+          },
+          {
+            "raw": "Omanville",
+            "confidence": 0.2634923834211355,
+            "box_deskewed_yxyx": [
+              849,
+              1029,
+              110,
+              754
+            ],
+            "box_normalised": [
+              0.09963768115942029,
+              0.530625,
+              0.6829710144927537,
+              0.643125
+            ]
+          },
+          {
+            "raw": "Picken -",
+            "confidence": 0.24110752266232038,
+            "box_deskewed_yxyx": [
+              997,
+              1144,
+              116,
+              729
+            ],
+            "box_normalised": [
+              0.10507246376811594,
+              0.623125,
+              0.6603260869565217,
+              0.715
+            ]
+          },
+          {
+            "raw": "carrots .",
+            "confidence": 0.6587136229010964,
+            "box_deskewed_yxyx": [
+              1090,
+              1213,
+              123,
+              456
+            ],
+            "box_normalised": [
+              0.11141304347826086,
+              0.68125,
+              0.41304347826086957,
+              0.758125
+            ]
+          },
+          {
+            "raw": "play",
+            "confidence": 0.5917050737654794,
+            "box_deskewed_yxyx": [
+              1177,
+              1273,
+              452,
+              619
+            ],
+            "box_normalised": [
+              0.40942028985507245,
+              0.735625,
+              0.5606884057971014,
+              0.795625
+            ]
+          },
+          {
+            "raw": "Apple tag .",
+            "confidence": 0.6555615477425234,
+            "box_deskewed_yxyx": [
+              1234,
+              1389,
+              146,
+              642
+            ],
+            "box_normalised": [
+              0.1322463768115942,
+              0.77125,
+              0.5815217391304348,
+              0.868125
+            ]
+          },
+          {
+            "raw": "Potato . \"",
+            "confidence": 0.554470548266739,
+            "box_deskewed_yxyx": [
+              1348,
+              1477,
+              159,
+              713
+            ],
+            "box_normalised": [
+              0.14402173913043478,
+              0.8425,
+              0.6458333333333334,
+              0.923125
+            ]
+          },
+          {
+            "raw": "Banana",
+            "confidence": 0.6964103164413544,
+            "box_deskewed_yxyx": [
+              1462,
+              1554,
+              158,
+              455
+            ],
+            "box_normalised": [
+              0.1431159420289855,
+              0.91375,
+              0.4121376811594203,
+              0.97125
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": 0.0,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg",
+      "page": "1",
+      "group": "pantry_extras_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "photo",
+      "split": "dev",
+      "ground_truth": "ground_truth/WhatsApp Image 2026-12-12 at 3.19.41 PM.json",
+      "rotated": "false",
+      "ground_truth_sha256": "d718b6cd701717c939729f168477cb7d14fb81867ca31062127429e9d82b3dab",
+      "metrics": {
+        "reference_items": 20,
+        "predicted_items": 16,
+        "segmentation_matches": 4,
+        "segmentation_recall": 0.2,
+        "segmentation_precision": 0.25,
+        "cer": 0.8449367088607594,
+        "wer": 0.9523809523809523,
+        "character_errors": 267,
+        "word_errors": 80,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 19,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 1,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "clones - # # # # # # # # # # # # # # \" \" \" ALMONOS -",
+            "confidence": 0.31276021506384316,
+            "box_deskewed_yxyx": [
+              136,
+              227,
+              163,
+              1200
+            ],
+            "box_normalised": [
+              0.10048125072529202,
+              0.06258641547642135,
+              0.9562934667263489,
+              0.16004529112571553
+            ]
+          },
+          {
+            "raw": "Ginger - 100 , Mixure -",
+            "confidence": 0.4073912608525225,
+            "box_deskewed_yxyx": [
+              233,
+              323,
+              137,
+              1216
+            ],
+            "box_normalised": [
+              0.08415064665885148,
+              0.12246388069209217,
+              0.9743825436421929,
+              0.22094724077376315
+            ]
+          },
+          {
+            "raw": "Guana # SOGRAISINS - U.",
+            "confidence": 0.558363544322175,
+            "box_deskewed_yxyx": [
+              329,
+              418,
+              156,
+              1215
+            ],
+            "box_normalised": [
+              0.10470196056917325,
+              0.1823847284724943,
+              0.9784673073155945,
+              0.2794594403547812
+            ]
+          },
+          {
+            "raw": "Papaya - IPC. Semiya-log",
+            "confidence": 0.7321611682032511,
+            "box_deskewed_yxyx": [
+              423,
+              508,
+              180,
+              1216
+            ],
+            "box_normalised": [
+              0.1292537289228196,
+              0.2409795546929494,
+              0.9839353776166363,
+              0.3346565860359318
+            ]
+          },
+          {
+            "raw": "Russell and Jack's",
+            "confidence": 0.15556250905473928,
+            "box_deskewed_yxyx": [
+              499,
+              612,
+              193,
+              1216
+            ],
+            "box_normalised": [
+              0.14384783003613813,
+              0.28838582429329235,
+              0.9893056194184853,
+              0.3990181504125937
+            ]
+          },
+          {
+            "raw": "white-egg to",
+            "confidence": 0.768862451931621,
+            "box_deskewed_yxyx": [
+              592,
+              662,
+              150,
+              696
+            ],
+            "box_normalised": [
+              0.11335800190604808,
+              0.3668030467302124,
+              0.5650997207291469,
+              0.4318939808883275
+            ]
+          },
+          {
+            "raw": "a member of the Government of Australia in the United States Department of the Government of Australia",
+            "confidence": 0.30648413323661144,
+            "box_deskewed_yxyx": [
+              743,
+              794,
+              8,
+              1215
+            ],
+            "box_normalised": [
+              0.004609295501534707,
+              0.4406241444533096,
+              0.9978827969068955,
+              0.5198038445918866
+            ]
+          },
+          {
+            "raw": "guiggatory",
+            "confidence": 0.4348015339412421,
+            "box_deskewed_yxyx": [
+              801,
+              905,
+              145,
+              691
+            ],
+            "box_normalised": [
+              0.12004639412601939,
+              0.4973665085046845,
+              0.5735437689227997,
+              0.5836655106419003
+            ]
+          },
+          {
+            "raw": "popo ya _",
+            "confidence": 0.3997156564806472,
+            "box_deskewed_yxyx": [
+              886,
+              981,
+              167,
+              615
+            ],
+            "box_normalised": [
+              0.14249193868639246,
+              0.5533692281300788,
+              0.5150915058666148,
+              0.6302084105987151
+            ]
+          },
+          {
+            "raw": "dates -",
+            "confidence": 0.42355540088887783,
+            "box_deskewed_yxyx": [
+              972,
+              1071,
+              132,
+              681
+            ],
+            "box_normalised": [
+              0.11820661729209263,
+              0.6044230558525143,
+              0.5739080443813386,
+              0.6877209566875092
+            ]
+          },
+          {
+            "raw": "surfingments in the South",
+            "confidence": 0.2643227441307751,
+            "box_deskewed_yxyx": [
+              1041,
+              1159,
+              136,
+              910
+            ],
+            "box_normalised": [
+              0.12505254883916148,
+              0.6384760654083504,
+              0.7664028523818761,
+              0.7424554504522409
+            ]
+          },
+          {
+            "raw": "transferred in 1959 .",
+            "confidence": 0.45689108864819394,
+            "box_deskewed_yxyx": [
+              1136,
+              1233,
+              132,
+              780
+            ],
+            "box_normalised": [
+              0.12667507551808557,
+              0.7028356321205359,
+              0.6635270495442889,
+              0.7887711629408717
+            ]
+          },
+          {
+            "raw": "forgery powder - Soog .",
+            "confidence": 0.6762225797291099,
+            "box_deskewed_yxyx": [
+              1219,
+              1331,
+              135,
+              1078
+            ],
+            "box_normalised": [
+              0.13342317856596206,
+              0.7429135343954179,
+              0.9131696778218363,
+              0.8497825678329859
+            ]
+          },
+          {
+            "raw": "cashen nutting .",
+            "confidence": 0.561460517274381,
+            "box_deskewed_yxyx": [
+              1301,
+              1397,
+              146,
+              1017
+            ],
+            "box_normalised": [
+              0.14668560999204322,
+              0.7964562927844219,
+              0.8665122303340158,
+              0.8905194855588882
+            ]
+          },
+          {
+            "raw": "Texas Department of the",
+            "confidence": 0.1865313299521665,
+            "box_deskewed_yxyx": [
+              1371,
+              1466,
+              131,
+              940
+            ],
+            "box_normalised": [
+              0.1379890108478227,
+              0.8431417559055069,
+              0.8068777630301881,
+              0.9341480493429447
+            ]
+          },
+          {
+            "raw": "white egg -",
+            "confidence": 0.7391430339160292,
+            "box_deskewed_yxyx": [
+              1452,
+              1552,
+              109,
+              919
+            ],
+            "box_normalised": [
+              0.12411519839424735,
+              0.8944909846010104,
+              0.7940828809434507,
+              0.9886553556394923
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": -3.6,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "list.png",
+      "page": "1",
+      "group": "bulk_staples_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "photo",
+      "split": "dev",
+      "ground_truth": "ground_truth/list.json",
+      "rotated": "false",
+      "ground_truth_sha256": "2d1013da316591d4326d7b23fbb4d2caa350a36b88db0527ffe6dff1bcf1e310",
+      "metrics": {
+        "reference_items": 38,
+        "predicted_items": 19,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 0.6500829187396352,
+        "wer": 0.7658227848101266,
+        "character_errors": 392,
+        "word_errors": 121,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 38,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "Rice - 5 kg. 5 ) Garlic - 1 kg",
+            "confidence": 0.7000519922832474,
+            "box_deskewed_yxyx": [
+              8,
+              110,
+              41,
+              920
+            ],
+            "box_normalised": [
+              0.022925083847654563,
+              0.0,
+              0.8357367643080563,
+              0.08375243148300668
+            ]
+          },
+          {
+            "raw": "Wheat-10 kg. 1 Potato- 5 kg",
+            "confidence": 0.7589263782556792,
+            "box_deskewed_yxyx": [
+              82,
+              184,
+              43,
+              939
+            ],
+            "box_normalised": [
+              0.026318393721299595,
+              0.05041954477770467,
+              0.8548086944386072,
+              0.13470734424850228
+            ]
+          },
+          {
+            "raw": "Ragi- 2 kg. 2 1 Cucumber- 2 kg",
+            "confidence": 0.6607587889677722,
+            "box_deskewed_yxyx": [
+              159,
+              263,
+              60,
+              984
+            ],
+            "box_normalised": [
+              0.04360856811575535,
+              0.10276913189491528,
+              0.8979643372169938,
+              0.18887273464530163
+            ]
+          },
+          {
+            "raw": "Semolina( Rava ) - 1/2 kg ( Banana - 1 dozen",
+            "confidence": 0.8365270263876591,
+            "box_deskewed_yxyx": [
+              234,
+              327,
+              31,
+              1004
+            ],
+            "box_normalised": [
+              0.018432382089556408,
+              0.15413160538061257,
+              0.9177492463822262,
+              0.23342232780192695
+            ]
+          },
+          {
+            "raw": "Maida-10 kg. 1 Brinjal-2 kg",
+            "confidence": 0.7466102975356034,
+            "box_deskewed_yxyx": [
+              305,
+              408,
+              49,
+              931
+            ],
+            "box_normalised": [
+              0.036519252616748335,
+              0.20419218471398584,
+              0.8521186776911176,
+              0.28895008751993423
+            ]
+          },
+          {
+            "raw": "Toor dal - 1/2 kg. 1 Apple - 4 kg",
+            "confidence": 0.7169430685052114,
+            "box_deskewed_yxyx": [
+              369,
+              482,
+              30,
+              918
+            ],
+            "box_normalised": [
+              0.020335562369079272,
+              0.2484916074108148,
+              0.8416779108674929,
+              0.3402333490139125
+            ]
+          },
+          {
+            "raw": "Moong dal - 2/ 4 kg. Orange - 4 kg",
+            "confidence": 0.8306870193502347,
+            "box_deskewed_yxyx": [
+              444,
+              552,
+              32,
+              940
+            ],
+            "box_normalised": [
+              0.023749801517237944,
+              0.29982280958903756,
+              0.8634329392394431,
+              0.3884322518295178
+            ]
+          },
+          {
+            "raw": "chicken - 4 kg. 1 Grapes - 1 kg",
+            "confidence": 0.7696244410358785,
+            "box_deskewed_yxyx": [
+              523,
+              620,
+              32,
+              927
+            ],
+            "box_normalised": [
+              0.025403214203815184,
+              0.35445726959795504,
+              0.8528665967687366,
+              0.4352844209776525
+            ]
+          },
+          {
+            "raw": "Mutton - 2.5 kg. \" Watermelon - ,",
+            "confidence": 0.7155948253482266,
+            "box_deskewed_yxyx": [
+              586,
+              675,
+              38,
+              1007
+            ],
+            "box_normalised": [
+              0.03225538917708217,
+              0.3966135740097452,
+              0.9277994492524255,
+              0.4730857438662202
+            ]
+          },
+          {
+            "raw": "Union - 10 kg. I Milk - 12 litre",
+            "confidence": 0.7935661814556245,
+            "box_deskewed_yxyx": [
+              653,
+              743,
+              32,
+              987
+            ],
+            "box_normalised": [
+              0.028124019890587857,
+              0.44308945374515274,
+              0.910777204322993,
+              0.5200317269367786
+            ]
+          },
+          {
+            "raw": "Tomato - 5 kg. ) Curd - 1 kg",
+            "confidence": 0.8352451136779645,
+            "box_deskewed_yxyx": [
+              720,
+              850,
+              26,
+              894
+            ],
+            "box_normalised": [
+              0.023992650604093536,
+              0.4907067362033812,
+              0.8272453611728792,
+              0.5938488070187671
+            ]
+          },
+          {
+            "raw": "Coconut - 10 pcs. , Cheese - 250 g",
+            "confidence": 0.7044687690423935,
+            "box_deskewed_yxyx": [
+              799,
+              879,
+              31,
+              937
+            ],
+            "box_normalised": [
+              0.030257422189760717,
+              0.5444655996030114,
+              0.8675099966659482,
+              0.6137517008867853
+            ]
+          },
+          {
+            "raw": "Pickles - 2 bottle ( Eggs - 10",
+            "confidence": 0.9702843552420438,
+            "box_deskewed_yxyx": [
+              851,
+              945,
+              38,
+              847
+            ],
+            "box_normalised": [
+              0.037801646923195695,
+              0.5817009377879396,
+              0.7858868686002293,
+              0.6591164154838139
+            ]
+          },
+          {
+            "raw": "Carrots - 2 kg. ) Fish - 1 kg",
+            "confidence": 0.8853932158841034,
+            "box_deskewed_yxyx": [
+              923,
+              1008,
+              30,
+              871
+            ],
+            "box_normalised": [
+              0.03193038044963358,
+              0.63093386119627,
+              0.80933993561022,
+              0.702648657424484
+            ]
+          },
+          {
+            "raw": "Cabbage - 4 pcs. ( Cinnamon - 50 g",
+            "confidence": 0.8757163431697621,
+            "box_deskewed_yxyx": [
+              986,
+              1078,
+              31,
+              923
+            ],
+            "box_normalised": [
+              0.03417119652381064,
+              0.6735279639127038,
+              0.8587631173767099,
+              0.7508631958938268
+            ]
+          },
+          {
+            "raw": "spinach - I bundle ) Cardamom - 50 g",
+            "confidence": 0.8560719204678329,
+            "box_deskewed_yxyx": [
+              1056,
+              1146,
+              21,
+              952
+            ],
+            "box_normalised": [
+              0.026413527941585278,
+              0.7213047040774028,
+              0.8869321896583587,
+              0.7978717215793342
+            ]
+          },
+          {
+            "raw": "lemons - 10 per. Jack pepper - 100 g",
+            "confidence": 0.7743983924007927,
+            "box_deskewed_yxyx": [
+              1122,
+              1230,
+              24,
+              1000
+            ],
+            "box_normalised": [
+              0.030561675398939208,
+              0.7660283568712034,
+              0.9329592941487675,
+              0.8557010235658182
+            ]
+          },
+          {
+            "raw": "Paneer - jacket ( Cumin seeds - 100 g",
+            "confidence": 0.8904085846340377,
+            "box_deskewed_yxyx": [
+              1208,
+              1314,
+              25,
+              1005
+            ],
+            "box_normalised": [
+              0.03328386478692989,
+              0.825204392525158,
+              0.9393287121070029,
+              0.9135615968597768
+            ]
+          },
+          {
+            "raw": "Butter - Y2 kg ( James - 1 bottle",
+            "confidence": 0.7923424284331532,
+            "box_deskewed_yxyx": [
+              1292,
+              1451,
+              27,
+              953
+            ],
+            "box_normalised": [
+              0.03688646740571128,
+              0.8838936554671919,
+              0.8942378901648357,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "deskew_angle": -1.3,
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    }
+  ],
+  "overall": {
+    "groups": 8,
+    "pages": 15,
+    "reference_items": 247,
+    "predicted_items": 309,
+    "load_failures": 6,
+    "metrics": {
+      "cer": 41.25149089545233,
+      "wer": 28.501241813071406,
+      "segmentation_recall": 0.2043693514088251,
+      "segmentation_precision": 0.2530799062049062,
+      "item_accuracy": 0.0,
+      "needs_review_rate": null,
+      "unflagged_item_accuracy": null
+    },
+    "by_group": {
+      "fruit_variants": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "rice_pantry": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "soy_milk_variants": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "bulk_staples_variants": {
+        "cer": 0.6972233536264212,
+        "wer": 0.842022895483157,
+        "segmentation_recall": 0.23040935672514617,
+        "segmentation_precision": 0.2686868686868687,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "pantry_extras_variants": {
+        "cer": 0.7605635925256178,
+        "wer": 0.9113756613756614,
+        "segmentation_recall": 0.2,
+        "segmentation_precision": 0.29166666666666663,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "rice_vegetables": {
+        "cer": 0.7908496732026143,
+        "wer": 0.8888888888888888,
+        "segmentation_recall": 0.45454545454545453,
+        "segmentation_precision": 0.7142857142857143,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "produce_names": {
+        "cer": 324.46017699115043,
+        "wer": 221.11764705882354,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "milk_names_variants": {
+        "cer": 0.30311355311355315,
+        "wer": 1.25,
+        "segmentation_recall": 0.75,
+        "segmentation_precision": 0.75,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      }
+    }
+  },
+  "by_capture": {
+    "heic": {
+      "groups": 1,
+      "pages": 2,
+      "reference_items": 19,
+      "predicted_items": 0,
+      "load_failures": 2,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "soy_milk_variants": {
+          "cer": 1.0,
+          "wer": 1.0,
+          "segmentation_recall": 0.0,
+          "segmentation_precision": 0.0,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "pdf": {
+      "groups": 2,
+      "pages": 4,
+      "reference_items": 47,
+      "predicted_items": 0,
+      "load_failures": 4,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "fruit_variants": {
+          "cer": 1.0,
+          "wer": 1.0,
+          "segmentation_recall": 0.0,
+          "segmentation_precision": 0.0,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "rice_pantry": {
+          "cer": 1.0,
+          "wer": 1.0,
+          "segmentation_recall": 0.0,
+          "segmentation_precision": 0.0,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "photo": {
+      "groups": 2,
+      "pages": 3,
+      "reference_items": 73,
+      "predicted_items": 50,
+      "load_failures": 0,
+      "metrics": {
+        "cer": 0.7713527204789249,
+        "wer": 0.8889576478028438,
+        "segmentation_recall": 0.23333333333333334,
+        "segmentation_precision": 0.2583333333333333,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "bulk_staples_variants": {
+          "cer": 0.6977687320970903,
+          "wer": 0.8255343432247354,
+          "segmentation_recall": 0.26666666666666666,
+          "segmentation_precision": 0.26666666666666666,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "pantry_extras_variants": {
+          "cer": 0.8449367088607594,
+          "wer": 0.9523809523809523,
+          "segmentation_recall": 0.2,
+          "segmentation_precision": 0.25,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "scan": {
+      "groups": 5,
+      "pages": 6,
+      "reference_items": 108,
+      "predicted_items": 259,
+      "load_failures": 0,
+      "metrics": {
+        "cer": 65.38529265806844,
+        "wer": 45.00038126361656,
+        "segmentation_recall": 0.312488038277512,
+        "segmentation_precision": 0.4140692640692641,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "bulk_staples_variants": {
+          "cer": 0.6961325966850829,
+          "wer": 0.875,
+          "segmentation_recall": 0.15789473684210525,
+          "segmentation_precision": 0.2727272727272727,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "pantry_extras_variants": {
+          "cer": 0.6761904761904762,
+          "wer": 0.8703703703703703,
+          "segmentation_recall": 0.2,
+          "segmentation_precision": 0.3333333333333333,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "rice_vegetables": {
+          "cer": 0.7908496732026143,
+          "wer": 0.8888888888888888,
+          "segmentation_recall": 0.45454545454545453,
+          "segmentation_precision": 0.7142857142857143,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "produce_names": {
+          "cer": 324.46017699115043,
+          "wer": 221.11764705882354,
+          "segmentation_recall": 0.0,
+          "segmentation_precision": 0.0,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "milk_names_variants": {
+          "cer": 0.30311355311355315,
+          "wer": 1.25,
+          "segmentation_recall": 0.75,
+          "segmentation_precision": 0.75,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "rotated": {
+      "groups": 1,
+      "pages": 1,
+      "reference_items": 8,
+      "predicted_items": 0,
+      "load_failures": 1,
+      "metrics": {
+        "cer": 1.0,
+        "wer": 1.0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": 0.0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "soy_milk_variants": {
+          "cer": 1.0,
+          "wer": 1.0,
+          "segmentation_recall": 0.0,
+          "segmentation_precision": 0.0,
+          "item_accuracy": 0.0,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    }
+  },
+  "completed_at": "2026-12-12T21:45:48.730547+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "purpose": "CPU runtime diagnostic only; no segmentation or decoding changes",
+  "default_threads": 4,
+  "diagnostic_threads": 1,
+  "crop_count": 195,
+  "first_crop_seconds": 5.608938249992207,
+  "first_crop_raw": "Categories 18th century American lawyersAmerican lawyers of American lawyers of American lawyersAfrican American lawyers from New Zealand1852 births1952 deaths1952",
+  "log_confidence": -1.0268985033035278
+}

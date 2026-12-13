@@ -1,0 +1,249 @@
+{
+  "source": "WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "d3dd8db71f623b5f2ba1e1cdcbe4321d662f04a768f173c630e5c784521d574b",
+  "group": "bulk_staples_variants",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "photo",
+  "split": "dev",
+  "preview": "results/review/14.png",
+  "image_size": [
+    1104,
+    1600
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Rice - 5 kg",
+      "name": "rice",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        70,
+        125,
+        735,
+        225
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Wheat - 10 kg",
+      "name": "wheat",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        70,
+        230,
+        735,
+        330
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Ragi - 2 kg",
+      "name": "ragi",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        70,
+        340,
+        735,
+        440
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Semolina - 1/2 kg",
+      "name": "semolina",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        70,
+        445,
+        735,
+        545
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Maida - 10 kg",
+      "name": "maida",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        70,
+        550,
+        735,
+        650
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Toor dal - 1 kg",
+      "name": "toor dal",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        70,
+        660,
+        735,
+        760
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "chicken - 4 kg",
+      "name": "chicken",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        70,
+        770,
+        735,
+        870
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Onion - 10 kg",
+      "name": "onion",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        70,
+        870,
+        735,
+        970
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Pickles - 2 bottle",
+      "name": "pickles",
+      "quantity": 2.0,
+      "unit": "bottle",
+      "box": [
+        70,
+        970,
+        735,
+        1070
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Carrots - 1 kg",
+      "name": "carrots",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        70,
+        1090,
+        735,
+        1190
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Apple - 1 kg",
+      "name": "apple",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        70,
+        1210,
+        735,
+        1310
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Potato - 2 kg",
+      "name": "potato",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        70,
+        1330,
+        735,
+        1430
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Banana - 1 kg",
+      "name": "banana",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        70,
+        1440,
+        735,
+        1540
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Cabbage - 1 pc",
+      "name": "cabbage",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "box": [
+        675,
+        130,
+        1100,
+        230
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Lemons - 10 pcs",
+      "name": "lemons",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "box": [
+        675,
+        240,
+        1100,
+        340
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

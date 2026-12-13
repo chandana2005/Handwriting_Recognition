@@ -1,0 +1,609 @@
+{
+  "source": "Scanned_20261212-1444-01.jpg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "e52b26f90053a7d598816b3303908a93d538bb7318e3a75e8675c140b4b86132",
+  "group": "bulk_staples_variants",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "scan",
+  "split": "dev",
+  "preview": "results/review/07.png",
+  "image_size": [
+    1002,
+    1600
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "Faded quantities are unreadable on this scan; not copied from list.png.",
+  "items": [
+    {
+      "raw": "Rice - 5 kg",
+      "name": "rice",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        0,
+        5,
+        535,
+        85
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Wheat - 10 kg",
+      "name": "wheat",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        0,
+        95,
+        535,
+        175
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Ragi - 2 kg",
+      "name": "ragi",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        0,
+        180,
+        535,
+        260
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Semolina (rava) - 1/2 kg",
+      "name": "semolina (rava)",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        0,
+        290,
+        535,
+        370
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Maida - 10 kg",
+      "name": "maida",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        0,
+        375,
+        535,
+        455
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Toor dal - 1 1/2 kg",
+      "name": "toor dal",
+      "quantity": 1.5,
+      "unit": "kg",
+      "box": [
+        0,
+        455,
+        535,
+        535
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Moong dal - 2 1/4 kg",
+      "name": "moong dal",
+      "quantity": 2.25,
+      "unit": "kg",
+      "box": [
+        0,
+        540,
+        535,
+        620
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "chicken - 4 kg",
+      "name": "chicken",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        0,
+        625,
+        535,
+        705
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Mutton - 2.5 kg",
+      "name": "mutton",
+      "quantity": 2.5,
+      "unit": "kg",
+      "box": [
+        0,
+        710,
+        535,
+        790
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Onion - 10 kg",
+      "name": "onion",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        0,
+        795,
+        535,
+        875
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Tomato - 5 kg",
+      "name": "tomato",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        0,
+        880,
+        535,
+        960
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Coconut - 10 pcs",
+      "name": "coconut",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "box": [
+        0,
+        960,
+        535,
+        1040
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Pickles - 2 bottle",
+      "name": "pickles",
+      "quantity": 2.0,
+      "unit": "bottle",
+      "box": [
+        0,
+        1050,
+        535,
+        1130
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Carrots - 2 kg",
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        0,
+        1135,
+        535,
+        1215
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Cabbage - 4 pc",
+      "name": "cabbage",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "box": [
+        0,
+        1220,
+        535,
+        1300
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Spinach - ?",
+      "name": "spinach",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        0,
+        1305,
+        535,
+        1385
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 16
+    },
+    {
+      "raw": "Lemons - 10 pcs",
+      "name": "lemons",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "box": [
+        0,
+        1390,
+        535,
+        1470
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    },
+    {
+      "raw": "Paneer - 1 packet",
+      "name": "paneer",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        0,
+        1465,
+        535,
+        1545
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 18
+    },
+    {
+      "raw": "Butter - 1/2 kg",
+      "name": "butter",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        0,
+        1535,
+        535,
+        1600
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 19
+    },
+    {
+      "raw": "Garlic - ?",
+      "name": "garlic",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        40,
+        1002,
+        120
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 20
+    },
+    {
+      "raw": "Potato - ?",
+      "name": "potato",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        130,
+        1002,
+        210
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 21
+    },
+    {
+      "raw": "Cucumber - ?",
+      "name": "cucumber",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        225,
+        1002,
+        305
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 22
+    },
+    {
+      "raw": "Banana - ?",
+      "name": "banana",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        310,
+        1002,
+        390
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 23
+    },
+    {
+      "raw": "Brinjal - ?",
+      "name": "brinjal",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        395,
+        1002,
+        475
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 24
+    },
+    {
+      "raw": "Apple - 4 kg",
+      "name": "apple",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        535,
+        485,
+        1002,
+        565
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 25
+    },
+    {
+      "raw": "Orange - 4 kg",
+      "name": "orange",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        535,
+        580,
+        1002,
+        660
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 26
+    },
+    {
+      "raw": "Grapes - 4 kg",
+      "name": "grapes",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        535,
+        665,
+        1002,
+        745
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 27
+    },
+    {
+      "raw": "Watermelon - 1 pcs",
+      "name": "watermelon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "box": [
+        535,
+        740,
+        1002,
+        820
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 28
+    },
+    {
+      "raw": "Milk - 1/2 Ltr",
+      "name": "milk",
+      "quantity": 0.5,
+      "unit": "l",
+      "box": [
+        535,
+        810,
+        1002,
+        890
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 29
+    },
+    {
+      "raw": "Curd - ?",
+      "name": "curd",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        895,
+        1002,
+        975
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 30
+    },
+    {
+      "raw": "Cheese - ?",
+      "name": "cheese",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        975,
+        1002,
+        1055
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 31
+    },
+    {
+      "raw": "Eggs - ?",
+      "name": "eggs",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1050,
+        1002,
+        1130
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 32
+    },
+    {
+      "raw": "Fish - ?",
+      "name": "fish",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1130,
+        1002,
+        1210
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 33
+    },
+    {
+      "raw": "Cinnamon - ?",
+      "name": "cinnamon",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1210,
+        1002,
+        1290
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 34
+    },
+    {
+      "raw": "Cardamom - ?",
+      "name": "cardamom",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1290,
+        1002,
+        1370
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 35
+    },
+    {
+      "raw": "Black pepper - ?",
+      "name": "black pepper",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1375,
+        1002,
+        1455
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 36
+    },
+    {
+      "raw": "Cumin seeds - ?",
+      "name": "cumin seeds",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1455,
+        1002,
+        1535
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 37
+    },
+    {
+      "raw": "Jams - ?",
+      "name": "jams",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        535,
+        1535,
+        1002,
+        1600
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Unreadable field; ? preserved in raw. Do not infer from another page.",
+      "id": 38
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

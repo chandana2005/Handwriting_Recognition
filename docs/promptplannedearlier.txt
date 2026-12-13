@@ -1,0 +1,204 @@
+# Claude Code prompts: handwritten shopping-list OCR
+
+Last updated: 13 December 2026
+
+Put `claudecontext.txt` in the project root (it already is) and attach it to the first prompt. Run the prompts in order, one per Claude Code session or one after another in the same one. Read each report before sending the next prompt.
+
+---
+
+## Part A. Set up the virtual environment yourself (Windows, VS Code, about 10 minutes)
+
+You can do this by hand or let Prompt 0 do it. Doing it once yourself means you will recognise a wrong environment later.
+
+Open a **new** VS Code terminal (Terminal > New Terminal, PowerShell) in the `handwriting_ocr_project` folder:
+
+```powershell
+# 1. Create the environment inside the project folder
+python -m venv .venv
+
+# 2. Activate it. The prompt should now start with (.venv)
+.\.venv\Scripts\Activate.ps1
+# If PowerShell says scripts are disabled, run this once and retry:
+#   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+# 3. Upgrade pip, install packages into the venv
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+If `requirements.txt` fails (it pins `texteller`, which is the likely reason your teammate used a second environment called `.venv_math`), skip it for now and let Prompt 0 split the file into core and maths.
+
+Tell VS Code to use it: press `Ctrl+Shift+P`, type **Python: Select Interpreter**, choose the one ending in `.venv\Scripts\python.exe`. The blue status bar at the bottom right should now show `.venv`.
+
+**Check it worked** (run these three; all must point inside `.venv`):
+
+```powershell
+python -c "import sys; print(sys.prefix)"      # ends with ...\handwriting_ocr_project\.venv
+python -m pip list                              # shows torch, transformers, opencv-python-headless...
+python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+```
+
+**Why you see no "packages" in VS Code:** VS Code has no Packages panel. Installed packages live in `.venv\Lib\site-packages`, and `.venv` will show as a folder in the Explorer once it exists. Your current Explorer has no `.venv` folder at all, so no environment exists in this project yet. Use `python -m pip list` to see what is installed.
+
+**GPU note:** a plain `pip install torch` on Windows gives the CPU build. If you have an NVIDIA GPU and want it used, copy the exact install command from the selector on pytorch.org (it changes with CUDA versions) and run it inside the activated venv. `torch.cuda.is_available()` printing `True` confirms it.
+
+**Claude Code and the venv:** Claude Code runs its own shell, which may not have your venv activated. That is why the prompts below make it call `.\.venv\Scripts\python.exe` explicitly. Check each command it runs for that path.
+
+---
+
+## Prompt 0. Environment and project hygiene
+
+Attach `claudecontext.txt`.
+
+```
+Read claudecontext.txt fully before doing anything. It is the brief for this
+project. Do not edit that file.
+
+Do Phase 0 only.
+
+1. Check whether .venv exists in this folder. If it does not, create it with
+   `python -m venv .venv`. From now on run every Python and pip command as
+   `.\.venv\Scripts\python.exe ...` and `.\.venv\Scripts\python.exe -m pip ...`.
+   Never use global Python or global pip. Show me the exact commands you ran.
+2. Split requirements as described in section 7, Phase 0: requirements.txt for
+   the core packages and requirements-math.txt for texteller. Install the core
+   set into .venv. If a pinned version fails on this machine's Python, tell me
+   which one and what you changed; do not silently loosen pins.
+3. Write requirements.lock.txt from `pip freeze` and add a .gitignore.
+4. Check handwriting_ocr.py for the `_init_` typo in section 4.1 and fix it. If
+   handwriting_ocr.py is the older 295-line version, replace it with the
+   version in section 9 of claudecontext.txt (after fixing the typo). Tell me
+   which case it was.
+5. Run a smoke test on one image from "Handwritten Dataset" with
+   document_type="text". It will be a poor result on two-column pages; that is
+   expected and not a failure of this phase.
+6. Report: Python version, sys.prefix, torch version and whether CUDA is
+   available, the model download size, and anything you could not do.
+
+Stop after this report. Do not start Phase 1.
+```
+
+---
+
+## Prompt 1. Ground truth, evaluation harness, baseline (Phase 1)
+
+```
+Do Phase 1 from claudecontext.txt, following the protocol in section 6 exactly.
+
+1. Create ground_truth/<stem>.json for every file and every PDF page in
+   "Handwritten Dataset". Read the images yourself and write what a human
+   reads: raw text, name, quantity, unit, in reading order, left column
+   first for two-column pages. Where a word is genuinely unreadable, write
+   "?" rather than guessing. Do NOT run TrOCR to produce labels. Set
+   "verified": false on every file. I will proof-read them.
+2. Create manifest.csv with file, page, group, writer (unknown), layout,
+   capture, split. Group variants of the same list together (for example the
+   three Apples/Bananas versions in 24381.pdf). Split by group into dev and
+   test, roughly 65/35, and say which groups went where.
+3. Write eval.py with the metrics in 6.5 (CER, WER, segmentation recall and
+   precision, item accuracy, needs-review rate, per-capture breakdown, mean
+   over groups). It must refuse to print per-file TEST detail unless I pass
+   --final.
+4. Run the baseline on DEV only, with just the fixes needed for the pipeline
+   to run, and save results/baseline.json with the config and a code hash.
+   Files the baseline cannot load (HEIC, PDF) count as failures in the
+   report; do not skip them.
+
+Report a table of baseline results by capture type and a short list of the
+worst failures with the likely cause of each. Tell me the number of items in
+the ground truth. Stop after the report; I will verify the labels before
+Phase 2.
+```
+
+Before sending Prompt 2: open `ground_truth/` next to each image and correct any wrong label, then set `"verified": true`. This is the step that stops the project fooling itself, so do not skip it.
+
+---
+
+## Prompt 2. Input handling and layout (Phases 2 and 3)
+
+```
+Labels are verified. Do Phases 2 and 3 from claudecontext.txt.
+
+Phase 2: add loaders.py for images, PDFs (PyMuPDF, one result per page),
+HEIC (pillow-heif) and EXIF orientation, plus detection of 90/180/270-degree
+rotated text. Keep the existing support for Windows paths with non-English
+characters.
+
+Phase 3: make the line finder handle two-column pages (column gutter
+detection, then lines per column, reading order column by column) and remove
+the false lines and dropped last lines listed in section 4.2 and 4.3.
+
+Rules: tune only on the DEV split. Do not look at TEST results. Do not
+change a constant because one image looks wrong; find the cause. After
+each change, re-run eval.py on DEV and compare with results/baseline.json.
+Show me a before/after for segmentation recall and precision, and save
+annotated images of the detected boxes for list.png and
+Scanned_20261212-1516.jpg into results/debug/.
+
+Add pytest tests for the loaders and for column splitting using small
+synthetic images. Stop after the report.
+```
+
+---
+
+## Prompt 3. Recognition and structuring (Phases 4 and 5)
+
+```
+Do Phases 4 and 5 from claudecontext.txt.
+
+Phase 4: batch the TrOCR calls, limit crop aspect ratio, return a 0-1
+confidence per line, and compare trocr-base-handwritten with
+trocr-large-handwritten on DEV. Ask me before downloading the large model.
+
+Phase 5: add parser.py (name / quantity / unit for both "Tomato - 1 kg" and
+"1kg tomato", fractions, unit normalisation) and name snapping with rapidfuzz
+against a GENERIC grocery lexicon you write, covering common Indian and
+international groceries. The lexicon must not be built from our ground-truth
+files. Items below the similarity cut-off keep the raw reading and get
+needs_review = true. Output must follow the schema in section 5, with raw
+always preserved.
+
+Report DEV item accuracy against the baseline, the needs-review rate, and the
+accuracy of the items that were NOT flagged. List the ten most frequent errors
+with an example each. Stop after the report.
+```
+
+---
+
+## Prompt 4. Fine-tuning decision (Phase 6, only if the gate says so)
+
+```
+Apply the Phase 6 decision gate from claudecontext.txt to the latest DEV
+results. Tell me, with the numbers, whether text recognition is the proven
+bottleneck (as opposed to layout or parsing) and how many distinct writers we
+have outside TEST. Recommend fine-tune or not.
+
+Do not start any training. If your recommendation is to fine-tune, write the
+plan (data needed, split by writer, freezing or LoRA, augmentation, stop
+rule) and wait for my approval.
+```
+
+---
+
+## Prompt 5. Final evaluation and documentation (Phase 7)
+
+Send this only when you are finished changing the system.
+
+```
+Do Phase 7 from claudecontext.txt.
+
+Run eval.py --final once on the locked TEST split (and the fresh-writers set
+if I have added one). Report the numbers exactly as they come out, with no
+further tuning, including the per-capture breakdown and the cases that fail.
+Then rewrite README.md for shopping lists (scope, venv install on Windows,
+usage, output schema, measured limitations, how to add labelled data), add the
+CLI, and make sure `pytest` passes. Use British spelling.
+```
+
+---
+
+## What only you can do
+
+- Proof-read `ground_truth/` after Prompt 1.
+- Collect 25–30 new lists from about 10 different people (different pens, paper, phone photos in ordinary lighting) and put them in a separate `fresh_writers/` folder that nobody tunes on. This is the real protection against overfitting; the 20 files here contain many repeated lists.
+- Answer the open questions at the end of section 8 of `claudecontext.txt` (prices on bills? who consumes the output? GPU?) and ask your teammate for `test_data/`.

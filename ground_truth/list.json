@@ -1,0 +1,594 @@
+{
+  "source": "list.png",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "5d87940c7bf3fdd3a2e33fac5ca42169e77e36f2f2569c69d018ed07affa3e18",
+  "group": "bulk_staples_variants",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "photo",
+  "split": "dev",
+  "preview": "results/review/18.png",
+  "image_size": [
+    1084,
+    1451
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Rice - 5 kg",
+      "name": "rice",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        30,
+        28,
+        335,
+        92
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Wheat - 10 kg",
+      "name": "wheat",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        35,
+        102,
+        355,
+        168
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Ragi - 2 kg",
+      "name": "ragi",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        50,
+        178,
+        355,
+        242
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Semolina (Rava) - 1/2 kg",
+      "name": "semolina (rava)",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        30,
+        248,
+        515,
+        312
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Maida - 10 kg",
+      "name": "maida",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        45,
+        322,
+        395,
+        388
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Toor dal - 1 1/2 kg",
+      "name": "toor dal",
+      "quantity": 1.5,
+      "unit": "kg",
+      "box": [
+        30,
+        392,
+        445,
+        458
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Moong dal - 2 1/4 kg",
+      "name": "moong dal",
+      "quantity": 2.25,
+      "unit": "kg",
+      "box": [
+        30,
+        462,
+        485,
+        528
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "chicken - 4 kg",
+      "name": "chicken",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        35,
+        532,
+        390,
+        598
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Mutton - 2.5 kg",
+      "name": "mutton",
+      "quantity": 2.5,
+      "unit": "kg",
+      "box": [
+        40,
+        602,
+        430,
+        668
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Onion - 10 kg",
+      "name": "onion",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        35,
+        672,
+        395,
+        738
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Tomato - 5 kg",
+      "name": "tomato",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        35,
+        742,
+        405,
+        808
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Coconut - 10 pcs",
+      "name": "coconut",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "box": [
+        35,
+        812,
+        445,
+        878
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Pickles - 2 bottle",
+      "name": "pickles",
+      "quantity": 2.0,
+      "unit": "bottle",
+      "box": [
+        40,
+        878,
+        480,
+        942
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Carrots - 2 kg",
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        35,
+        948,
+        410,
+        1012
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Cabbage - 4 pcs",
+      "name": "cabbage",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "box": [
+        40,
+        1012,
+        445,
+        1078
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Spinach - 1 bundle",
+      "name": "spinach",
+      "quantity": 1.0,
+      "unit": "bundle",
+      "box": [
+        35,
+        1082,
+        515,
+        1148
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "Lemons - 10 pcs",
+      "name": "lemons",
+      "quantity": 10.0,
+      "unit": "pcs",
+      "box": [
+        40,
+        1158,
+        455,
+        1222
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    },
+    {
+      "raw": "Paneer - 1 packet",
+      "name": "paneer",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        40,
+        1232,
+        495,
+        1298
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 18
+    },
+    {
+      "raw": "Butter - 1/2 kg",
+      "name": "butter",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        40,
+        1312,
+        435,
+        1378
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 19
+    },
+    {
+      "raw": "Garlic - 1 kg",
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        575,
+        28,
+        905,
+        92
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 20
+    },
+    {
+      "raw": "Potato - 5 kg",
+      "name": "potato",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        575,
+        108,
+        930,
+        172
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 21
+    },
+    {
+      "raw": "Cucumber - 2 kg",
+      "name": "cucumber",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        575,
+        182,
+        985,
+        248
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 22
+    },
+    {
+      "raw": "Banana - 1 dozen",
+      "name": "banana",
+      "quantity": 1.0,
+      "unit": "dozen",
+      "box": [
+        580,
+        258,
+        995,
+        322
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 23
+    },
+    {
+      "raw": "Brinjal - 2 kg",
+      "name": "brinjal",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        585,
+        328,
+        910,
+        392
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 24
+    },
+    {
+      "raw": "Apple - 4 kg",
+      "name": "apple",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        580,
+        402,
+        915,
+        468
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 25
+    },
+    {
+      "raw": "Orange - 4 kg",
+      "name": "orange",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        580,
+        472,
+        940,
+        538
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 26
+    },
+    {
+      "raw": "Grapes - 1 kg",
+      "name": "grapes",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        570,
+        538,
+        930,
+        602
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 27
+    },
+    {
+      "raw": "Watermelon - 1 pcs",
+      "name": "watermelon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "box": [
+        575,
+        608,
+        1010,
+        672
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 28
+    },
+    {
+      "raw": "Milk - 1/2 litre",
+      "name": "milk",
+      "quantity": 0.5,
+      "unit": "l",
+      "box": [
+        580,
+        672,
+        990,
+        738
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 29
+    },
+    {
+      "raw": "Curd - 1 kg",
+      "name": "curd",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        575,
+        742,
+        920,
+        808
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 30
+    },
+    {
+      "raw": "Cheese - 250 g",
+      "name": "cheese",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        575,
+        808,
+        945,
+        872
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 31
+    },
+    {
+      "raw": "Eggs - 10",
+      "name": "eggs",
+      "quantity": 10.0,
+      "unit": null,
+      "box": [
+        575,
+        868,
+        850,
+        932
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 32
+    },
+    {
+      "raw": "Fish - 1 kg",
+      "name": "fish",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        575,
+        928,
+        885,
+        992
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 33
+    },
+    {
+      "raw": "Cinnamon - 50 g",
+      "name": "cinnamon",
+      "quantity": 50.0,
+      "unit": "g",
+      "box": [
+        570,
+        992,
+        945,
+        1058
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 34
+    },
+    {
+      "raw": "Cardamom - 50 g",
+      "name": "cardamom",
+      "quantity": 50.0,
+      "unit": "g",
+      "box": [
+        570,
+        1058,
+        970,
+        1122
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 35
+    },
+    {
+      "raw": "Black Pepper - 100 g",
+      "name": "black pepper",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        565,
+        1138,
+        1010,
+        1202
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 36
+    },
+    {
+      "raw": "Cumin seeds - 100 g",
+      "name": "cumin seeds",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        560,
+        1222,
+        1010,
+        1288
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 37
+    },
+    {
+      "raw": "Jams - 1 bottle",
+      "name": "jams",
+      "quantity": 1.0,
+      "unit": "bottle",
+      "box": [
+        570,
+        1312,
+        980,
+        1378
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 38
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

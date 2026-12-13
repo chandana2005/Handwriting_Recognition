@@ -1,0 +1,174 @@
+{
+  "source": "Scanned_20261212-1517(1).jpg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "f47cdceb1e0c1e905a56d165b38bcbe94081f273ff717e36a5e5c97b09574dd4",
+  "group": "masala_names",
+  "writer": "unknown",
+  "layout": "single",
+  "capture": "scan",
+  "split": "test",
+  "preview": "results/review/12.png",
+  "image_size": [
+    813,
+    941
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "Literal visible spellings Complain/Boast retained, not silently changed to brand names.",
+  "items": [
+    {
+      "raw": "Milk",
+      "name": "milk",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        150,
+        550,
+        220
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Complain",
+      "name": "complain",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        220,
+        550,
+        290
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Boast",
+      "name": "boast",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        293,
+        550,
+        363
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Chicken Masala",
+      "name": "chicken masala",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        365,
+        550,
+        435
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Mutton Masala",
+      "name": "mutton masala",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        435,
+        550,
+        505
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "garlic",
+      "name": "garlic",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        505,
+        550,
+        575
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "ginger",
+      "name": "ginger",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        575,
+        550,
+        645
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Tea powder",
+      "name": "tea powder",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        660,
+        550,
+        730
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "onion",
+      "name": "onion",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        720,
+        550,
+        790
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Curry leaves",
+      "name": "curry leaves",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        175,
+        790,
+        550,
+        860
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

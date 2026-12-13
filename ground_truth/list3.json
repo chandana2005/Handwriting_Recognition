@@ -1,0 +1,624 @@
+{
+  "source": "list3.png",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "ca0bbef0b621b7fd523e24dfd9c69bca89fbe0db70020e3fbdca6e6b6ce1e0c2",
+  "group": "basic_staples_variants",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "photo",
+  "split": "test",
+  "preview": "results/review/21.png",
+  "image_size": [
+    1024,
+    1536
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Rice - 5 kg",
+      "name": "rice",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        90,
+        118,
+        485,
+        182
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Wheat - 5 kg",
+      "name": "wheat",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        90,
+        188,
+        485,
+        252
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Ragi - 1 kg",
+      "name": "ragi",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        90,
+        252,
+        485,
+        318
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Maida - 1 kg",
+      "name": "maida",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        90,
+        318,
+        485,
+        382
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Toor dal - 1 kg",
+      "name": "toor dal",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        90,
+        382,
+        485,
+        448
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Moong dal - 1/2 kg",
+      "name": "moong dal",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        90,
+        448,
+        485,
+        512
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Channa dal - 1/2 kg",
+      "name": "channa dal",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        90,
+        518,
+        485,
+        582
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Urad dal - 1/2 kg",
+      "name": "urad dal",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        90,
+        588,
+        485,
+        652
+      ],
+      "uncertain": false,
+      "excluded": true,
+      "id": 8
+    },
+    {
+      "raw": "Oil (Sunflower) - 2 L",
+      "name": "oil (sunflower)",
+      "quantity": 2.0,
+      "unit": "l",
+      "box": [
+        90,
+        668,
+        485,
+        732
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Ghee - 500 g",
+      "name": "ghee",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        90,
+        738,
+        485,
+        802
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Sugar - 1 kg",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        90,
+        798,
+        485,
+        862
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Salt - 1 kg",
+      "name": "salt",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        90,
+        858,
+        485,
+        922
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Tea powder - 250 g",
+      "name": "tea powder",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        90,
+        918,
+        485,
+        982
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Coffee - 100 g",
+      "name": "coffee",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        90,
+        982,
+        485,
+        1048
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Milk - 2 L (Daily)",
+      "name": "milk",
+      "quantity": 2.0,
+      "unit": "l",
+      "box": [
+        90,
+        1042,
+        485,
+        1108
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Curd - 500 g",
+      "name": "curd",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        90,
+        1112,
+        485,
+        1178
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "Eggs - 12",
+      "name": "eggs",
+      "quantity": 12.0,
+      "unit": null,
+      "box": [
+        90,
+        1168,
+        485,
+        1232
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    },
+    {
+      "raw": "Bread - 1 pack",
+      "name": "bread",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        90,
+        1238,
+        485,
+        1302
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 18
+    },
+    {
+      "raw": "Butter - 200 g",
+      "name": "butter",
+      "quantity": 200.0,
+      "unit": "g",
+      "box": [
+        90,
+        1308,
+        485,
+        1372
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 19
+    },
+    {
+      "raw": "Cheese - 100 g",
+      "name": "cheese",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        90,
+        1388,
+        485,
+        1452
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 20
+    },
+    {
+      "raw": "Onion - 2 kg",
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        560,
+        98,
+        935,
+        162
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 21
+    },
+    {
+      "raw": "Tomato - 2 kg",
+      "name": "tomato",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        560,
+        172,
+        935,
+        238
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 22
+    },
+    {
+      "raw": "Potato - 3 kg",
+      "name": "potato",
+      "quantity": 3.0,
+      "unit": "kg",
+      "box": [
+        560,
+        242,
+        935,
+        308
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 23
+    },
+    {
+      "raw": "Carrot - 1 kg",
+      "name": "carrot",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        560,
+        308,
+        935,
+        372
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 24
+    },
+    {
+      "raw": "Beans - 1/2 kg",
+      "name": "beans",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        560,
+        378,
+        935,
+        442
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 25
+    },
+    {
+      "raw": "Cabbage - 1",
+      "name": "cabbage",
+      "quantity": 1.0,
+      "unit": null,
+      "box": [
+        560,
+        448,
+        935,
+        512
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 26
+    },
+    {
+      "raw": "Capsicum - 3",
+      "name": "capsicum",
+      "quantity": 3.0,
+      "unit": null,
+      "box": [
+        560,
+        518,
+        935,
+        582
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 27
+    },
+    {
+      "raw": "Cauliflower - 1",
+      "name": "cauliflower",
+      "quantity": 1.0,
+      "unit": null,
+      "box": [
+        560,
+        588,
+        935,
+        652
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 28
+    },
+    {
+      "raw": "Spinach - 1 bunch",
+      "name": "spinach",
+      "quantity": 1.0,
+      "unit": "bundle",
+      "box": [
+        560,
+        658,
+        935,
+        722
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 29
+    },
+    {
+      "raw": "Coriander - 1 bunch",
+      "name": "coriander",
+      "quantity": 1.0,
+      "unit": "bundle",
+      "box": [
+        560,
+        722,
+        935,
+        788
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 30
+    },
+    {
+      "raw": "Mint - 1 bunch",
+      "name": "mint",
+      "quantity": 1.0,
+      "unit": "bundle",
+      "box": [
+        560,
+        788,
+        935,
+        852
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 31
+    },
+    {
+      "raw": "Lemon - 10",
+      "name": "lemon",
+      "quantity": 10.0,
+      "unit": null,
+      "box": [
+        560,
+        842,
+        935,
+        908
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 32
+    },
+    {
+      "raw": "Banana - 1 dozen",
+      "name": "banana",
+      "quantity": 1.0,
+      "unit": "dozen",
+      "box": [
+        560,
+        902,
+        935,
+        968
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 33
+    },
+    {
+      "raw": "Apple - 1 kg",
+      "name": "apple",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        560,
+        958,
+        935,
+        1022
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 34
+    },
+    {
+      "raw": "Grapes - 1 kg",
+      "name": "grapes",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        560,
+        1012,
+        935,
+        1078
+      ],
+      "uncertain": false,
+      "excluded": true,
+      "id": 35
+    },
+    {
+      "raw": "Orange - 1 kg",
+      "name": "orange",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        560,
+        1072,
+        935,
+        1138
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 36
+    },
+    {
+      "raw": "Pomegranate - 2",
+      "name": "pomegranate",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        560,
+        1128,
+        935,
+        1192
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 37
+    },
+    {
+      "raw": "Garlic - 250 g",
+      "name": "garlic",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        560,
+        1198,
+        935,
+        1262
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 38
+    },
+    {
+      "raw": "Ginger - 250 g",
+      "name": "ginger",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        560,
+        1268,
+        935,
+        1332
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 39
+    },
+    {
+      "raw": "Chillies - 100 g",
+      "name": "chillies",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        560,
+        1338,
+        935,
+        1402
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 40
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

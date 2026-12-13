@@ -1,0 +1,279 @@
+{
+  "source": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "33f64ac181bc5ee1fbcfc85c3f53ebfadff30968ed90343a547fc9ba779118c5",
+  "group": "rice_pantry",
+  "writer": "unknown",
+  "layout": "single",
+  "capture": "pdf",
+  "split": "dev",
+  "preview": "results/review/04.png",
+  "image_size": [
+    1130,
+    1600
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Rice - 3 kg",
+      "name": "rice",
+      "quantity": 3.0,
+      "unit": "kg",
+      "box": [
+        195,
+        35,
+        655,
+        105
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Wheat - 5 kg",
+      "name": "wheat",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        195,
+        110,
+        655,
+        180
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Eggs - 10",
+      "name": "eggs",
+      "quantity": 10.0,
+      "unit": null,
+      "box": [
+        195,
+        175,
+        655,
+        245
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Milk - 1 litre",
+      "name": "milk",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        195,
+        240,
+        655,
+        310
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Onion - 1 kg",
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        195,
+        320,
+        655,
+        390
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Tomato - 500 g",
+      "name": "tomato",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        195,
+        405,
+        655,
+        475
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Maida - 1 kg",
+      "name": "maida",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        195,
+        475,
+        655,
+        545
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Curd - 2 packets",
+      "name": "curd",
+      "quantity": 2.0,
+      "unit": "pack",
+      "box": [
+        195,
+        540,
+        655,
+        610
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Potato - 500 g",
+      "name": "potato",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        195,
+        615,
+        655,
+        685
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Guava - 250 g",
+      "name": "guava",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        195,
+        685,
+        655,
+        755
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Garlic - 500 g",
+      "name": "garlic",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        195,
+        760,
+        655,
+        830
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Groundnut oil - 5 L",
+      "name": "groundnut oil",
+      "quantity": 5.0,
+      "unit": "l",
+      "box": [
+        195,
+        820,
+        655,
+        890
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Chillies - 500 g",
+      "name": "chillies",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        195,
+        895,
+        655,
+        965
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Shampoo - 250 ml",
+      "name": "shampoo",
+      "quantity": 250.0,
+      "unit": "ml",
+      "box": [
+        195,
+        965,
+        655,
+        1035
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Dates - 500 g",
+      "name": "dates",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        195,
+        1040,
+        655,
+        1110
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Coffee powder - 50 g",
+      "name": "coffee powder",
+      "quantity": 50.0,
+      "unit": "g",
+      "box": [
+        195,
+        1120,
+        655,
+        1190
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "Honey - 250 ml",
+      "name": "honey",
+      "quantity": 250.0,
+      "unit": "ml",
+      "box": [
+        195,
+        1195,
+        655,
+        1265
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

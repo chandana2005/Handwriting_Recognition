@@ -1,0 +1,5 @@
+{
+  "_comment": "PURPOSE: chooses the handwriting-recognition model the pipeline loads. model_name is the Hugging Face model; model_revision pins its exact version so results can be repeated. Change both together, then re-run eval.py to measure the effect. (JSON has no comment syntax, so this note is a key that the code ignores.)",
+  "model_name": "microsoft/trocr-large-handwritten",
+  "model_revision": "e68501f437cd2587ae5d68ee457964cac824ddee"
+}

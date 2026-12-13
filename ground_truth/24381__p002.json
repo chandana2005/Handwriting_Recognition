@@ -1,0 +1,175 @@
+{
+  "source": "24381.pdf",
+  "page": 2,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "3df8a1a0e7d34ae6cd3fc43a95d7be58a1a6883c64902cbcfad2eb4917a29cf1",
+  "group": "fruit_variants",
+  "writer": "unknown",
+  "layout": "numbered",
+  "capture": "pdf",
+  "split": "dev",
+  "preview": "results/review/01.png",
+  "image_size": [
+    1130,
+    1600
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Apples - 1 kg",
+      "name": "apples",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        0,
+        105,
+        970,
+        225
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Bananas - 2 kgs",
+      "name": "bananas",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        0,
+        235,
+        970,
+        355
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Oranges - 3 kgs",
+      "name": "oranges",
+      "quantity": 3.0,
+      "unit": "kg",
+      "box": [
+        0,
+        365,
+        970,
+        485
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Mangoes - 4 kgs",
+      "name": "mangoes",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        0,
+        495,
+        970,
+        615
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Pears - 2 kgs",
+      "name": "pears",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        0,
+        625,
+        970,
+        745
+      ],
+      "uncertain": true,
+      "excluded": false,
+      "annotation_note": "Word resembles Pars/Pears; owner should confirm spelling.",
+      "id": 5
+    },
+    {
+      "raw": "Melon - 1 kgs",
+      "name": "melon",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        0,
+        760,
+        970,
+        880
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Kiwi - 3 kgs",
+      "name": "kiwi",
+      "quantity": 3.0,
+      "unit": "kg",
+      "box": [
+        0,
+        890,
+        970,
+        1010
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Onion - 2 kgs",
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        0,
+        1025,
+        970,
+        1145
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "carrots - 4 kgs",
+      "name": "carrots",
+      "quantity": 4.0,
+      "unit": "kg",
+      "box": [
+        0,
+        1160,
+        970,
+        1280
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Celery - 1/2 kgs",
+      "name": "celery",
+      "quantity": 0.5,
+      "unit": "kg",
+      "box": [
+        0,
+        1300,
+        970,
+        1420
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

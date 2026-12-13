@@ -1,0 +1,189 @@
+{
+  "source": "Scanned_20261212-1502.jpg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "c838c7feae9e57545d5d0c76921dae1713617c5079f326f2eb2c4e8f911d2bbe",
+  "group": "rice_vegetables",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "scan",
+  "split": "dev",
+  "preview": "results/review/09.png",
+  "image_size": [
+    1200,
+    785
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Rice - 5 kg",
+      "name": "rice",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        110,
+        65,
+        590,
+        155
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Onion - 5 kg",
+      "name": "onion",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        110,
+        175,
+        590,
+        265
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Tomato - 2 kg",
+      "name": "tomato",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        110,
+        270,
+        590,
+        360
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Mushroom - 1 Packet",
+      "name": "mushroom",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        110,
+        360,
+        590,
+        450
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Paneer - 1 Packet",
+      "name": "paneer",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        110,
+        445,
+        590,
+        535
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Makhana - 1 kg",
+      "name": "makhana",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        110,
+        545,
+        590,
+        635
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "basmati Rice - 2 kg",
+      "name": "basmati rice",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        670,
+        45,
+        1200,
+        125
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "banana stem",
+      "name": "banana stem",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        670,
+        140,
+        1200,
+        220
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "banana leaf",
+      "name": "banana leaf",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        670,
+        210,
+        1200,
+        290
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Potato",
+      "name": "potato",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        670,
+        290,
+        1200,
+        370
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "health mix",
+      "name": "health mix",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        670,
+        365,
+        1200,
+        445
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

@@ -1,0 +1,174 @@
+{
+  "source": "Scanned_20261212-1517.jpg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "0842f09b73e6d8c6de0c38591074d5a135fcdf4d40d6406c29e38785aaae45e8",
+  "group": "milk_names_variants",
+  "writer": "unknown",
+  "layout": "single",
+  "capture": "scan",
+  "split": "dev",
+  "preview": "results/review/13.png",
+  "image_size": [
+    581,
+    959
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Milk",
+      "name": "milk",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        140,
+        115,
+        235,
+        185
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Horlicks",
+      "name": "horlicks",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        140,
+        180,
+        300,
+        250
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Boost",
+      "name": "boost",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        130,
+        243,
+        280,
+        313
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "onion",
+      "name": "onion",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        145,
+        305,
+        285,
+        375
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Potato",
+      "name": "potato",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        140,
+        375,
+        285,
+        445
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Beans",
+      "name": "beans",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        140,
+        445,
+        290,
+        515
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "groundnut",
+      "name": "groundnut",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        130,
+        515,
+        410,
+        585
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "mustard oil",
+      "name": "mustard oil",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        145,
+        590,
+        430,
+        660
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Carrot",
+      "name": "carrot",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        140,
+        675,
+        315,
+        745
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Ice cream",
+      "name": "ice cream",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        155,
+        760,
+        405,
+        830
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

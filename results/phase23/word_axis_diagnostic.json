@@ -1,0 +1,212 @@
+[
+  {
+    "file": "24381.pdf",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.6952884370068415,
+        0.4601109372820054
+      ]
+    }
+  },
+  {
+    "file": "24381.pdf",
+    "page": "2",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.698609698131402,
+        0.36788770244431784
+      ]
+    }
+  },
+  {
+    "file": "24381.pdf",
+    "page": "3",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        2.059600085229942,
+        0.7138581633254977
+      ]
+    }
+  },
+  {
+    "file": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.171521207092094,
+        0.9311661967599939
+      ]
+    }
+  },
+  {
+    "file": "IMG20261212170000.heic",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.698390758069711,
+        0.8042137065526193
+      ]
+    }
+  },
+  {
+    "file": "IMG20261212170052.heic",
+    "page": "1",
+    "axis": 90,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.093510946796275,
+        1.546559434834549
+      ]
+    }
+  },
+  {
+    "file": "Scanned_20261212-1444-01.jpg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.3825778196005942,
+        0.738628044922945
+      ]
+    }
+  },
+  {
+    "file": "Scanned_20261212-1444-02.jpg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.6665874189435883,
+        0.9147448573545964
+      ]
+    }
+  },
+  {
+    "file": "Scanned_20261212-1502.jpg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.7362222329547776,
+        0.9080127503683836
+      ]
+    }
+  },
+  {
+    "file": "Scanned_20261212-1504.jpg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.3725301441908127,
+        0.9388840692630761
+      ]
+    }
+  },
+  {
+    "file": "Scanned_20261212-1516.jpg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.5880360492075143,
+        0.7989178876953491
+      ]
+    }
+  },
+  {
+    "file": "Scanned_20261212-1517.jpg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.3756494095915495,
+        0.9714611001046559
+      ]
+    }
+  },
+  {
+    "file": "WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.1034999190494332,
+        0.7509308571955268
+      ]
+    }
+  },
+  {
+    "file": "WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.5250140365468083,
+        0.5265943205164737
+      ]
+    }
+  },
+  {
+    "file": "list.png",
+    "page": "1",
+    "axis": 0,
+    "metadata": {
+      "needs_review": true,
+      "method": "geometry_only",
+      "scores": {},
+      "axis_strengths": [
+        1.3388926231081957,
+        0.9494202474527069
+      ]
+    }
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "file": "24381.pdf",
+    "pages": 3,
+    "sizes": [
+      [
+        1131,
+        1600
+      ],
+      [
+        1131,
+        1600
+      ],
+      [
+        1131,
+        1600
+      ]
+    ],
+    "source_sha256": "3df8a1a0e7d34ae6cd3fc43a95d7be58a1a6883c64902cbcfad2eb4917a29cf1",
+    "loaded": true
+  },
+  {
+    "file": "38a20829-b6da-45ce-ac1c-0ccde468e89b.jpeg",
+    "pages": 1,
+    "sizes": [
+      [
+        1600,
+        714
+      ]
+    ],
+    "source_sha256": "1a7efcd3880539ce3858603963db2f4bbfbc0a2b686cac76b65a8f6ad78875b2",
+    "loaded": true
+  },
+  {
+    "file": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+    "pages": 1,
+    "sizes": [
+      [
+        1131,
+        1600
+      ]
+    ],
+    "source_sha256": "33f64ac181bc5ee1fbcfc85c3f53ebfadff30968ed90343a547fc9ba779118c5",
+    "loaded": true
+  },
+  {
+    "file": "IMG20261212170000.heic",
+    "pages": 1,
+    "sizes": [
+      [
+        1200,
+        1600
+      ]
+    ],
+    "source_sha256": "498b52f98d6a8224e83817157afaeaae00da7aa2bee4acc51b806800de29cd30",
+    "loaded": true
+  },
+  {
+    "file": "IMG20261212170052.heic",
+    "pages": 1,
+    "sizes": [
+      [
+        1600,
+        1200
+      ]
+    ],
+    "source_sha256": "6a65f7e89122bbbb5a6f95fb9b6540b8cb66dfabb1f93a37b96f07e3200b0b28",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1444-01.jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        1002,
+        1600
+      ]
+    ],
+    "source_sha256": "e52b26f90053a7d598816b3303908a93d538bb7318e3a75e8675c140b4b86132",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1444-02.jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        1068,
+        1600
+      ]
+    ],
+    "source_sha256": "64e97ff360d66ccdff96ae7aabfadd7fe752c0c066d589dc97eded80ea606fdf",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1502.jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        1600,
+        1047
+      ]
+    ],
+    "source_sha256": "c838c7feae9e57545d5d0c76921dae1713617c5079f326f2eb2c4e8f911d2bbe",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1504.jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        1600,
+        1200
+      ]
+    ],
+    "source_sha256": "204d446a92f6f8e38b6ed143f2748c0e4ea80cbced4aa5a6c03812adf0233722",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1516.jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        844,
+        1000
+      ]
+    ],
+    "source_sha256": "f865612e2107123d6e304e876c1e94538b710d42366604bfe4e7eeaeab30e5a8",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1517(1).jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        813,
+        941
+      ]
+    ],
+    "source_sha256": "f47cdceb1e0c1e905a56d165b38bcbe94081f273ff717e36a5e5c97b09574dd4",
+    "loaded": true
+  },
+  {
+    "file": "Scanned_20261212-1517.jpg",
+    "pages": 1,
+    "sizes": [
+      [
+        581,
+        959
+      ]
+    ],
+    "source_sha256": "0842f09b73e6d8c6de0c38591074d5a135fcdf4d40d6406c29e38785aaae45e8",
+    "loaded": true
+  },
+  {
+    "file": "WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg",
+    "pages": 1,
+    "sizes": [
+      [
+        1104,
+        1600
+      ]
+    ],
+    "source_sha256": "d3dd8db71f623b5f2ba1e1cdcbe4321d662f04a768f173c630e5c784521d574b",
+    "loaded": true
+  },
+  {
+    "file": "WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg",
+    "pages": 1,
+    "sizes": [
+      [
+        1216,
+        1600
+      ]
+    ],
+    "source_sha256": "3f115f5855393ff3ff31a2a23b9f8c33d628101246ea0b7510ea027656b55e54",
+    "loaded": true
+  },
+  {
+    "file": "grocery list1.pdf",
+    "pages": 1,
+    "sizes": [
+      [
+        1600,
+        1101
+      ]
+    ],
+    "source_sha256": "016e3d3daa4d705f0616e23fa224837d78212e7e6469237f60227bc1a003bc49",
+    "loaded": true
+  },
+  {
+    "file": "grocery list2.pdf",
+    "pages": 1,
+    "sizes": [
+      [
+        1600,
+        1205
+      ]
+    ],
+    "source_sha256": "a687fbbdbdefddfc35700ea97e16fdd7a03f6274b7db6bec8062c3a762d8f209",
+    "loaded": true
+  },
+  {
+    "file": "list.png",
+    "pages": 1,
+    "sizes": [
+      [
+        1084,
+        1451
+      ]
+    ],
+    "source_sha256": "5d87940c7bf3fdd3a2e33fac5ca42169e77e36f2f2569c69d018ed07affa3e18",
+    "loaded": true
+  },
+  {
+    "file": "list1.png",
+    "pages": 1,
+    "sizes": [
+      [
+        1116,
+        1410
+      ]
+    ],
+    "source_sha256": "4b5eaafd5dadfbe3e053197e5cb11bb952c2e54546b1b189a0dc2bc43e31666d",
+    "loaded": true
+  },
+  {
+    "file": "list3(1).png",
+    "pages": 1,
+    "sizes": [
+      [
+        1086,
+        1448
+      ]
+    ],
+    "source_sha256": "a00e9b11386e1521ad70da230c614820d21a401d95c7c435c0cc06edba842a31",
+    "loaded": true
+  },
+  {
+    "file": "list3.png",
+    "pages": 1,
+    "sizes": [
+      [
+        1024,
+        1536
+      ]
+    ],
+    "source_sha256": "ca0bbef0b621b7fd523e24dfd9c69bca89fbe0db70020e3fbdca6e6b6ce1e0c2",
+    "loaded": true
+  }
+]

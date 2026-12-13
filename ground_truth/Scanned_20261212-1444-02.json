@@ -1,0 +1,399 @@
+{
+  "source": "Scanned_20261212-1444-02.jpg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "64e97ff360d66ccdff96ae7aabfadd7fe752c0c066d589dc97eded80ea606fdf",
+  "group": "pantry_extras_variants",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "scan",
+  "split": "dev",
+  "preview": "results/review/08.png",
+  "image_size": [
+    1068,
+    1600
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Sunflower oil - 1 L",
+      "name": "sunflower oil",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        10,
+        52,
+        590,
+        138
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "JAGGERY POWDER - 500 g",
+      "name": "jaggery powder",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        10,
+        152,
+        590,
+        238
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "TAMARIND - 250 g",
+      "name": "tamarind",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        10,
+        248,
+        590,
+        332
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "RASAM POWDER - 100 g",
+      "name": "rasam powder",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        10,
+        348,
+        590,
+        432
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "CLOVES - 25 g",
+      "name": "cloves",
+      "quantity": 25.0,
+      "unit": "g",
+      "box": [
+        10,
+        468,
+        590,
+        552
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "RED CHILLIES - 100 g",
+      "name": "red chillies",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        10,
+        568,
+        590,
+        652
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "GINGER - 100 g",
+      "name": "ginger",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        10,
+        678,
+        590,
+        762
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "BEANS - 250 g",
+      "name": "beans",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        10,
+        782,
+        590,
+        868
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "GUAVA - 500 g",
+      "name": "guava",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        10,
+        878,
+        590,
+        962
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "PAPAYA - 1 pc",
+      "name": "papaya",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "box": [
+        10,
+        968,
+        590,
+        1052
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "RUSK - 1 pack",
+      "name": "rusk",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        10,
+        1078,
+        590,
+        1162
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "DATES - 250 g",
+      "name": "dates",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        10,
+        1182,
+        590,
+        1268
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "PEANUTS - 500 g",
+      "name": "peanuts",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        10,
+        1272,
+        590,
+        1358
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "HONEY - 250 g",
+      "name": "honey",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        10,
+        1368,
+        590,
+        1452
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "SHAMPOO - 340 ml",
+      "name": "shampoo",
+      "quantity": 340.0,
+      "unit": "ml",
+      "box": [
+        10,
+        1472,
+        590,
+        1558
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "ALMONDS - 100 g",
+      "name": "almonds",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        530,
+        98,
+        1055,
+        182
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "MIXTURE - 250 g",
+      "name": "mixture",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        530,
+        178,
+        1055,
+        262
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    },
+    {
+      "raw": "BISCUITS - 2 packs",
+      "name": "biscuits",
+      "quantity": 2.0,
+      "unit": "pack",
+      "box": [
+        530,
+        262,
+        1055,
+        348
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 18
+    },
+    {
+      "raw": "RAISINS - 100 g",
+      "name": "raisins",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        530,
+        352,
+        1055,
+        438
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 19
+    },
+    {
+      "raw": "SEMIYA - 400 g",
+      "name": "semiya",
+      "quantity": 400.0,
+      "unit": "g",
+      "box": [
+        530,
+        438,
+        1055,
+        522
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 20
+    },
+    {
+      "raw": "Oats - 500 g",
+      "name": "oats",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        530,
+        518,
+        1055,
+        602
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 21
+    },
+    {
+      "raw": "CASHEW NUTS - 100 g",
+      "name": "cashew nuts",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        530,
+        652,
+        1055,
+        738
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 22
+    },
+    {
+      "raw": "TEA DUST - 250 g",
+      "name": "tea dust",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        530,
+        748,
+        1055,
+        832
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 23
+    },
+    {
+      "raw": "WHITE EGGS - 12 pcs",
+      "name": "white eggs",
+      "quantity": 12.0,
+      "unit": "pcs",
+      "box": [
+        530,
+        852,
+        1055,
+        938
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 24
+    },
+    {
+      "raw": "FRESH CREAM - 250 ml",
+      "name": "fresh cream",
+      "quantity": 250.0,
+      "unit": "ml",
+      "box": [
+        530,
+        948,
+        1055,
+        1032
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 25
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

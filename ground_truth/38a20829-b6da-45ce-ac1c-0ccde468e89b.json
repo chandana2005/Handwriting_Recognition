@@ -1,0 +1,174 @@
+{
+  "source": "38a20829-b6da-45ce-ac1c-0ccde468e89b.jpeg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "1a7efcd3880539ce3858603963db2f4bbfbc0a2b686cac76b65a8f6ad78875b2",
+  "group": "numbered_milk_quantities",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "photo",
+  "split": "test",
+  "preview": "results/review/03.png",
+  "image_size": [
+    1200,
+    536
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Milk - 2 pkts",
+      "name": "milk",
+      "quantity": 2.0,
+      "unit": "pack",
+      "box": [
+        32,
+        78,
+        485,
+        142
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Tomato - 5 kg",
+      "name": "tomato",
+      "quantity": 5.0,
+      "unit": "kg",
+      "box": [
+        32,
+        148,
+        485,
+        212
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Potato - 10 kg",
+      "name": "potato",
+      "quantity": 10.0,
+      "unit": "kg",
+      "box": [
+        32,
+        228,
+        485,
+        292
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Onion - 7 kg",
+      "name": "onion",
+      "quantity": 7.0,
+      "unit": "kg",
+      "box": [
+        32,
+        302,
+        485,
+        368
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Carrot - 6 kg",
+      "name": "carrot",
+      "quantity": 6.0,
+      "unit": "kg",
+      "box": [
+        32,
+        372,
+        485,
+        438
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "lemons - 6 pcs",
+      "name": "lemons",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "box": [
+        580,
+        78,
+        1040,
+        142
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Grapes - 2 kg",
+      "name": "grapes",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        580,
+        158,
+        1040,
+        222
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Eggs - 10",
+      "name": "eggs",
+      "quantity": 10.0,
+      "unit": null,
+      "box": [
+        580,
+        232,
+        1040,
+        298
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Curd - 2 pkts",
+      "name": "curd",
+      "quantity": 2.0,
+      "unit": "pack",
+      "box": [
+        580,
+        302,
+        1040,
+        368
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Bread - 1 pckt",
+      "name": "bread",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        580,
+        368,
+        1040,
+        432
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

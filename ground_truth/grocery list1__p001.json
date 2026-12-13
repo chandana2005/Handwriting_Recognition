@@ -1,0 +1,264 @@
+{
+  "source": "grocery list1.pdf",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "016e3d3daa4d705f0616e23fa224837d78212e7e6469237f60227bc1a003bc49",
+  "group": "pantry_pdf_pair",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "pdf",
+  "split": "test",
+  "preview": "results/review/16.png",
+  "image_size": [
+    1200,
+    826
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "Thoor dal - 500 g",
+      "name": "thoor dal",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        185,
+        22,
+        610,
+        98
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Gram flour - 200 g",
+      "name": "gram flour",
+      "quantity": 200.0,
+      "unit": "g",
+      "box": [
+        185,
+        118,
+        610,
+        192
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Pepper - 50 g",
+      "name": "pepper",
+      "quantity": 50.0,
+      "unit": "g",
+      "box": [
+        185,
+        202,
+        610,
+        278
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Basmati rice - 2 kg",
+      "name": "basmati rice",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        185,
+        292,
+        610,
+        368
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "vermicelli - 1",
+      "name": "vermicelli",
+      "quantity": 1.0,
+      "unit": null,
+      "box": [
+        185,
+        372,
+        610,
+        448
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "idli batter - 2",
+      "name": "idli batter",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        185,
+        442,
+        610,
+        518
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "chana dal - 1 kg",
+      "name": "chana dal",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        185,
+        522,
+        610,
+        598
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "gingelly oil - 1 l",
+      "name": "gingelly oil",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        185,
+        602,
+        610,
+        678
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "cumin seeds - 50 g",
+      "name": "cumin seeds",
+      "quantity": 50.0,
+      "unit": "g",
+      "box": [
+        620,
+        30,
+        1150,
+        100
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "cardamom - 50 g",
+      "name": "cardamom",
+      "quantity": 50.0,
+      "unit": "g",
+      "box": [
+        620,
+        105,
+        1150,
+        175
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "hing - 20 g",
+      "name": "hing",
+      "quantity": 20.0,
+      "unit": "g",
+      "box": [
+        620,
+        180,
+        1150,
+        250
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "jaggery - 500 g",
+      "name": "jaggery",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        620,
+        260,
+        1150,
+        330
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "moong dal - 250 g",
+      "name": "moong dal",
+      "quantity": 250.0,
+      "unit": "g",
+      "box": [
+        620,
+        335,
+        1150,
+        405
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "tamarind - 500 g",
+      "name": "tamarind",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        620,
+        405,
+        1150,
+        475
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "vinegar - 100 ml",
+      "name": "vinegar",
+      "quantity": 100.0,
+      "unit": "ml",
+      "box": [
+        620,
+        485,
+        1150,
+        555
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "Baking soda - 100 g",
+      "name": "baking soda",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        620,
+        565,
+        1150,
+        635
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

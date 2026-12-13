@@ -1,0 +1,234 @@
+{
+  "source": "Scanned_20261212-1504.jpg",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "204d446a92f6f8e38b6ed143f2748c0e4ea80cbced4aa5a6c03812adf0233722",
+  "group": "produce_names",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "scan",
+  "split": "dev",
+  "preview": "results/review/10.png",
+  "image_size": [
+    1200,
+    900
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "Crossed-out duplicate butter and check marks omitted; active wording retained.",
+  "items": [
+    {
+      "raw": "Berries",
+      "name": "berries",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        115,
+        128,
+        335,
+        212
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Lettuce",
+      "name": "lettuce",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        105,
+        222,
+        290,
+        308
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "Broccoli",
+      "name": "broccoli",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        95,
+        302,
+        330,
+        388
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "Bell Peppers",
+      "name": "bell peppers",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        95,
+        382,
+        390,
+        468
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Avocados",
+      "name": "avocados",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        95,
+        462,
+        370,
+        548
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Tofu",
+      "name": "tofu",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        100,
+        558,
+        260,
+        642
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "Peanut butter",
+      "name": "peanut butter",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        100,
+        638,
+        625,
+        722
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "eggs",
+      "name": "eggs",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        690,
+        92,
+        810,
+        178
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "Yogurt",
+      "name": "yogurt",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        695,
+        188,
+        880,
+        272
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Cheese",
+      "name": "cheese",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        705,
+        262,
+        870,
+        348
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Pasta",
+      "name": "pasta",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        705,
+        338,
+        865,
+        422
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Cereal",
+      "name": "cereal",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        705,
+        418,
+        940,
+        502
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "Oats",
+      "name": "oats",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        720,
+        512,
+        950,
+        598
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "Soya sauce",
+      "name": "soya sauce",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        725,
+        608,
+        1055,
+        692
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

@@ -1,0 +1,32 @@
+
+# =============================================================================
+# Virtual environments
+# =============================================================================
+.venv/
+.venv_math/
+.venv_windows_backup/
+venv/
+
+# Python bytecode and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary results and debugging files
+results/*.tmp
+results/debug/
+
+# Model and Hugging Face caches
+.cache/
+hf_cache/
+*.safetensors
+*.bin
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example

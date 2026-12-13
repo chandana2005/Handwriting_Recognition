@@ -1,0 +1,280 @@
+{
+  "source": "grocery list2.pdf",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "a687fbbdbdefddfc35700ea97e16fdd7a03f6274b7db6bec8062c3a762d8f209",
+  "group": "pantry_pdf_pair",
+  "writer": "unknown",
+  "layout": "two-col",
+  "capture": "pdf",
+  "split": "test",
+  "preview": "results/review/17.png",
+  "image_size": [
+    1200,
+    903
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "",
+  "items": [
+    {
+      "raw": "green gram - 500 g",
+      "name": "green gram",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        215,
+        90,
+        675,
+        170
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "Atta - 2 kg",
+      "name": "atta",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        215,
+        205,
+        675,
+        285
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "ragi flour - 500 g",
+      "name": "ragi flour",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        215,
+        285,
+        675,
+        365
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "fenugreek - 100 g",
+      "name": "fenugreek",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        215,
+        375,
+        675,
+        455
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "Yogurt - 1",
+      "name": "yogurt",
+      "quantity": 1.0,
+      "unit": null,
+      "box": [
+        215,
+        470,
+        675,
+        550
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "Choc?",
+      "name": "?",
+      "quantity": null,
+      "unit": null,
+      "box": [
+        215,
+        570,
+        675,
+        650
+      ],
+      "uncertain": true,
+      "excluded": true,
+      "annotation_note": "Crossed out; preserved as an excluded annotation, not an active purchase.",
+      "id": 6
+    },
+    {
+      "raw": "Cocoa Powder - 2",
+      "name": "cocoa powder",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        215,
+        640,
+        675,
+        720
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "Paneer - 2",
+      "name": "paneer",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        215,
+        735,
+        675,
+        815
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "fresh cream - 2",
+      "name": "fresh cream",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        695,
+        125,
+        1165,
+        195
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "Maida - 1 kg",
+      "name": "maida",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        695,
+        210,
+        1165,
+        280
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "Sugar - 1 kg",
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        695,
+        290,
+        1165,
+        360
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    },
+    {
+      "raw": "Cow ghee - 500 ml",
+      "name": "cow ghee",
+      "quantity": 500.0,
+      "unit": "ml",
+      "box": [
+        695,
+        370,
+        1165,
+        440
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 12
+    },
+    {
+      "raw": "table Salt - 500 g",
+      "name": "table salt",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        695,
+        450,
+        1165,
+        520
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 13
+    },
+    {
+      "raw": "bread - 2",
+      "name": "bread",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        695,
+        520,
+        1165,
+        590
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 14
+    },
+    {
+      "raw": "Rawa - 2",
+      "name": "rawa",
+      "quantity": 2.0,
+      "unit": null,
+      "box": [
+        695,
+        600,
+        1165,
+        670
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 15
+    },
+    {
+      "raw": "walnuts - 200 g",
+      "name": "walnuts",
+      "quantity": 200.0,
+      "unit": "g",
+      "box": [
+        695,
+        670,
+        1165,
+        740
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 16
+    },
+    {
+      "raw": "tea powder - 200 g",
+      "name": "tea powder",
+      "quantity": 200.0,
+      "unit": "g",
+      "box": [
+        695,
+        735,
+        1165,
+        805
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 17
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

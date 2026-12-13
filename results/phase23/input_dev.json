@@ -1,0 +1,4869 @@
+{
+  "schema_version": 1,
+  "split": "dev",
+  "provisional": true,
+  "started_at": "2026-12-13T06:19:44.881083+00:00",
+  "manifest_sha256": "185c4983b996c57bcfb3813d6e7cfeec61d217ad0feca81bcbde9f523f83888e",
+  "source_hashes": {
+    "eval.py": "f7707e6dfaf951f8d6d97c4c8b1dfcd0887496430d3ea1391f7594c0ce6bc888",
+    "handwriting_ocr.py": "5b55cc80ca3e98d05182f4980e69083192fd23abd663118c050425ac7cb8bdca",
+    "project_environment.py": "6c30238317b1c76076d7a45b104e3c0037ee9c8e2008164754e0eea0165ef3f8",
+    "ocr_config.json": "daf628090759b37e6438266952e83177e98282ae9c4d101b30292ac606e38c93",
+    "requirements.lock.txt": "f7f72ac9456f72d31cb023656fc3934312741efca95456ac10fbb5ae75f6c536",
+    "reference_ocr.py": "6b70bca892975e7eaa21a590680e7b184771565f65ed2208b6003d4e390e50b8",
+    "loaders.py": "ad351260da2d2a47875190b440009a5b8dc4aa22aaf351b9f6da89e6d03c4390",
+    "layout.py": "b9c72fb4d340b57a309c1205d71fdefd66c01c396979b3bf7235fa62408f0f79"
+  },
+  "code_hash": "c3b6bc7df367dace42e7261942425cc820d4d495c991b117f5a7ddcfb4bb57d8",
+  "pipeline": "input",
+  "segmentation_only": true,
+  "config": {
+    "model_name": "microsoft/trocr-base-handwritten",
+    "model_revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+    "pipeline": "input",
+    "orientation": "auto",
+    "pdf_dpi": 220,
+    "max_side": 1600,
+    "seed": 0,
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "segmentation_iou": 0.5
+  },
+  "environment": {
+    "torch_threads": 4,
+    "python": "3.13.6 (main, Aug  6 2025, 13:05:20) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "prefix": "/Users/mrudhulnr/Downloads/handwriting_ocr_project/.venv"
+  },
+  "metric_notes": [
+    "PROVISIONAL: visually drafted labels and approximate boxes require human verification.",
+    "Mean of page rates within each group, then equal mean across groups; capture breakdown uses the same rule.",
+    "CER/WER use all active raw item text, case-folded with whitespace collapsed and leading enumeration removed. ? is a literal provisional reference character; unreadable fields can distort these draft text scores.",
+    "Structured accuracy counts geometrically matched exact normalised name/quantity/unit triples. Uncertain labels excluded from that denominator.",
+    "Reference baseline has no structured output: item accuracy is zero delivered triples, not parser or recogniser accuracy. Missing review flags give null metrics, not invented flags.",
+    "Absent written quantities/units stay null; no implicit piece count is invented.",
+    "Baseline PDF/HEIC load failures count as empty predictions, including every page.",
+    "Segmentation matches use maximum one-to-one IoU >= 0.5 in the original preview coordinate frame; crossed-out entries are not targets."
+  ],
+  "pages": [
+    {
+      "file": "24381.pdf",
+      "page": "1",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p001.json",
+      "rotated": "false",
+      "ground_truth_sha256": "c8ae8bf4499dd881e63134dfc0cb4268995a118e407ca662ee748374779bbfb0",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 11,
+        "segmentation_matches": 3,
+        "segmentation_recall": 0.3,
+        "segmentation_precision": 0.2727272727272727,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              367,
+              34,
+              870,
+              113
+            ],
+            "box_normalised": [
+              0.3138750516282367,
+              0.018319763373499113,
+              0.759656505391198,
+              0.07262665998218473
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              75,
+              103,
+              893,
+              311
+            ],
+            "box_normalised": [
+              0.056686570823524726,
+              0.061213650462913306,
+              0.7827398045731773,
+              0.1992279786611975
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              73,
+              273,
+              1072,
+              424
+            ],
+            "box_normalised": [
+              0.05727940077758854,
+              0.16569328653982981,
+              0.9425566428317563,
+              0.26986389997685456
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              71,
+              348,
+              1070,
+              544
+            ],
+            "box_normalised": [
+              0.05655287162942165,
+              0.21258213783404745,
+              0.9424550732583306,
+              0.3448742815596189
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              69,
+              506,
+              1068,
+              655
+            ],
+            "box_normalised": [
+              0.05697904569688792,
+              0.3113395894382512,
+              0.9422285117699563,
+              0.41426035708467396
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              68,
+              614,
+              889,
+              758
+            ],
+            "box_normalised": [
+              0.057594884456565174,
+              0.3805885182550233,
+              0.7854114794701332,
+              0.47863723237400074
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              66,
+              691,
+              1064,
+              854
+            ],
+            "box_normalised": [
+              0.05689613128949786,
+              0.4269895933622228,
+              0.9414559650105624,
+              0.5386494644695401
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              64,
+              804,
+              1063,
+              967
+            ],
+            "box_normalised": [
+              0.05669734578222324,
+              0.49761569760456,
+              0.9421412437229888,
+              0.6092853857851972
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              62,
+              922,
+              873,
+              1103
+            ],
+            "box_normalised": [
+              0.05656800022769761,
+              0.5732218431808611,
+              0.7760578086945997,
+              0.694294533692778
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              61,
+              1065,
+              1059,
+              1201
+            ],
+            "box_normalised": [
+              0.05766991865661777,
+              0.6607598415714105,
+              0.9418547766328378,
+              0.7555467945055997
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              54,
+              1140,
+              1058,
+              1600
+            ],
+            "box_normalised": [
+              0.05252306840994662,
+              0.7076388757923081,
+              0.9465120206425061,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.5007240176200867,
+            "90": -0.8514701724052429,
+            "180": -1.5121570825576782,
+            "270": -1.3417168855667114
+          },
+          "axis_strengths": [
+            1.6952884370068415,
+            0.4601109372820054
+          ],
+          "margin": 1.0114330649375916,
+          "axis_margin": 0.7285943045217924
+        },
+        "deskew_angle": -0.9,
+        "columns": [
+          [
+            0,
+            1131
+          ]
+        ],
+        "source_size": [
+          1819,
+          2573
+        ],
+        "processing_size": [
+          1131,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "24381.pdf",
+      "page": "2",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p002.json",
+      "rotated": "false",
+      "ground_truth_sha256": "7fc3a9d729b4f30e3e6928904944c6de31f860d6546ebaf79d7a84b824940bfc",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 10,
+        "segmentation_matches": 10,
+        "segmentation_recall": 1.0,
+        "segmentation_precision": 1.0,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 9,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 1,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              17,
+              90,
+              819,
+              247
+            ],
+            "box_normalised": [
+              0.015030946065428824,
+              0.05625,
+              0.7241379310344828,
+              0.154375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              216,
+              903,
+              376
+            ],
+            "box_normalised": [
+              0.0,
+              0.135,
+              0.7984084880636605,
+              0.235
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              4,
+              339,
+              908,
+              500
+            ],
+            "box_normalised": [
+              0.0035366931918656055,
+              0.211875,
+              0.8028293545534925,
+              0.3125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              1,
+              479,
+              945,
+              634
+            ],
+            "box_normalised": [
+              0.0008841732979664014,
+              0.299375,
+              0.8355437665782494,
+              0.39625
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              599,
+              824,
+              765
+            ],
+            "box_normalised": [
+              0.0,
+              0.374375,
+              0.7285587975243147,
+              0.478125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              723,
+              814,
+              899
+            ],
+            "box_normalised": [
+              0.0,
+              0.451875,
+              0.7197170645446508,
+              0.561875
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              850,
+              816,
+              1028
+            ],
+            "box_normalised": [
+              0.0,
+              0.53125,
+              0.7214854111405835,
+              0.6425
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              984,
+              895,
+              1176
+            ],
+            "box_normalised": [
+              0.0,
+              0.615,
+              0.7913351016799293,
+              0.735
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              1139,
+              944,
+              1321
+            ],
+            "box_normalised": [
+              0.0,
+              0.711875,
+              0.8346595932802829,
+              0.825625
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              1277,
+              994,
+              1456
+            ],
+            "box_normalised": [
+              0.0,
+              0.798125,
+              0.878868258178603,
+              0.91
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.24838784337043762,
+            "90": -1.5694808959960938,
+            "180": -0.45566657185554504,
+            "270": -1.3071420192718506
+          },
+          "axis_strengths": [
+            1.698609698131402,
+            0.36788770244431784
+          ],
+          "margin": 0.20727872848510742,
+          "axis_margin": 0.7834183433374825
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            1131
+          ]
+        ],
+        "source_size": [
+          1819,
+          2573
+        ],
+        "processing_size": [
+          1131,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "24381.pdf",
+      "page": "3",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p003.json",
+      "rotated": "false",
+      "ground_truth_sha256": "f15e872e15cf69d1a75ca8f84ab4f1cc174b90864dae38d7a2d9d7f3af55155d",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 10,
+        "segmentation_matches": 10,
+        "segmentation_recall": 1.0,
+        "segmentation_precision": 1.0,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              73,
+              13,
+              1044,
+              243
+            ],
+            "box_normalised": [
+              0.0645446507515473,
+              0.008125,
+              0.9230769230769231,
+              0.151875
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              70,
+              217,
+              1009,
+              367
+            ],
+            "box_normalised": [
+              0.0618921308576481,
+              0.135625,
+              0.8921308576480991,
+              0.229375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              85,
+              363,
+              991,
+              523
+            ],
+            "box_normalised": [
+              0.07515473032714412,
+              0.226875,
+              0.8762157382847038,
+              0.326875
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              65,
+              504,
+              980,
+              668
+            ],
+            "box_normalised": [
+              0.05747126436781609,
+              0.315,
+              0.8664898320070734,
+              0.4175
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              77,
+              640,
+              957,
+              790
+            ],
+            "box_normalised": [
+              0.0680813439434129,
+              0.4,
+              0.8461538461538461,
+              0.49375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              86,
+              774,
+              975,
+              943
+            ],
+            "box_normalised": [
+              0.07603890362511052,
+              0.48375,
+              0.8620689655172413,
+              0.589375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              62,
+              920,
+              919,
+              1047
+            ],
+            "box_normalised": [
+              0.05481874447391689,
+              0.575,
+              0.812555260831123,
+              0.654375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              38,
+              1018,
+              992,
+              1224
+            ],
+            "box_normalised": [
+              0.03359858532272325,
+              0.63625,
+              0.8770999115826702,
+              0.765
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              57,
+              1206,
+              1013,
+              1361
+            ],
+            "box_normalised": [
+              0.050397877984084884,
+              0.75375,
+              0.8956675508399646,
+              0.850625
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              39,
+              1335,
+              1011,
+              1517
+            ],
+            "box_normalised": [
+              0.034482758620689655,
+              0.834375,
+              0.8938992042440318,
+              0.948125
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.4439872205257416,
+            "90": -1.6496787071228027,
+            "180": -0.9520758390426636,
+            "270": -0.8966869711875916
+          },
+          "axis_strengths": [
+            2.059600085229942,
+            0.7138581633254977
+          ],
+          "margin": 0.508088618516922,
+          "axis_margin": 0.6533996243033755
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            1131
+          ]
+        ],
+        "source_size": [
+          1819,
+          2573
+        ],
+        "processing_size": [
+          1131,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+      "page": "1",
+      "group": "rice_pantry",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/DocScanner Dec 12, 2026 3-06 PM__p001.json",
+      "rotated": "false",
+      "ground_truth_sha256": "de02088392ef655cfa5af9458dc41841c88e4a42e33db66c58f635da13e5165b",
+      "metrics": {
+        "reference_items": 17,
+        "predicted_items": 17,
+        "segmentation_matches": 6,
+        "segmentation_recall": 0.35294117647058826,
+        "segmentation_precision": 0.35294117647058826,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 17,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              217,
+              12,
+              500,
+              130
+            ],
+            "box_normalised": [
+              0.16295992800348238,
+              0.009646290750851388,
+              0.4173304744738824,
+              0.09073835572399437
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              218,
+              89,
+              511,
+              196
+            ],
+            "box_normalised": [
+              0.1666942765156373,
+              0.057441181829970704,
+              0.42949152158017295,
+              0.13192600018199152
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              219,
+              151,
+              480,
+              251
+            ],
+            "box_normalised": [
+              0.16987324500485856,
+              0.0969685322873047,
+              0.40414258543697346,
+              0.16624467518305902
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              218,
+              232,
+              549,
+              293
+            ],
+            "box_normalised": [
+              0.17198889940093842,
+              0.14574323799398767,
+              0.46665209271676805,
+              0.1924978217567348
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              219,
+              300,
+              498,
+              366
+            ],
+            "box_normalised": [
+              0.17539001989933312,
+              0.1895407447358074,
+              0.42430165804584824,
+              0.23805662859641447
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              211,
+              325,
+              515,
+              450
+            ],
+            "box_normalised": [
+              0.16924847144879301,
+              0.2047071101352293,
+              0.4424295475462314,
+              0.29071995544525053
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              223,
+              409,
+              542,
+              559
+            ],
+            "box_normalised": [
+              0.18295937231036602,
+              0.2564544070587391,
+              0.470317047695791,
+              0.3584711308427663
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              224,
+              526,
+              612,
+              613
+            ],
+            "box_normalised": [
+              0.18817473421701078,
+              0.32768320415906566,
+              0.5341542567216945,
+              0.392165354075022
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              213,
+              596,
+              499,
+              661
+            ],
+            "box_normalised": [
+              0.18104913265198558,
+              0.37435229602051545,
+              0.4361075295579727,
+              0.422426934097376
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              220,
+              617,
+              552,
+              777
+            ],
+            "box_normalised": [
+              0.18801044877842696,
+              0.38607865213578324,
+              0.48722254797338094,
+              0.4946801332944779
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              215,
+              732,
+              517,
+              799
+            ],
+            "box_normalised": [
+              0.18785137364877505,
+              0.4588066354744649,
+              0.45711818486867917,
+              0.508548933626241
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              201,
+              760,
+              661,
+              879
+            ],
+            "box_normalised": [
+              0.17652051483624945,
+              0.4725224761655669,
+              0.5872894844553914,
+              0.5588714871013144
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              210,
+              881,
+              544,
+              979
+            ],
+            "box_normalised": [
+              0.18895115990443945,
+              0.5511432973707407,
+              0.4876344837934582,
+              0.6210811134302663
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              196,
+              944,
+              609,
+              1026
+            ],
+            "box_normalised": [
+              0.17891618781209248,
+              0.5887825603731346,
+              0.5467955268365158,
+              0.6507967585345508
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              204,
+              1025,
+              556,
+              1134
+            ],
+            "box_normalised": [
+              0.18898242175803062,
+              0.640750284676669,
+              0.5039741834302507,
+              0.7180281712975777
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              198,
+              1099,
+              621,
+              1202
+            ],
+            "box_normalised": [
+              0.18642191017126458,
+              0.6852585171359925,
+              0.5639127585054154,
+              0.7606479252782637
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              197,
+              1172,
+              599,
+              1283
+            ],
+            "box_normalised": [
+              0.18824136188844648,
+              0.7314192864980295,
+              0.5474770606184927,
+              0.8112546908355991
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.30110159516334534,
+            "90": -1.5278847217559814,
+            "180": -0.7800289392471313,
+            "270": -1.2663708925247192
+          },
+          "axis_strengths": [
+            1.171521207092094,
+            0.9311661967599939
+          ],
+          "margin": 0.478927344083786,
+          "axis_margin": 0.2051648821011958
+        },
+        "deskew_angle": -2.4,
+        "columns": [
+          [
+            0,
+            1131
+          ]
+        ],
+        "source_size": [
+          1819,
+          2573
+        ],
+        "processing_size": [
+          1131,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "IMG20261212170000.heic",
+      "page": "1",
+      "group": "soy_milk_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "heic",
+      "split": "dev",
+      "ground_truth": "ground_truth/IMG20261212170000.json",
+      "rotated": "false",
+      "ground_truth_sha256": "f8d987a1926914894816dfd286619286836b0bc5043437bf802396463ac3e9eb",
+      "metrics": {
+        "reference_items": 11,
+        "predicted_items": 11,
+        "segmentation_matches": 5,
+        "segmentation_recall": 0.45454545454545453,
+        "segmentation_precision": 0.45454545454545453,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 11,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              76,
+              261,
+              813,
+              405
+            ],
+            "box_normalised": [
+              0.06622244486352663,
+              0.16027988679203983,
+              0.6814129102052433,
+              0.25429612028175375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              57,
+              374,
+              475,
+              508
+            ],
+            "box_normalised": [
+              0.0496406867847335,
+              0.23079856999940376,
+              0.39893521978273827,
+              0.31682518845497826
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              70,
+              506,
+              581,
+              627
+            ],
+            "box_normalised": [
+              0.05960822618100659,
+              0.3133663317531222,
+              0.48630527074858565,
+              0.3917754894596433
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              98,
+              614,
+              480,
+              725
+            ],
+            "box_normalised": [
+              0.0822280039868034,
+              0.3810164759311753,
+              0.40135642069583083,
+              0.452472294693989
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              83,
+              722,
+              618,
+              831
+            ],
+            "box_normalised": [
+              0.06895763597947822,
+              0.44843209446770965,
+              0.5155666536533569,
+              0.519472435783725
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              46,
+              839,
+              524,
+              942
+            ],
+            "box_normalised": [
+              0.03731827215140002,
+              0.5213525089583773,
+              0.43638546580223864,
+              0.5883321102357725
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              33,
+              960,
+              589,
+              1092
+            ],
+            "box_normalised": [
+              0.025394534380908086,
+              0.5969037262891809,
+              0.48967014430546196,
+              0.68243305602766
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              76,
+              1099,
+              410,
+              1201
+            ],
+            "box_normalised": [
+              0.0604338429829386,
+              0.6840099439968996,
+              0.33949833375316135,
+              0.7495791808775261
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              79,
+              1196,
+              457,
+              1309
+            ],
+            "box_normalised": [
+              0.06214835959574538,
+              0.7446489978367243,
+              0.37795811412038954,
+              0.8173329526646224
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              75,
+              1318,
+              454,
+              1427
+            ],
+            "box_normalised": [
+              0.05795704386152469,
+              0.8208742781316215,
+              0.3745710115370611,
+              0.8910637822365456
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              86,
+              1419,
+              497,
+              1536
+            ],
+            "box_normalised": [
+              0.06633070118184396,
+              0.8840568694565987,
+              0.4096684970424141,
+              0.959420713886811
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.3333103060722351,
+            "90": -1.5446891784667969,
+            "180": -0.5049896836280823,
+            "270": -1.1525695323944092
+          },
+          "axis_strengths": [
+            1.698390758069711,
+            0.8042137065526193
+          ],
+          "margin": 0.17167937755584717,
+          "axis_margin": 0.5264848782699216
+        },
+        "deskew_angle": 0.5,
+        "columns": [
+          [
+            0,
+            1200
+          ]
+        ],
+        "source_size": [
+          3072,
+          4096
+        ],
+        "processing_size": [
+          1200,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "IMG20261212170052.heic",
+      "page": "1",
+      "group": "soy_milk_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "heic",
+      "split": "dev",
+      "ground_truth": "ground_truth/IMG20261212170052.json",
+      "rotated": "true",
+      "ground_truth_sha256": "64d866cb3402dc98875b3aadcc53e7be1e3431c04c408411e03c188c01ec0869",
+      "metrics": {
+        "reference_items": 8,
+        "predicted_items": 8,
+        "segmentation_matches": 2,
+        "segmentation_recall": 0.25,
+        "segmentation_precision": 0.25,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 8,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              181,
+              237,
+              1068,
+              380
+            ],
+            "box_normalised": [
+              0.7578896710427891,
+              0.14269842575440123,
+              0.8569262366160606,
+              0.8838322588579434
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              177,
+              376,
+              903,
+              491
+            ],
+            "box_normalised": [
+              0.6884816061752213,
+              0.1413871705161986,
+              0.7682646886855042,
+              0.7479675483693882
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              140,
+              464,
+              675,
+              567
+            ],
+            "box_normalised": [
+              0.6405852537564306,
+              0.11183837638761064,
+              0.7107860975345899,
+              0.5591018053640352
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              190,
+              536,
+              761,
+              653
+            ],
+            "box_normalised": [
+              0.5873888278429396,
+              0.15454584140536398,
+              0.6667310180985563,
+              0.6320083126449152
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              172,
+              630,
+              719,
+              788
+            ],
+            "box_normalised": [
+              0.5028303389916996,
+              0.1409152311489386,
+              0.6075318403391397,
+              0.5989770390386359
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              115,
+              761,
+              743,
+              880
+            ],
+            "box_normalised": [
+              0.4447173545408789,
+              0.09532768666508017,
+              0.5259310963947693,
+              0.6203120107686221
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              151,
+              857,
+              761,
+              966
+            ],
+            "box_normalised": [
+              0.39136822007106176,
+              0.1267193100347546,
+              0.46613657425780525,
+              0.6365604819906401
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              140,
+              985,
+              851,
+              1103
+            ],
+            "box_normalised": [
+              0.30563627587903935,
+              0.1194156295157979,
+              0.3871304565073912,
+              0.7135415421956258
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 90,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -1.2526935338974,
+            "90": -0.37873274087905884,
+            "180": -2.4038273096084595,
+            "270": -0.8567078709602356
+          },
+          "axis_strengths": [
+            1.093510946796275,
+            1.546559434834549
+          ],
+          "margin": 0.47797513008117676,
+          "axis_margin": 0.2929395908323053
+        },
+        "deskew_angle": -1.0,
+        "columns": [
+          [
+            0,
+            1200
+          ]
+        ],
+        "source_size": [
+          4096,
+          3072
+        ],
+        "processing_size": [
+          1600,
+          1200
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1444-01.jpg",
+      "page": "1",
+      "group": "bulk_staples_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1444-01.json",
+      "rotated": "false",
+      "ground_truth_sha256": "23a1c2b843cb53a16f5b3eafd9640e95ecb9a557e999ce217bc5df18344afe0e",
+      "metrics": {
+        "reference_items": 38,
+        "predicted_items": 22,
+        "segmentation_matches": 6,
+        "segmentation_recall": 0.15789473684210525,
+        "segmentation_precision": 0.2727272727272727,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 23,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 15,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              0,
+              758,
+              137
+            ],
+            "box_normalised": [
+              0.0,
+              0.0,
+              0.7507031149621459,
+              0.08837327455821238
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              54,
+              81,
+              202,
+              147
+            ],
+            "box_normalised": [
+              0.04764734667363731,
+              0.052272882144296665,
+              0.19592111509318827,
+              0.0943285160042933
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              208,
+              105,
+              730,
+              223
+            ],
+            "box_normalised": [
+              0.20154312811459876,
+              0.06439255427579584,
+              0.7235090512965404,
+              0.14098677830812295
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              3,
+              157,
+              211,
+              282
+            ],
+            "box_normalised": [
+              0.0,
+              0.09972198672766645,
+              0.20607853984354554,
+              0.17897846158184344
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              204,
+              197,
+              830,
+              308
+            ],
+            "box_normalised": [
+              0.19835250293854456,
+              0.12134495638333732,
+              0.8240459253721681,
+              0.194131571809653
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              3,
+              270,
+              766,
+              404
+            ],
+            "box_normalised": [
+              0.0,
+              0.1673172805430751,
+              0.7610121772002488,
+              0.2552255582154865
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              4,
+              344,
+              765,
+              503
+            ],
+            "box_normalised": [
+              3.95449599285083e-05,
+              0.2135709735694795,
+              0.7608764138182876,
+              0.3170927481203956
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              441,
+              949,
+              576
+            ],
+            "box_normalised": [
+              0.0,
+              0.2731901135729319,
+              0.9451379217376377,
+              0.3627378271989443
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              521,
+              955,
+              699
+            ],
+            "box_normalised": [
+              0.0,
+              0.32315548521802157,
+              0.952196939107583,
+              0.43960990003450257
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              8,
+              622,
+              412,
+              699
+            ],
+            "box_normalised": [
+              0.006452543523605793,
+              0.38923964959620805,
+              0.4103014059500529,
+              0.43956626735701065
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              15,
+              643,
+              972,
+              776
+            ],
+            "box_normalised": [
+              0.013621196923720614,
+              0.39930986241199434,
+              0.9698329629852932,
+              0.48765125631166856
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              376,
+              724,
+              990,
+              827
+            ],
+            "box_normalised": [
+              0.3745923582026968,
+              0.4498347612427614,
+              0.9882405158052255,
+              0.5175561180375183
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              3,
+              774,
+              962,
+              894
+            ],
+            "box_normalised": [
+              0.002786499392300384,
+              0.4812362857097382,
+              0.960880978911607,
+              0.561463897153889
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              1,
+              860,
+              688,
+              973
+            ],
+            "box_normalised": [
+              0.001539551494827148,
+              0.536478658278534,
+              0.6881263176189808,
+              0.6108479252745554
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              942,
+              723,
+              1048
+            ],
+            "box_normalised": [
+              0.001255733119380531,
+              0.5875358138715459,
+              0.7237083111016395,
+              0.657726594502875
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              6,
+              1026,
+              664,
+              1152
+            ],
+            "box_normalised": [
+              0.007975094916035659,
+              0.6403556058289174,
+              0.6657340658232411,
+              0.7226913949939271
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              8,
+              1125,
+              667,
+              1227
+            ],
+            "box_normalised": [
+              0.010833229507320451,
+              0.7022118875644536,
+              0.6693811475912755,
+              0.7695537019681872
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              11,
+              1200,
+              809,
+              1324
+            ],
+            "box_normalised": [
+              0.014480311275354943,
+              0.7483106226826058,
+              0.8119371026995137,
+              0.8301600312998931
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              14,
+              1275,
+              802,
+              1403
+            ],
+            "box_normalised": [
+              0.018127393043389433,
+              0.7952220164190443,
+              0.8056393610257835,
+              0.8795167889971272
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              4,
+              1358,
+              838,
+              1468
+            ],
+            "box_normalised": [
+              0.008870589865468598,
+              0.8468986941292848,
+              0.8421322293268858,
+              0.920194782968474
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              10,
+              1453,
+              870,
+              1548
+            ],
+            "box_normalised": [
+              0.015685751952026032,
+              0.9060969026012525,
+              0.8747638704226177,
+              0.9701601546135636
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              6,
+              1532,
+              659,
+              1600
+            ],
+            "box_normalised": [
+              0.012381908251541857,
+              0.9566208344213939,
+              0.6646459204020343,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": true,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -1.3478437662124634,
+            "90": -0.9972661733627319,
+            "180": -1.4943575859069824,
+            "270": -1.2326661348342896
+          },
+          "axis_strengths": [
+            1.3825778196005942,
+            0.738628044922945
+          ],
+          "margin": 0.14651381969451904,
+          "axis_margin": 0.4657602382654139
+        },
+        "deskew_angle": -0.5,
+        "columns": [
+          [
+            0,
+            1002
+          ]
+        ],
+        "source_size": [
+          1510,
+          2412
+        ],
+        "processing_size": [
+          1002,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1444-02.jpg",
+      "page": "1",
+      "group": "pantry_extras_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1444-02.json",
+      "rotated": "false",
+      "ground_truth_sha256": "025d402483036f3135a29b83d1978ae0cfd32a0b446b7504eb17b54cdbdb0cdf",
+      "metrics": {
+        "reference_items": 25,
+        "predicted_items": 15,
+        "segmentation_matches": 5,
+        "segmentation_recall": 0.2,
+        "segmentation_precision": 0.3333333333333333,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 25,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              9,
+              9,
+              492,
+              135
+            ],
+            "box_normalised": [
+              0.0,
+              0.007586182469081702,
+              0.4292223612801965,
+              0.10150807563299419
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              4,
+              94,
+              1068,
+              256
+            ],
+            "box_normalised": [
+              0.0,
+              0.042429689891874796,
+              0.9735894918863514,
+              0.177194329957788
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              191,
+              1068,
+              369
+            ],
+            "box_normalised": [
+              0.0,
+              0.10297705092116609,
+              0.9789424902278014,
+              0.24785536690911292
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              321,
+              1022,
+              469
+            ],
+            "box_normalised": [
+              0.0,
+              0.1855775457195867,
+              0.9406636546259274,
+              0.3102753267331245
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              437,
+              1018,
+              562
+            ],
+            "box_normalised": [
+              0.0,
+              0.258111181465632,
+              0.9413286976955881,
+              0.36832588936945543
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              530,
+              996,
+              675
+            ],
+            "box_normalised": [
+              0.0,
+              0.31685739702801763,
+              0.9261088253834313,
+              0.43886044397058854
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              643,
+              1053,
+              781
+            ],
+            "box_normalised": [
+              0.0,
+              0.38558957813891787,
+              0.9844326596602386,
+              0.5050256013840408
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              749,
+              1012,
+              873
+            ],
+            "box_normalised": [
+              0.0,
+              0.453051179641836,
+              0.9504505031457312,
+              0.5624519644221315
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              841,
+              1029,
+              975
+            ],
+            "box_normalised": [
+              0.0025825597441852446,
+              0.5099399926916116,
+              0.9711796313853903,
+              0.6261203234426235
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              5,
+              943,
+              1033,
+              1048
+            ],
+            "box_normalised": [
+              0.012090122172786074,
+              0.5734818693619117,
+              0.9783782849943199,
+              0.6715287911764122
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              12,
+              1063,
+              466,
+              1158
+            ],
+            "box_normalised": [
+              0.024320635571189537,
+              0.6663146942904109,
+              0.45337018376305116,
+              0.7399694028699894
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              3,
+              1175,
+              433,
+              1268
+            ],
+            "box_normalised": [
+              0.02121008788760734,
+              0.7372685286823862,
+              0.42772176112387544,
+              0.8089159439643338
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              1250,
+              611,
+              1342
+            ],
+            "box_normalised": [
+              0.02195757144022995,
+              0.7784550339668606,
+              0.5976804906598884,
+              0.8552015759967462
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              1356,
+              435,
+              1461
+            ],
+            "box_normalised": [
+              0.026978968114510483,
+              0.8501854147887513,
+              0.4387347537729148,
+              0.9294813281873201
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              17,
+              1454,
+              485,
+              1550
+            ],
+            "box_normalised": [
+              0.04751860968721559,
+              0.9097759460388855,
+              0.48970735632538365,
+              0.9844975424423752
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.7511005997657776,
+            "90": -1.1073541641235352,
+            "180": -1.1548043489456177,
+            "270": -1.2215056419372559
+          },
+          "axis_strengths": [
+            1.6665874189435883,
+            0.9147448573545964
+          ],
+          "margin": 0.4037037491798401,
+          "axis_margin": 0.45112698742533874
+        },
+        "deskew_angle": -2.9,
+        "columns": [
+          [
+            0,
+            1068
+          ]
+        ],
+        "source_size": [
+          1311,
+          1964
+        ],
+        "processing_size": [
+          1068,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1502.jpg",
+      "page": "1",
+      "group": "rice_vegetables",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1502.json",
+      "rotated": "false",
+      "ground_truth_sha256": "fedbdf6f09f1753576e71f55ef3a6745d469f13612e4efbde9ae60835be1ba0e",
+      "metrics": {
+        "reference_items": 11,
+        "predicted_items": 7,
+        "segmentation_matches": 4,
+        "segmentation_recall": 0.36363636363636365,
+        "segmentation_precision": 0.5714285714285714,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 11,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              150,
+              42,
+              1600,
+              227
+            ],
+            "box_normalised": [
+              0.09375,
+              0.04011461318051576,
+              1.0,
+              0.21680993314231137
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              903,
+              188,
+              1437,
+              281
+            ],
+            "box_normalised": [
+              0.564375,
+              0.17956064947468958,
+              0.898125,
+              0.26838586437440304
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              148,
+              236,
+              1343,
+              399
+            ],
+            "box_normalised": [
+              0.0925,
+              0.22540592168099333,
+              0.839375,
+              0.38108882521489973
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              167,
+              360,
+              1193,
+              493
+            ],
+            "box_normalised": [
+              0.104375,
+              0.3438395415472779,
+              0.745625,
+              0.4708691499522445
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              152,
+              471,
+              1288,
+              592
+            ],
+            "box_normalised": [
+              0.095,
+              0.4498567335243553,
+              0.805,
+              0.565425023877746
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              168,
+              569,
+              787,
+              722
+            ],
+            "box_normalised": [
+              0.105,
+              0.5434574976122254,
+              0.491875,
+              0.6895893027698186
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              161,
+              723,
+              774,
+              845
+            ],
+            "box_normalised": [
+              0.100625,
+              0.6905444126074498,
+              0.48375,
+              0.8070678127984718
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.3003745973110199,
+            "90": -1.5678566694259644,
+            "180": -0.9740499258041382,
+            "270": -1.5174709558486938
+          },
+          "axis_strengths": [
+            1.7362222329547776,
+            0.9080127503683836
+          ],
+          "margin": 0.6736753284931183,
+          "axis_margin": 0.47701812986054876
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            1600
+          ]
+        ],
+        "source_size": [
+          4016,
+          2627
+        ],
+        "processing_size": [
+          1600,
+          1047
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1504.jpg",
+      "page": "1",
+      "group": "produce_names",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1504.json",
+      "rotated": "false",
+      "ground_truth_sha256": "d5ca2cfbd327e07a796ad618fc906ce8a2638bab086897abf4c7c27b5e0c6a91",
+      "metrics": {
+        "reference_items": 14,
+        "predicted_items": 34,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 14,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              60,
+              0,
+              1551,
+              34
+            ],
+            "box_normalised": [
+              0.0375,
+              0.0,
+              0.969375,
+              0.028333333333333332
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              54,
+              15,
+              1562,
+              82
+            ],
+            "box_normalised": [
+              0.03375,
+              0.0125,
+              0.97625,
+              0.06833333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              32,
+              63,
+              1558,
+              123
+            ],
+            "box_normalised": [
+              0.02,
+              0.0525,
+              0.97375,
+              0.1025
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              38,
+              102,
+              1587,
+              149
+            ],
+            "box_normalised": [
+              0.02375,
+              0.085,
+              0.991875,
+              0.12416666666666666
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              35,
+              133,
+              1567,
+              200
+            ],
+            "box_normalised": [
+              0.021875,
+              0.11083333333333334,
+              0.979375,
+              0.16666666666666666
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              40,
+              178,
+              1562,
+              261
+            ],
+            "box_normalised": [
+              0.025,
+              0.14833333333333334,
+              0.97625,
+              0.2175
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              37,
+              241,
+              1557,
+              279
+            ],
+            "box_normalised": [
+              0.023125,
+              0.20083333333333334,
+              0.973125,
+              0.2325
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              33,
+              248,
+              1566,
+              334
+            ],
+            "box_normalised": [
+              0.020625,
+              0.20666666666666667,
+              0.97875,
+              0.2783333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              35,
+              301,
+              1557,
+              385
+            ],
+            "box_normalised": [
+              0.021875,
+              0.25083333333333335,
+              0.973125,
+              0.32083333333333336
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              230,
+              359,
+              1485,
+              398
+            ],
+            "box_normalised": [
+              0.14375,
+              0.2991666666666667,
+              0.928125,
+              0.33166666666666667
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              47,
+              370,
+              1565,
+              436
+            ],
+            "box_normalised": [
+              0.029375,
+              0.30833333333333335,
+              0.978125,
+              0.36333333333333334
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              52,
+              413,
+              1580,
+              481
+            ],
+            "box_normalised": [
+              0.0325,
+              0.3441666666666667,
+              0.9875,
+              0.4008333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              104,
+              448,
+              1536,
+              489
+            ],
+            "box_normalised": [
+              0.065,
+              0.37333333333333335,
+              0.96,
+              0.4075
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              464,
+              1562,
+              537
+            ],
+            "box_normalised": [
+              0.0,
+              0.38666666666666666,
+              0.97625,
+              0.4475
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              125,
+              506,
+              1469,
+              546
+            ],
+            "box_normalised": [
+              0.078125,
+              0.4216666666666667,
+              0.918125,
+              0.455
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              53,
+              519,
+              1587,
+              600
+            ],
+            "box_normalised": [
+              0.033125,
+              0.4325,
+              0.991875,
+              0.5
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              37,
+              558,
+              1476,
+              625
+            ],
+            "box_normalised": [
+              0.023125,
+              0.465,
+              0.9225,
+              0.5208333333333334
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              12,
+              592,
+              1390,
+              648
+            ],
+            "box_normalised": [
+              0.0075,
+              0.49333333333333335,
+              0.86875,
+              0.54
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              629,
+              1600,
+              721
+            ],
+            "box_normalised": [
+              0.0,
+              0.5241666666666667,
+              1.0,
+              0.6008333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              49,
+              688,
+              1561,
+              733
+            ],
+            "box_normalised": [
+              0.030625,
+              0.5733333333333334,
+              0.975625,
+              0.6108333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              35,
+              704,
+              1600,
+              773
+            ],
+            "box_normalised": [
+              0.021875,
+              0.5866666666666667,
+              1.0,
+              0.6441666666666667
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              115,
+              754,
+              1594,
+              823
+            ],
+            "box_normalised": [
+              0.071875,
+              0.6283333333333333,
+              0.99625,
+              0.6858333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              781,
+              1594,
+              848
+            ],
+            "box_normalised": [
+              0.0,
+              0.6508333333333334,
+              0.99625,
+              0.7066666666666667
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              48,
+              800,
+              1593,
+              893
+            ],
+            "box_normalised": [
+              0.03,
+              0.6666666666666666,
+              0.995625,
+              0.7441666666666666
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              835,
+              1561,
+              924
+            ],
+            "box_normalised": [
+              0.0,
+              0.6958333333333333,
+              0.975625,
+              0.77
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              904,
+              1583,
+              975
+            ],
+            "box_normalised": [
+              0.0,
+              0.7533333333333333,
+              0.989375,
+              0.8125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              86,
+              941,
+              1561,
+              991
+            ],
+            "box_normalised": [
+              0.05375,
+              0.7841666666666667,
+              0.975625,
+              0.8258333333333333
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              958,
+              1600,
+              1031
+            ],
+            "box_normalised": [
+              0.0,
+              0.7983333333333333,
+              1.0,
+              0.8591666666666666
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              61,
+              1009,
+              1555,
+              1043
+            ],
+            "box_normalised": [
+              0.038125,
+              0.8408333333333333,
+              0.971875,
+              0.8691666666666666
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              2,
+              1011,
+              1595,
+              1089
+            ],
+            "box_normalised": [
+              0.00125,
+              0.8425,
+              0.996875,
+              0.9075
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              33,
+              1064,
+              1549,
+              1119
+            ],
+            "box_normalised": [
+              0.020625,
+              0.8866666666666667,
+              0.968125,
+              0.9325
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              2,
+              1094,
+              1594,
+              1137
+            ],
+            "box_normalised": [
+              0.00125,
+              0.9116666666666666,
+              0.99625,
+              0.9475
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              1113,
+              1600,
+              1175
+            ],
+            "box_normalised": [
+              0.0,
+              0.9275,
+              1.0,
+              0.9791666666666666
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              0,
+              1148,
+              1568,
+              1200
+            ],
+            "box_normalised": [
+              0.0,
+              0.9566666666666667,
+              0.98,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.8919103741645813,
+            "90": -1.187862068414688,
+            "180": -1.5042644739151,
+            "270": -1.0960007011890411
+          },
+          "axis_strengths": [
+            1.3725301441908127,
+            0.9388840692630761
+          ],
+          "margin": 0.6123540997505188,
+          "axis_margin": 0.3159464852288519
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            1600
+          ]
+        ],
+        "source_size": [
+          4080,
+          3060
+        ],
+        "processing_size": [
+          1600,
+          1200
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1516.jpg",
+      "page": "1",
+      "group": "milk_names_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1516.json",
+      "rotated": "false",
+      "ground_truth_sha256": "709e57d6dd49cf3f1d18b3f680329e4356ce139b7fd6b9d161f413bb26b4b82b",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 10,
+        "segmentation_matches": 5,
+        "segmentation_recall": 0.5,
+        "segmentation_precision": 0.5,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              216,
+              88,
+              459,
+              171
+            ],
+            "box_normalised": [
+              0.2559241706161137,
+              0.088,
+              0.5438388625592417,
+              0.171
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              286,
+              176,
+              538,
+              238
+            ],
+            "box_normalised": [
+              0.33886255924170616,
+              0.176,
+              0.6374407582938388,
+              0.238
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              289,
+              238,
+              509,
+              314
+            ],
+            "box_normalised": [
+              0.3424170616113744,
+              0.238,
+              0.6030805687203792,
+              0.314
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              329,
+              299,
+              521,
+              374
+            ],
+            "box_normalised": [
+              0.38981042654028436,
+              0.299,
+              0.6172985781990521,
+              0.374
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              297,
+              381,
+              541,
+              446
+            ],
+            "box_normalised": [
+              0.3518957345971564,
+              0.381,
+              0.6409952606635071,
+              0.446
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              277,
+              425,
+              672,
+              526
+            ],
+            "box_normalised": [
+              0.3281990521327014,
+              0.425,
+              0.7962085308056872,
+              0.526
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              274,
+              502,
+              677,
+              623
+            ],
+            "box_normalised": [
+              0.3246445497630332,
+              0.502,
+              0.8021327014218009,
+              0.623
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              294,
+              609,
+              520,
+              675
+            ],
+            "box_normalised": [
+              0.34834123222748814,
+              0.609,
+              0.6161137440758294,
+              0.675
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              258,
+              660,
+              683,
+              775
+            ],
+            "box_normalised": [
+              0.3056872037914692,
+              0.66,
+              0.8092417061611374,
+              0.775
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              643,
+              751,
+              693,
+              1000
+            ],
+            "box_normalised": [
+              0.7618483412322274,
+              0.751,
+              0.8210900473933649,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.5702447891235352,
+            "90": -1.0134494304656982,
+            "180": -0.9585978984832764,
+            "270": -1.6689502000808716
+          },
+          "axis_strengths": [
+            1.5880360492075143,
+            0.7989178876953491
+          ],
+          "margin": 0.3883531093597412,
+          "axis_margin": 0.49691451394063935
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            844
+          ]
+        ],
+        "source_size": [
+          844,
+          1000
+        ],
+        "processing_size": [
+          844,
+          1000
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "Scanned_20261212-1517.jpg",
+      "page": "1",
+      "group": "milk_names_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "scan",
+      "split": "dev",
+      "ground_truth": "ground_truth/Scanned_20261212-1517.json",
+      "rotated": "false",
+      "ground_truth_sha256": "1cd9c1eb2667ba5630490d18925c287bed459966701d40588ddf5da19d9ed5cd",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 10,
+        "segmentation_matches": 10,
+        "segmentation_recall": 1.0,
+        "segmentation_precision": 1.0,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              129,
+              114,
+              239,
+              184
+            ],
+            "box_normalised": [
+              0.22203098106712565,
+              0.11887382690302398,
+              0.4113597246127367,
+              0.19186652763295098
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              127,
+              170,
+              312,
+              246
+            ],
+            "box_normalised": [
+              0.21858864027538727,
+              0.1772679874869656,
+              0.5370051635111877,
+              0.25651720542231493
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              114,
+              239,
+              290,
+              309
+            ],
+            "box_normalised": [
+              0.1962134251290878,
+              0.2492179353493222,
+              0.4991394148020654,
+              0.3222106360792492
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              134,
+              304,
+              296,
+              369
+            ],
+            "box_normalised": [
+              0.2306368330464716,
+              0.3169968717413973,
+              0.5094664371772806,
+              0.38477580813347234
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              128,
+              363,
+              291,
+              451
+            ],
+            "box_normalised": [
+              0.22030981067125646,
+              0.37851929092805003,
+              0.5008605851979346,
+              0.470281543274244
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              127,
+              446,
+              297,
+              514
+            ],
+            "box_normalised": [
+              0.21858864027538727,
+              0.46506777893639206,
+              0.5111876075731497,
+              0.5359749739311783
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              117,
+              483,
+              416,
+              609
+            ],
+            "box_normalised": [
+              0.20137693631669534,
+              0.5036496350364964,
+              0.7160068846815835,
+              0.635036496350365
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              134,
+              567,
+              436,
+              664
+            ],
+            "box_normalised": [
+              0.2306368330464716,
+              0.5912408759124088,
+              0.7504302925989673,
+              0.6923879040667362
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              131,
+              665,
+              319,
+              743
+            ],
+            "box_normalised": [
+              0.22547332185886404,
+              0.6934306569343066,
+              0.5490533562822719,
+              0.7747653806047967
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              145,
+              752,
+              409,
+              828
+            ],
+            "box_normalised": [
+              0.2495697074010327,
+              0.7841501564129302,
+              0.7039586919104991,
+              0.8633993743482794
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.21197979152202606,
+            "90": -1.8991364240646362,
+            "180": -0.7275567650794983,
+            "270": -1.1027979850769043
+          },
+          "axis_strengths": [
+            1.3756494095915495,
+            0.9714611001046559
+          ],
+          "margin": 0.5155769735574722,
+          "axis_margin": 0.29381636532443467
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            581
+          ]
+        ],
+        "source_size": [
+          581,
+          959
+        ],
+        "processing_size": [
+          581,
+          959
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg",
+      "page": "1",
+      "group": "bulk_staples_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "photo",
+      "split": "dev",
+      "ground_truth": "ground_truth/WhatsApp Image 2026-12-12 at 3.19.03 PM.json",
+      "rotated": "false",
+      "ground_truth_sha256": "e4bcb58fd16649370893a4ba8a21498ea1ee0d612056146167b1356dd422e067",
+      "metrics": {
+        "reference_items": 15,
+        "predicted_items": 15,
+        "segmentation_matches": 8,
+        "segmentation_recall": 0.5333333333333333,
+        "segmentation_precision": 0.5333333333333333,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 15,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              906,
+              0,
+              1104,
+              31
+            ],
+            "box_normalised": [
+              0.8206521739130435,
+              0.0,
+              1.0,
+              0.019375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              70,
+              121,
+              1099,
+              246
+            ],
+            "box_normalised": [
+              0.06340579710144928,
+              0.075625,
+              0.9954710144927537,
+              0.15375
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              61,
+              223,
+              1104,
+              344
+            ],
+            "box_normalised": [
+              0.0552536231884058,
+              0.139375,
+              1.0,
+              0.215
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              71,
+              328,
+              533,
+              453
+            ],
+            "box_normalised": [
+              0.06431159420289854,
+              0.205,
+              0.48278985507246375,
+              0.283125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              69,
+              414,
+              643,
+              548
+            ],
+            "box_normalised": [
+              0.0625,
+              0.25875,
+              0.582427536231884,
+              0.3425
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              84,
+              532,
+              559,
+              660
+            ],
+            "box_normalised": [
+              0.07608695652173914,
+              0.3325,
+              0.5063405797101449,
+              0.4125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              59,
+              640,
+              605,
+              760
+            ],
+            "box_normalised": [
+              0.05344202898550725,
+              0.4,
+              0.5480072463768116,
+              0.475
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              105,
+              741,
+              643,
+              874
+            ],
+            "box_normalised": [
+              0.09510869565217392,
+              0.463125,
+              0.582427536231884,
+              0.54625
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              110,
+              849,
+              754,
+              1029
+            ],
+            "box_normalised": [
+              0.09963768115942029,
+              0.530625,
+              0.6829710144927537,
+              0.643125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              116,
+              997,
+              729,
+              1144
+            ],
+            "box_normalised": [
+              0.10507246376811594,
+              0.623125,
+              0.6603260869565217,
+              0.715
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              123,
+              1090,
+              456,
+              1213
+            ],
+            "box_normalised": [
+              0.11141304347826086,
+              0.68125,
+              0.41304347826086957,
+              0.758125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              452,
+              1177,
+              619,
+              1273
+            ],
+            "box_normalised": [
+              0.40942028985507245,
+              0.735625,
+              0.5606884057971014,
+              0.795625
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              146,
+              1234,
+              642,
+              1389
+            ],
+            "box_normalised": [
+              0.1322463768115942,
+              0.77125,
+              0.5815217391304348,
+              0.868125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              159,
+              1348,
+              713,
+              1477
+            ],
+            "box_normalised": [
+              0.14402173913043478,
+              0.8425,
+              0.6458333333333334,
+              0.923125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              158,
+              1462,
+              455,
+              1554
+            ],
+            "box_normalised": [
+              0.1431159420289855,
+              0.91375,
+              0.4121376811594203,
+              0.97125
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.7361664772033691,
+            "90": -1.3061470687389374,
+            "180": -1.8754092454910278,
+            "270": -1.7938659191131592
+          },
+          "axis_strengths": [
+            1.1034999190494332,
+            0.7509308571955268
+          ],
+          "margin": 1.1392427682876587,
+          "axis_margin": 0.3195007591460571
+        },
+        "deskew_angle": 0.0,
+        "columns": [
+          [
+            0,
+            1104
+          ]
+        ],
+        "source_size": [
+          1104,
+          1600
+        ],
+        "processing_size": [
+          1104,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg",
+      "page": "1",
+      "group": "pantry_extras_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "photo",
+      "split": "dev",
+      "ground_truth": "ground_truth/WhatsApp Image 2026-12-12 at 3.19.41 PM.json",
+      "rotated": "false",
+      "ground_truth_sha256": "d718b6cd701717c939729f168477cb7d14fb81867ca31062127429e9d82b3dab",
+      "metrics": {
+        "reference_items": 20,
+        "predicted_items": 16,
+        "segmentation_matches": 4,
+        "segmentation_recall": 0.2,
+        "segmentation_precision": 0.25,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 19,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 1,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              163,
+              136,
+              1200,
+              227
+            ],
+            "box_normalised": [
+              0.100481250725292,
+              0.06258641547642134,
+              0.9562934667263489,
+              0.1600452911257155
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              137,
+              233,
+              1216,
+              323
+            ],
+            "box_normalised": [
+              0.08415064665885148,
+              0.12246388069209216,
+              0.9743825436421929,
+              0.22094724077376313
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              156,
+              329,
+              1215,
+              418
+            ],
+            "box_normalised": [
+              0.10470196056917323,
+              0.18238472847249426,
+              0.9784673073155947,
+              0.27945944035478115
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              180,
+              423,
+              1216,
+              508
+            ],
+            "box_normalised": [
+              0.1292537289228196,
+              0.2409795546929494,
+              0.9839353776166363,
+              0.3346565860359317
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              193,
+              499,
+              1216,
+              612
+            ],
+            "box_normalised": [
+              0.14384783003613816,
+              0.2883858242932923,
+              0.9893056194184853,
+              0.3990181504125937
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              150,
+              592,
+              696,
+              662
+            ],
+            "box_normalised": [
+              0.11335800190604806,
+              0.3668030467302124,
+              0.5650997207291469,
+              0.4318939808883275
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              8,
+              743,
+              1215,
+              794
+            ],
+            "box_normalised": [
+              0.004609295501534701,
+              0.44062414445330944,
+              0.9978827969068957,
+              0.5198038445918864
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              145,
+              801,
+              691,
+              905
+            ],
+            "box_normalised": [
+              0.12004639412601939,
+              0.49736650850468445,
+              0.5735437689227997,
+              0.5836655106419003
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              167,
+              886,
+              615,
+              981
+            ],
+            "box_normalised": [
+              0.14249193868639243,
+              0.5533692281300787,
+              0.5150915058666148,
+              0.6302084105987151
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              132,
+              972,
+              681,
+              1071
+            ],
+            "box_normalised": [
+              0.11820661729209263,
+              0.6044230558525142,
+              0.5739080443813386,
+              0.6877209566875092
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              136,
+              1041,
+              910,
+              1159
+            ],
+            "box_normalised": [
+              0.12505254883916148,
+              0.6384760654083503,
+              0.7664028523818762,
+              0.7424554504522408
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              132,
+              1136,
+              780,
+              1233
+            ],
+            "box_normalised": [
+              0.12667507551808554,
+              0.7028356321205358,
+              0.663527049544289,
+              0.7887711629408717
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              135,
+              1219,
+              1078,
+              1331
+            ],
+            "box_normalised": [
+              0.13342317856596203,
+              0.7429135343954179,
+              0.9131696778218363,
+              0.8497825678329858
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              146,
+              1301,
+              1017,
+              1397
+            ],
+            "box_normalised": [
+              0.1466856099920432,
+              0.7964562927844218,
+              0.8665122303340158,
+              0.890519485558888
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              131,
+              1371,
+              940,
+              1466
+            ],
+            "box_normalised": [
+              0.1379890108478227,
+              0.8431417559055068,
+              0.8068777630301883,
+              0.9341480493429445
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              109,
+              1452,
+              919,
+              1552
+            ],
+            "box_normalised": [
+              0.12411519839424738,
+              0.8944909846010103,
+              0.7940828809434507,
+              0.9886553556394923
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": true,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -1.0624531507492065,
+            "90": -1.1074761152267456,
+            "180": -1.098434329032898,
+            "270": -1.4833005666732788
+          },
+          "axis_strengths": [
+            1.5250140365468083,
+            0.5265943205164737
+          ],
+          "margin": 0.035981178283691406,
+          "axis_margin": 0.6546954271261158
+        },
+        "deskew_angle": -3.6,
+        "columns": [
+          [
+            0,
+            1216
+          ]
+        ],
+        "source_size": [
+          1216,
+          1600
+        ],
+        "processing_size": [
+          1216,
+          1600
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file": "list.png",
+      "page": "1",
+      "group": "bulk_staples_variants",
+      "writer": "unknown",
+      "layout": "two-col",
+      "capture": "photo",
+      "split": "dev",
+      "ground_truth": "ground_truth/list.json",
+      "rotated": "false",
+      "ground_truth_sha256": "2d1013da316591d4326d7b23fbb4d2caa350a36b88db0527ffe6dff1bcf1e310",
+      "metrics": {
+        "reference_items": 38,
+        "predicted_items": 20,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": null,
+        "wer": null,
+        "character_errors": null,
+        "word_errors": null,
+        "item_accuracy": null,
+        "item_accuracy_denominator": 38,
+        "correct_structured_items": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": false
+      },
+      "prediction": {
+        "items": [
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              539,
+              0,
+              1045,
+              33
+            ],
+            "box_normalised": [
+              0.4820489960009031,
+              0.0,
+              0.9494091826477548,
+              0.02291268438645747
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              41,
+              8,
+              920,
+              110
+            ],
+            "box_normalised": [
+              0.022925083847654563,
+              0.0,
+              0.8357367643080563,
+              0.08375243148300668
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              43,
+              82,
+              939,
+              184
+            ],
+            "box_normalised": [
+              0.026318393721299595,
+              0.05041954477770466,
+              0.8548086944386072,
+              0.13470734424850228
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              60,
+              159,
+              984,
+              263
+            ],
+            "box_normalised": [
+              0.04360856811575535,
+              0.10276913189491528,
+              0.8979643372169938,
+              0.18887273464530163
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              31,
+              234,
+              1004,
+              327
+            ],
+            "box_normalised": [
+              0.018432382089556408,
+              0.15413160538061257,
+              0.9177492463822262,
+              0.23342232780192695
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              49,
+              305,
+              931,
+              408
+            ],
+            "box_normalised": [
+              0.036519252616748335,
+              0.20419218471398584,
+              0.8521186776911176,
+              0.28895008751993423
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              30,
+              369,
+              918,
+              482
+            ],
+            "box_normalised": [
+              0.020335562369079272,
+              0.2484916074108148,
+              0.8416779108674929,
+              0.3402333490139125
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              32,
+              444,
+              940,
+              552
+            ],
+            "box_normalised": [
+              0.023749801517237944,
+              0.29982280958903756,
+              0.8634329392394431,
+              0.3884322518295178
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              32,
+              523,
+              927,
+              620
+            ],
+            "box_normalised": [
+              0.025403214203815184,
+              0.35445726959795504,
+              0.8528665967687366,
+              0.4352844209776525
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              38,
+              586,
+              1007,
+              675
+            ],
+            "box_normalised": [
+              0.03225538917708217,
+              0.3966135740097452,
+              0.9277994492524255,
+              0.4730857438662202
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              32,
+              653,
+              987,
+              743
+            ],
+            "box_normalised": [
+              0.028124019890587857,
+              0.44308945374515274,
+              0.910777204322993,
+              0.5200317269367786
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              26,
+              720,
+              894,
+              850
+            ],
+            "box_normalised": [
+              0.023992650604093536,
+              0.4907067362033812,
+              0.8272453611728792,
+              0.5938488070187671
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              31,
+              799,
+              937,
+              879
+            ],
+            "box_normalised": [
+              0.030257422189760717,
+              0.5444655996030114,
+              0.8675099966659482,
+              0.6137517008867853
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              38,
+              851,
+              847,
+              945
+            ],
+            "box_normalised": [
+              0.037801646923195695,
+              0.5817009377879396,
+              0.7858868686002293,
+              0.6591164154838139
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              30,
+              923,
+              871,
+              1008
+            ],
+            "box_normalised": [
+              0.03193038044963358,
+              0.63093386119627,
+              0.80933993561022,
+              0.702648657424484
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              31,
+              986,
+              923,
+              1078
+            ],
+            "box_normalised": [
+              0.03417119652381064,
+              0.6735279639127038,
+              0.8587631173767099,
+              0.7508631958938268
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              21,
+              1056,
+              952,
+              1146
+            ],
+            "box_normalised": [
+              0.026413527941585278,
+              0.7213047040774028,
+              0.8869321896583587,
+              0.7978717215793342
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              24,
+              1122,
+              1000,
+              1230
+            ],
+            "box_normalised": [
+              0.030561675398939208,
+              0.7660283568712034,
+              0.9329592941487675,
+              0.8557010235658182
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              25,
+              1208,
+              1006,
+              1314
+            ],
+            "box_normalised": [
+              0.03328386478692989,
+              0.8251887568714208,
+              0.9402509838868209,
+              0.9135615968597768
+            ]
+          },
+          {
+            "raw": "",
+            "confidence": null,
+            "box_processed_xyxy": [
+              27,
+              1292,
+              953,
+              1451
+            ],
+            "box_normalised": [
+              0.03688646740571128,
+              0.8838936554671919,
+              0.8942378901648357,
+              1.0
+            ]
+          }
+        ],
+        "error": null,
+        "device": "cpu",
+        "rotation_ccw": 0,
+        "orientation": {
+          "needs_review": false,
+          "method": "word_shape_and_trocr",
+          "scores": {
+            "0": -0.18786795437335968,
+            "90": -1.0406649112701416,
+            "180": -1.2311888933181763,
+            "270": -0.6456692218780518
+          },
+          "axis_strengths": [
+            1.3388926231081957,
+            0.9494202474527069
+          ],
+          "margin": 1.0433209389448166,
+          "axis_margin": 0.2908914194712204
+        },
+        "deskew_angle": -1.3,
+        "columns": [
+          [
+            0,
+            1084
+          ]
+        ],
+        "source_size": [
+          1084,
+          1451
+        ],
+        "processing_size": [
+          1084,
+          1451
+        ],
+        "capabilities": {
+          "structured_items": false,
+          "needs_review": false
+        }
+      }
+    }
+  ],
+  "overall": {
+    "groups": 8,
+    "pages": 15,
+    "reference_items": 247,
+    "predicted_items": 216,
+    "load_failures": 0,
+    "metrics": {
+      "cer": null,
+      "wer": null,
+      "segmentation_recall": 0.3769907863464365,
+      "segmentation_precision": 0.41807147101264747,
+      "item_accuracy": null,
+      "needs_review_rate": null,
+      "unflagged_item_accuracy": null
+    },
+    "by_group": {
+      "fruit_variants": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.7666666666666666,
+        "segmentation_precision": 0.7575757575757575,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "rice_pantry": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.35294117647058826,
+        "segmentation_precision": 0.35294117647058826,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "soy_milk_variants": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.3522727272727273,
+        "segmentation_precision": 0.3522727272727273,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "bulk_staples_variants": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.23040935672514617,
+        "segmentation_precision": 0.2686868686868687,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "pantry_extras_variants": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.2,
+        "segmentation_precision": 0.29166666666666663,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "rice_vegetables": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.36363636363636365,
+        "segmentation_precision": 0.5714285714285714,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "produce_names": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "milk_names_variants": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.75,
+        "segmentation_precision": 0.75,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      }
+    }
+  },
+  "by_capture": {
+    "heic": {
+      "groups": 1,
+      "pages": 2,
+      "reference_items": 19,
+      "predicted_items": 19,
+      "load_failures": 0,
+      "metrics": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.3522727272727273,
+        "segmentation_precision": 0.3522727272727273,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "soy_milk_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.3522727272727273,
+          "segmentation_precision": 0.3522727272727273,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "pdf": {
+      "groups": 2,
+      "pages": 4,
+      "reference_items": 47,
+      "predicted_items": 48,
+      "load_failures": 0,
+      "metrics": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.5598039215686275,
+        "segmentation_precision": 0.5552584670231728,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "fruit_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.7666666666666666,
+          "segmentation_precision": 0.7575757575757575,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "rice_pantry": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.35294117647058826,
+          "segmentation_precision": 0.35294117647058826,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "photo": {
+      "groups": 2,
+      "pages": 3,
+      "reference_items": 73,
+      "predicted_items": 51,
+      "load_failures": 0,
+      "metrics": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.23333333333333334,
+        "segmentation_precision": 0.2583333333333333,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "bulk_staples_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.26666666666666666,
+          "segmentation_precision": 0.26666666666666666,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "pantry_extras_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.2,
+          "segmentation_precision": 0.25,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "scan": {
+      "groups": 5,
+      "pages": 6,
+      "reference_items": 108,
+      "predicted_items": 98,
+      "load_failures": 0,
+      "metrics": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.29430622009569374,
+        "segmentation_precision": 0.38549783549783545,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "bulk_staples_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.15789473684210525,
+          "segmentation_precision": 0.2727272727272727,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "pantry_extras_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.2,
+          "segmentation_precision": 0.3333333333333333,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "rice_vegetables": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.36363636363636365,
+          "segmentation_precision": 0.5714285714285714,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "produce_names": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.0,
+          "segmentation_precision": 0.0,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        },
+        "milk_names_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.75,
+          "segmentation_precision": 0.75,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    },
+    "rotated": {
+      "groups": 1,
+      "pages": 1,
+      "reference_items": 8,
+      "predicted_items": 8,
+      "load_failures": 0,
+      "metrics": {
+        "cer": null,
+        "wer": null,
+        "segmentation_recall": 0.25,
+        "segmentation_precision": 0.25,
+        "item_accuracy": null,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null
+      },
+      "by_group": {
+        "soy_milk_variants": {
+          "cer": null,
+          "wer": null,
+          "segmentation_recall": 0.25,
+          "segmentation_precision": 0.25,
+          "item_accuracy": null,
+          "needs_review_rate": null,
+          "unflagged_item_accuracy": null
+        }
+      }
+    }
+  },
+  "completed_at": "2026-12-13T06:19:49.158835+00:00"
+}

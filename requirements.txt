@@ -1,0 +1,28 @@
+# =============================================================================
+# FILE: requirements.txt
+# PURPOSE: The Python packages the shopping-list pipeline needs. Works on
+#          macOS, Windows and Linux.
+# INSTALL: macOS/Linux:  .venv/bin/python -m pip install -r requirements.txt
+#          Windows:      .venv\Scripts\python.exe -m pip install -r requirements.txt
+# =============================================================================
+# Core shopping-list OCR pipeline (inference only).
+#
+# Default `pip install -r requirements.txt` gives the CPU build of torch on
+# Windows. For a CUDA (GPU) build, take the exact install command from the
+# selector at https://pytorch.org and run that instead of the plain `torch`
+# line below.
+#
+# The maths path (TexTeller) is intentionally NOT here. It needs its own
+# environment (.venv_math) and is listed in requirements-math.txt.
+
+torch
+transformers==4.47.0
+huggingface-hub==0.36.2
+opencv-python-headless
+numpy
+Pillow
+pillow-heif
+pymupdf
+jiwer
+rapidfuzz
+pytest

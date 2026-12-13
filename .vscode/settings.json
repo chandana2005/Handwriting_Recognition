@@ -1,0 +1,12 @@
+// =============================================================================
+// FILE: .vscode/settings.json
+// PURPOSE: Tells VS Code to use this project's own Python environment (.venv),
+//          so running and debugging use the right packages and model cache.
+// NOTE: This path is for macOS/Linux. On Windows, choose
+//       .venv\Scripts\python.exe via "Python: Select Interpreter" instead.
+//       (VS Code settings files allow // comments.)
+// =============================================================================
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true
+}

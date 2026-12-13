@@ -1,0 +1,244 @@
+[
+  {
+    "id": 0,
+    "file": "24381.pdf",
+    "page": 1,
+    "preview": "results/review/00.png",
+    "size": [
+      1130,
+      1600
+    ],
+    "sha256": "3df8a1a0e7d34ae6cd3fc43a95d7be58a1a6883c64902cbcfad2eb4917a29cf1"
+  },
+  {
+    "id": 1,
+    "file": "24381.pdf",
+    "page": 2,
+    "preview": "results/review/01.png",
+    "size": [
+      1130,
+      1600
+    ],
+    "sha256": "3df8a1a0e7d34ae6cd3fc43a95d7be58a1a6883c64902cbcfad2eb4917a29cf1"
+  },
+  {
+    "id": 2,
+    "file": "24381.pdf",
+    "page": 3,
+    "preview": "results/review/02.png",
+    "size": [
+      1130,
+      1600
+    ],
+    "sha256": "3df8a1a0e7d34ae6cd3fc43a95d7be58a1a6883c64902cbcfad2eb4917a29cf1"
+  },
+  {
+    "id": 3,
+    "file": "38a20829-b6da-45ce-ac1c-0ccde468e89b.jpeg",
+    "page": 1,
+    "preview": "results/review/03.png",
+    "size": [
+      1200,
+      536
+    ],
+    "sha256": "1a7efcd3880539ce3858603963db2f4bbfbc0a2b686cac76b65a8f6ad78875b2"
+  },
+  {
+    "id": 4,
+    "file": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+    "page": 1,
+    "preview": "results/review/04.png",
+    "size": [
+      1130,
+      1600
+    ],
+    "sha256": "33f64ac181bc5ee1fbcfc85c3f53ebfadff30968ed90343a547fc9ba779118c5"
+  },
+  {
+    "id": 5,
+    "file": "IMG20261212170000.heic",
+    "page": 1,
+    "preview": "results/review/05.png",
+    "size": [
+      1200,
+      1600
+    ],
+    "sha256": "498b52f98d6a8224e83817157afaeaae00da7aa2bee4acc51b806800de29cd30"
+  },
+  {
+    "id": 6,
+    "file": "IMG20261212170052.heic",
+    "page": 1,
+    "preview": "results/review/06.png",
+    "size": [
+      1200,
+      900
+    ],
+    "sha256": "6a65f7e89122bbbb5a6f95fb9b6540b8cb66dfabb1f93a37b96f07e3200b0b28"
+  },
+  {
+    "id": 7,
+    "file": "Scanned_20261212-1444-01.jpg",
+    "page": 1,
+    "preview": "results/review/07.png",
+    "size": [
+      1002,
+      1600
+    ],
+    "sha256": "e52b26f90053a7d598816b3303908a93d538bb7318e3a75e8675c140b4b86132"
+  },
+  {
+    "id": 8,
+    "file": "Scanned_20261212-1444-02.jpg",
+    "page": 1,
+    "preview": "results/review/08.png",
+    "size": [
+      1068,
+      1600
+    ],
+    "sha256": "64e97ff360d66ccdff96ae7aabfadd7fe752c0c066d589dc97eded80ea606fdf"
+  },
+  {
+    "id": 9,
+    "file": "Scanned_20261212-1502.jpg",
+    "page": 1,
+    "preview": "results/review/09.png",
+    "size": [
+      1200,
+      785
+    ],
+    "sha256": "c838c7feae9e57545d5d0c76921dae1713617c5079f326f2eb2c4e8f911d2bbe"
+  },
+  {
+    "id": 10,
+    "file": "Scanned_20261212-1504.jpg",
+    "page": 1,
+    "preview": "results/review/10.png",
+    "size": [
+      1200,
+      900
+    ],
+    "sha256": "204d446a92f6f8e38b6ed143f2748c0e4ea80cbced4aa5a6c03812adf0233722"
+  },
+  {
+    "id": 11,
+    "file": "Scanned_20261212-1516.jpg",
+    "page": 1,
+    "preview": "results/review/11.png",
+    "size": [
+      844,
+      1000
+    ],
+    "sha256": "f865612e2107123d6e304e876c1e94538b710d42366604bfe4e7eeaeab30e5a8"
+  },
+  {
+    "id": 12,
+    "file": "Scanned_20261212-1517(1).jpg",
+    "page": 1,
+    "preview": "results/review/12.png",
+    "size": [
+      813,
+      941
+    ],
+    "sha256": "f47cdceb1e0c1e905a56d165b38bcbe94081f273ff717e36a5e5c97b09574dd4"
+  },
+  {
+    "id": 13,
+    "file": "Scanned_20261212-1517.jpg",
+    "page": 1,
+    "preview": "results/review/13.png",
+    "size": [
+      581,
+      959
+    ],
+    "sha256": "0842f09b73e6d8c6de0c38591074d5a135fcdf4d40d6406c29e38785aaae45e8"
+  },
+  {
+    "id": 14,
+    "file": "WhatsApp Image 2026-12-12 at 3.19.03 PM.jpeg",
+    "page": 1,
+    "preview": "results/review/14.png",
+    "size": [
+      1104,
+      1600
+    ],
+    "sha256": "d3dd8db71f623b5f2ba1e1cdcbe4321d662f04a768f173c630e5c784521d574b"
+  },
+  {
+    "id": 15,
+    "file": "WhatsApp Image 2026-12-12 at 3.19.41 PM.jpeg",
+    "page": 1,
+    "preview": "results/review/15.png",
+    "size": [
+      1200,
+      1579
+    ],
+    "sha256": "3f115f5855393ff3ff31a2a23b9f8c33d628101246ea0b7510ea027656b55e54"
+  },
+  {
+    "id": 16,
+    "file": "grocery list1.pdf",
+    "page": 1,
+    "preview": "results/review/16.png",
+    "size": [
+      1200,
+      826
+    ],
+    "sha256": "016e3d3daa4d705f0616e23fa224837d78212e7e6469237f60227bc1a003bc49"
+  },
+  {
+    "id": 17,
+    "file": "grocery list2.pdf",
+    "page": 1,
+    "preview": "results/review/17.png",
+    "size": [
+      1200,
+      903
+    ],
+    "sha256": "a687fbbdbdefddfc35700ea97e16fdd7a03f6274b7db6bec8062c3a762d8f209"
+  },
+  {
+    "id": 18,
+    "file": "list.png",
+    "page": 1,
+    "preview": "results/review/18.png",
+    "size": [
+      1084,
+      1451
+    ],
+    "sha256": "5d87940c7bf3fdd3a2e33fac5ca42169e77e36f2f2569c69d018ed07affa3e18"
+  },
+  {
+    "id": 19,
+    "file": "list1.png",
+    "page": 1,
+    "preview": "results/review/19.png",
+    "size": [
+      1116,
+      1410
+    ],
+    "sha256": "4b5eaafd5dadfbe3e053197e5cb11bb952c2e54546b1b189a0dc2bc43e31666d"
+  },
+  {
+    "id": 20,
+    "file": "list3(1).png",
+    "page": 1,
+    "preview": "results/review/20.png",
+    "size": [
+      1086,
+      1448
+    ],
+    "sha256": "a00e9b11386e1521ad70da230c614820d21a401d95c7c435c0cc06edba842a31"
+  },
+  {
+    "id": 21,
+    "file": "list3.png",
+    "page": 1,
+    "preview": "results/review/21.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "ca0bbef0b621b7fd523e24dfd9c69bca89fbe0db70020e3fbdca6e6b6ce1e0c2"
+  }
+]

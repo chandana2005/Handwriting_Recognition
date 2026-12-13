@@ -1,0 +1,21 @@
+# =============================================================================
+# FILE: requirements-math.txt
+# PURPOSE: Optional packages for the separate maths-formula reader (TexTeller).
+#          Not needed for shopping lists. Install only into a separate
+#          .venv_math environment, never into the main .venv.
+# =============================================================================
+# Optional maths path (TexTeller) for handwritten formulae.
+#
+# This is NOT part of the shopping-list pipeline and must NOT be installed into
+# the core .venv: it is likely to conflict with the pinned core packages.
+# Install it into a separate environment (.venv_math), for example:
+#
+#   python -m venv .venv_math
+#   .\.venv_math\Scripts\python.exe -m pip install -r requirements-math.txt
+#
+# Pins carried over from the teammate's original flat requirements list.
+
+texteller==1.0.2
+diffusers==0.32.2
+optimum==2.1.0
+optimum-onnx==0.1.0

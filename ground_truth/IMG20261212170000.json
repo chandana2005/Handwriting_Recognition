@@ -1,0 +1,189 @@
+{
+  "source": "IMG20261212170000.heic",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "498b52f98d6a8224e83817157afaeaae00da7aa2bee4acc51b806800de29cd30",
+  "group": "soy_milk_variants",
+  "writer": "unknown",
+  "layout": "single",
+  "capture": "heic",
+  "split": "dev",
+  "preview": "results/review/05.png",
+  "image_size": [
+    1200,
+    1600
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "box is an explicitly written package type; mapped to pack, not a new unit.",
+  "items": [
+    {
+      "raw": "1 lts Vanilla Soy Milk",
+      "name": "vanilla soy milk",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        45,
+        270,
+        800,
+        370
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "1 pac ketchup",
+      "name": "ketchup",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        45,
+        385,
+        800,
+        485
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "1 box Strawberry",
+      "name": "strawberry",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        45,
+        505,
+        800,
+        605
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "1 kg tomato",
+      "name": "tomato",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        45,
+        610,
+        800,
+        710
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "1 pcs cauliflower",
+      "name": "cauliflower",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "box": [
+        45,
+        725,
+        800,
+        825
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "2 kg potatoes",
+      "name": "potatoes",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        45,
+        835,
+        800,
+        935
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "500 g cucumbers",
+      "name": "cucumbers",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        45,
+        965,
+        800,
+        1065
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "2 pcs corn",
+      "name": "corn",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "box": [
+        45,
+        1085,
+        800,
+        1185
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    },
+    {
+      "raw": "1 pack mayo",
+      "name": "mayo",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        45,
+        1195,
+        800,
+        1295
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 9
+    },
+    {
+      "raw": "500 g ginger",
+      "name": "ginger",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        45,
+        1310,
+        800,
+        1410
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 10
+    },
+    {
+      "raw": "500 g garlic",
+      "name": "garlic",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        45,
+        1420,
+        800,
+        1520
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 11
+    }
+  ],
+  "schema_version": 1,
+  "rotated": false
+}

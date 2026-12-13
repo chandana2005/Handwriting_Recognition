@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "split": "dev",
+  "provisional": true,
+  "started_at": "2026-12-12T21:30:59.075569+00:00",
+  "manifest_sha256": "185c4983b996c57bcfb3813d6e7cfeec61d217ad0feca81bcbde9f523f83888e",
+  "source_hashes": {
+    "eval.py": "c9214e8676fd5c3937d4642f5c0b1bf55f458af1ccedb0b6765261e9fb3eabb1",
+    "handwriting_ocr.py": "6b70bca892975e7eaa21a590680e7b184771565f65ed2208b6003d4e390e50b8",
+    "project_environment.py": "6c30238317b1c76076d7a45b104e3c0037ee9c8e2008164754e0eea0165ef3f8",
+    "ocr_config.json": "daf628090759b37e6438266952e83177e98282ae9c4d101b30292ac606e38c93",
+    "requirements.lock.txt": "f7f72ac9456f72d31cb023656fc3934312741efca95456ac10fbb5ae75f6c536"
+  },
+  "code_hash": "36db235f773129948844ee9f07ea8270f56f4b1a3fd57966639344169166eb4e",
+  "config": {
+    "model_name": "microsoft/trocr-base-handwritten",
+    "model_revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+    "seed": 0,
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "segmentation_iou": 0.5
+  },
+  "environment": {
+    "python": "3.13.6 (main, Aug  6 2025, 13:05:20) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "prefix": "/Users/mrudhulnr/Downloads/handwriting_ocr_project/.venv"
+  },
+  "metric_notes": [
+    "PROVISIONAL: visually drafted labels and approximate boxes require human verification.",
+    "Mean of page rates within each group, then equal mean across groups; capture breakdown uses the same rule.",
+    "CER/WER use all active raw item text, case-folded with whitespace collapsed and leading enumeration removed. ? is a literal provisional reference character; unreadable fields can distort these draft text scores.",
+    "Structured accuracy counts geometrically matched exact normalised name/quantity/unit triples. Uncertain labels excluded from that denominator.",
+    "Reference baseline has no structured output: item accuracy is zero delivered triples, not parser or recogniser accuracy. Missing review flags give null metrics, not invented flags.",
+    "Absent written quantities/units stay null; no implicit piece count is invented.",
+    "Baseline PDF/HEIC load failures count as empty predictions, including every page.",
+    "Segmentation matches use maximum one-to-one IoU >= 0.5 in the original preview coordinate frame; crossed-out entries are not targets."
+  ],
+  "pages": [
+    {
+      "file": "24381.pdf",
+      "page": "1",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p001.json",
+      "rotated": "false",
+      "ground_truth_sha256": "c8ae8bf4499dd881e63134dfc0cb4268995a118e407ca662ee748374779bbfb0",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 148,
+        "word_errors": 40,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/24381.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "24381.pdf",
+      "page": "2",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p002.json",
+      "rotated": "false",
+      "ground_truth_sha256": "7fc3a9d729b4f30e3e6928904944c6de31f860d6546ebaf79d7a84b824940bfc",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 149,
+        "word_errors": 40,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 9,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 1,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/24381.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "24381.pdf",
+      "page": "3",
+      "group": "fruit_variants",
+      "writer": "unknown",
+      "layout": "numbered",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/24381__p003.json",
+      "rotated": "false",
+      "ground_truth_sha256": "f15e872e15cf69d1a75ca8f84ab4f1cc174b90864dae38d7a2d9d7f3af55155d",
+      "metrics": {
+        "reference_items": 10,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 144,
+        "word_errors": 40,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 10,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/24381.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "DocScanner Dec 12, 2026 3-06 PM.pdf",
+      "page": "1",
+      "group": "rice_pantry",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "pdf",
+      "split": "dev",
+      "ground_truth": "ground_truth/DocScanner Dec 12, 2026 3-06 PM__p001.json",
+      "rotated": "false",
+      "ground_truth_sha256": "de02088392ef655cfa5af9458dc41841c88e4a42e33db66c58f635da13e5165b",
+      "metrics": {
+        "reference_items": 17,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 255,
+        "word_errors": 69,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 17,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/DocScanner Dec 12, 2026 3-06 PM.pdf",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "IMG20261212170000.heic",
+      "page": "1",
+      "group": "soy_milk_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "heic",
+      "split": "dev",
+      "ground_truth": "ground_truth/IMG20261212170000.json",
+      "rotated": "false",
+      "ground_truth_sha256": "f8d987a1926914894816dfd286619286836b0bc5043437bf802396463ac3e9eb",
+      "metrics": {
+        "reference_items": 11,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 162,
+        "word_errors": 35,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 11,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/IMG20261212170000.heic",
+        "device": "cpu"
+      }
+    },
+    {
+      "file": "IMG20261212170052.heic",
+      "page": "1",
+      "group": "soy_milk_variants",
+      "writer": "unknown",
+      "layout": "single",
+      "capture": "heic",
+      "split": "dev",
+      "ground_truth": "ground_truth/IMG20261212170052.json",
+      "rotated": "true",
+      "ground_truth_sha256": "64d866cb3402dc98875b3aadcc53e7be1e3431c04c408411e03c188c01ec0869",
+      "metrics": {
+        "reference_items": 8,
+        "predicted_items": 0,
+        "segmentation_matches": 0,
+        "segmentation_recall": 0.0,
+        "segmentation_precision": 0.0,
+        "cer": 1.0,
+        "wer": 1.0,
+        "character_errors": 111,
+        "word_errors": 26,
+        "item_accuracy": 0.0,
+        "item_accuracy_denominator": 8,
+        "correct_structured_items": 0,
+        "needs_review_rate": null,
+        "unflagged_item_accuracy": null,
+        "uncertain_reference_items": 0,
+        "load_failed": true
+      },
+      "prediction": {
+        "items": [],
+        "error": "Could not read image: /Users/mrudhulnr/Downloads/handwriting_ocr_project/Handwritten Dataset/IMG20261212170052.heic",
+        "device": "cpu"
+      }
+    }
+  ],
+  "status": "interrupted",
+  "error": "NumPy int64 crop coordinate was not JSON serialisable; fixed by casting saved coordinates to int. No model/threshold changes."
+}

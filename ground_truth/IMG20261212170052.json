@@ -1,0 +1,144 @@
+{
+  "source": "IMG20261212170052.heic",
+  "page": 1,
+  "verified": false,
+  "annotation_method": "independent visual transcription by assistant; not TrOCR",
+  "source_sha256": "6a65f7e89122bbbb5a6f95fb9b6540b8cb66dfabb1f93a37b96f07e3200b0b28",
+  "group": "soy_milk_variants",
+  "writer": "unknown",
+  "layout": "single",
+  "capture": "heic",
+  "split": "dev",
+  "preview": "results/review/06.png",
+  "image_size": [
+    1200,
+    900
+  ],
+  "box_space": "preview_pixels_xyxy",
+  "boxes_verified": false,
+  "notes": "Text rotated 90 degrees clockwise in the EXIF-transposed preview.",
+  "items": [
+    {
+      "raw": "1 lt Vanilla soy milk",
+      "name": "vanilla soy milk",
+      "quantity": 1.0,
+      "unit": "l",
+      "box": [
+        930,
+        100,
+        990,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 1
+    },
+    {
+      "raw": "1 pack ketchup",
+      "name": "ketchup",
+      "quantity": 1.0,
+      "unit": "pack",
+      "box": [
+        845,
+        100,
+        905,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 2
+    },
+    {
+      "raw": "3 pcs corn",
+      "name": "corn",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "box": [
+        780,
+        100,
+        840,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 3
+    },
+    {
+      "raw": "1 kg tomato",
+      "name": "tomato",
+      "quantity": 1.0,
+      "unit": "kg",
+      "box": [
+        710,
+        100,
+        770,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 4
+    },
+    {
+      "raw": "2 kg Onion",
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "kg",
+      "box": [
+        630,
+        100,
+        690,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 5
+    },
+    {
+      "raw": "500 g ginger",
+      "name": "ginger",
+      "quantity": 500.0,
+      "unit": "g",
+      "box": [
+        555,
+        100,
+        615,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 6
+    },
+    {
+      "raw": "2 pcs Bread",
+      "name": "bread",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "box": [
+        480,
+        100,
+        540,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 7
+    },
+    {
+      "raw": "100 g cucumbers",
+      "name": "cucumbers",
+      "quantity": 100.0,
+      "unit": "g",
+      "box": [
+        395,
+        100,
+        455,
+        800
+      ],
+      "uncertain": false,
+      "excluded": false,
+      "id": 8
+    }
+  ],
+  "rotated": true,
+  "schema_version": 1
+}
